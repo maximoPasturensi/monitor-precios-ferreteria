@@ -1,0 +1,14 @@
+negocio:
+    iva: 1.21
+    margen_minimo_default: 0.25
+    umbral_suba_costo: 0.05
+    umbral_brecha_competencia: 0.10
+
+margenes_por_categoria:
+    tornilleria_y_fijaciones: 0.45
+    herramientas_manuales: 0.32
+    herramientas_electricas: 0.18
+    pinturas_y_accesorios: 0.28
+    sanitaria_y_plomeria: 0.30
+    electricidad_e_iluminacion: 0.30
+    adhesivos_y_selladores: 0.35
