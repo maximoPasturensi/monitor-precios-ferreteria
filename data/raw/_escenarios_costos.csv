@@ -1,0 +1,16 @@
+sku,tipo_escenario
+ADH-0001,suba_proveedor_ars
+ADH-0014,suba_proveedor_ars
+ELE-0011,suba_proveedor_ars
+ELE-0021,suba_proveedor_ars
+HEL-0004,suba_proveedor_usd
+HEL-0022,suba_proveedor_usd
+HMA-0007,suba_proveedor_ars
+HMA-0022,suba_proveedor_ars
+PIN-0013,suba_proveedor_ars
+PIN-0017,suba_proveedor_ars
+PIN-0022,suba_proveedor_ars
+SAN-0012,suba_proveedor_usd
+SAN-0024,suba_proveedor_ars
+TOR-0020,suba_proveedor_ars
+TOR-0031,suba_proveedor_ars
