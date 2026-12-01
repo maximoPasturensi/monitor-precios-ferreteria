@@ -31,7 +31,7 @@ RANGO_COST_ARS = {
 }
 
 # Evolucion de costos
-SALTO_ARS = (0.03, 0.09)    # suba por actualizacion en lista de ARS
+SALTO_ARS = (0.02, 0.05)    # suba por actualizacion en lista de ARS
 INTERVALO_ARS = (4, 8)      # semanas entre actualizaciones en ARS
 PROB_AJUSTE_USD = 0.03      # prob semanal de ajuste en usd
 AJUSTE_USD = (0.02, 0.04)   # magnitud del ajuste de USD

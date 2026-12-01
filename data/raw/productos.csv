@@ -1,0 +1,201 @@
+sku,nombre,categoria,marca,proveedor,unidad_medida,activo,monitoreado_competencia
+TOR-0001,Tornillo Autoperforante 10x2 Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,caja,True,False
+TOR-0002,Tornillo para Madera 8x100mm Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,caja,True,False
+TOR-0003,Tornillo Hexagonal 1/4x1 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,caja,True,False
+TOR-0004,Bulón con Tuerca M12x80 Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,paquete,False,False
+TOR-0005,Arandela Plana M10 Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,paquete,True,False
+TOR-0006,Tuerca Hexagonal M6 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,paquete,True,False
+TOR-0007,Tarugo de Nylon 6mm Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,paquete,True,True
+TOR-0008,Clavo de Acero 3 pulg Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,kg,True,False
+TOR-0009,Tornillo Autoperforante 8x1 1/2 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,caja,True,False
+TOR-0010,Tornillo para Madera 5x50mm Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,caja,True,False
+TOR-0011,Tornillo Hexagonal 3/8x2 Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,caja,True,False
+TOR-0012,Bulón con Tuerca M10x70 Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,paquete,False,False
+TOR-0013,Arandela Plana M10 Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,paquete,True,False
+TOR-0014,Tuerca Hexagonal M6 Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,paquete,False,False
+TOR-0015,Tarugo de Nylon 6mm Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,paquete,True,True
+TOR-0016,Clavo de Acero 1 1/2 pulg Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,kg,True,False
+TOR-0017,Tornillo Autoperforante 6x1 Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,caja,True,False
+TOR-0018,Tornillo para Madera 6x70mm Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,caja,True,False
+TOR-0019,Tornillo Hexagonal 1/4x1 Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,caja,True,False
+TOR-0020,Bulón con Tuerca M12x80 Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,paquete,True,False
+TOR-0021,Arandela Plana M6 Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,paquete,True,False
+TOR-0022,Tuerca Hexagonal M8 Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,paquete,True,False
+TOR-0023,Tarugo de Nylon 8mm Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,paquete,True,True
+TOR-0024,Clavo de Acero 2 pulg Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,kg,True,False
+TOR-0025,Tornillo Autoperforante 8x1 1/2 Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,caja,True,False
+TOR-0026,Tornillo para Madera 5x50mm Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,caja,True,False
+TOR-0027,Tornillo Hexagonal 3/8x2 Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,caja,True,False
+TOR-0028,Bulón con Tuerca M8x50 Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,paquete,True,False
+TOR-0029,Arandela Plana M8 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,paquete,True,False
+TOR-0030,Tuerca Hexagonal M10 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,paquete,True,False
+TOR-0031,Tarugo de Nylon 6mm Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,paquete,True,True
+TOR-0032,Clavo de Acero 3 pulg Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,kg,True,False
+TOR-0033,Tornillo Autoperforante 12x2 1/2 Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,caja,False,False
+TOR-0034,Tornillo para Madera 4x40mm Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,caja,True,False
+TOR-0035,Tornillo Hexagonal 3/8x2 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,caja,True,True
+TOR-0036,Bulón con Tuerca M8x50 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,paquete,True,False
+TOR-0037,Arandela Plana M12 Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,paquete,True,False
+TOR-0038,Tuerca Hexagonal M6 Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,paquete,True,False
+TOR-0039,Tarugo de Nylon 8mm Bremen,tornilleria_y_fijaciones,Bremen,Mayorista Norte Hogar,paquete,True,True
+TOR-0040,Clavo de Acero 1 1/2 pulg Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,kg,True,False
+TOR-0041,Tornillo Autoperforante 6x1 Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,caja,True,False
+TOR-0042,Tornillo para Madera 4x40mm Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,caja,True,True
+TOR-0043,Tornillo Hexagonal 1/4x1 Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,caja,True,False
+TOR-0044,Bulón con Tuerca M12x80 Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,paquete,True,False
+TOR-0045,Arandela Plana M6 Fixar,tornilleria_y_fijaciones,Fixar,Herrajes Avellaneda Distribuciones,paquete,True,False
+TOR-0046,Tuerca Hexagonal M8 Hilti,tornilleria_y_fijaciones,Hilti,Mayorista Ferrero SRL,paquete,True,False
+TOR-0047,Tarugo de Nylon 6mm Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,paquete,True,True
+TOR-0048,Clavo de Acero 2 pulg Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,kg,True,False
+TOR-0049,Tornillo Autoperforante 10x2 Tornifer,tornilleria_y_fijaciones,Tornifer,Distribuidora Del Sur,caja,True,False
+TOR-0050,Tornillo para Madera 6x70mm Fischer,tornilleria_y_fijaciones,Fischer,Mayorista Ferrero SRL,caja,True,False
+HMA-0001,Martillo Carpintero 16 oz Crossmaster,herramientas_manuales,Crossmaster,Distribuidora Pampa Industrial,unidad,True,False
+HMA-0002,Destornillador Phillips PH1 Crossmaster,herramientas_manuales,Crossmaster,Distribuidora Pampa Industrial,unidad,True,False
+HMA-0003,Destornillador Plano 3x75mm Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0004,Pinza Universal 8 pulg Stanley,herramientas_manuales,Stanley,Mayorista Ferrero SRL,unidad,True,False
+HMA-0005,Llave Combinada 19mm Crossmaster,herramientas_manuales,Crossmaster,Distribuidora Pampa Industrial,unidad,True,False
+HMA-0006,Llave Ajustable 12 pulg Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0007,Cinta Métrica 10m Crossmaster,herramientas_manuales,Crossmaster,Distribuidora Pampa Industrial,unidad,True,True
+HMA-0008,Serrucho 16 pulg Crossmaster,herramientas_manuales,Crossmaster,Distribuidora Pampa Industrial,unidad,True,False
+HMA-0009,Nivel de Aluminio 40cm Truper,herramientas_manuales,Truper,Herrajes Avellaneda Distribuciones,unidad,True,False
+HMA-0010,Martillo Carpintero 20 oz Truper,herramientas_manuales,Truper,Herrajes Avellaneda Distribuciones,unidad,True,False
+HMA-0011,Destornillador Phillips PH2 Crossmaster,herramientas_manuales,Crossmaster,Distribuidora Pampa Industrial,unidad,True,False
+HMA-0012,Destornillador Plano 5x100mm Stanley,herramientas_manuales,Stanley,Mayorista Ferrero SRL,unidad,True,False
+HMA-0013,Pinza Universal 7 pulg Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0014,Llave Combinada 19mm Truper,herramientas_manuales,Truper,Herrajes Avellaneda Distribuciones,unidad,True,False
+HMA-0015,Llave Ajustable 10 pulg Stanley,herramientas_manuales,Stanley,Mayorista Ferrero SRL,unidad,True,False
+HMA-0016,Cinta Métrica 5m Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,True
+HMA-0017,Serrucho 20 pulg Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0018,Nivel de Aluminio 60cm Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0019,Martillo Carpintero 16 oz Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0020,Destornillador Phillips PH3 Bahco,herramientas_manuales,Bahco,Mayorista Norte Hogar,unidad,True,False
+HMA-0021,Destornillador Plano 3x75mm Stanley,herramientas_manuales,Stanley,Mayorista Ferrero SRL,unidad,False,False
+HMA-0022,Pinza Universal 7 pulg Crossmaster,herramientas_manuales,Crossmaster,Distribuidora Pampa Industrial,unidad,True,False
+HMA-0023,Llave Combinada 19mm Stanley,herramientas_manuales,Stanley,Mayorista Ferrero SRL,unidad,True,False
+HMA-0024,Llave Ajustable 12 pulg Bahco,herramientas_manuales,Bahco,Mayorista Norte Hogar,unidad,True,False
+HMA-0025,Cinta Métrica 8m Bahco,herramientas_manuales,Bahco,Mayorista Norte Hogar,unidad,False,False
+HMA-0026,Serrucho 16 pulg Stanley,herramientas_manuales,Stanley,Mayorista Ferrero SRL,unidad,True,False
+HMA-0027,Nivel de Aluminio 120cm Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0028,Martillo Carpintero 24 oz Bahco,herramientas_manuales,Bahco,Mayorista Norte Hogar,unidad,False,False
+HMA-0029,Destornillador Phillips PH3 Tramontina,herramientas_manuales,Tramontina,Mayorista Ferrero SRL,unidad,True,False
+HMA-0030,Destornillador Plano 5x100mm Truper,herramientas_manuales,Truper,Herrajes Avellaneda Distribuciones,unidad,True,False
+HEL-0001,Taladro Percutor 13mm 550W Makita,herramientas_electricas,Makita,Distribuidora Del Sur,unidad,True,False
+HEL-0002,Amoladora Angular 115mm 850W Makita,herramientas_electricas,Makita,Distribuidora Del Sur,unidad,True,False
+HEL-0003,Atornillador Inalámbrico 12V Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,False
+HEL-0004,Sierra Circular 7 1/4 pulg 1500W Makita,herramientas_electricas,Makita,Distribuidora Del Sur,unidad,True,False
+HEL-0005,Lijadora Orbital 200W Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,False
+HEL-0006,Mecha Widia 6mm Black+Decker,herramientas_electricas,Black+Decker,Distribuidora Del Sur,unidad,True,True
+HEL-0007,Disco de Corte 115x1.0mm Gamma,herramientas_electricas,Gamma,Mayorista Ferrero SRL,unidad,True,True
+HEL-0008,Disco de Desbaste 180x6mm Skil,herramientas_electricas,Skil,Mayorista Ferrero SRL,unidad,True,False
+HEL-0009,Taladro Percutor 13mm 850W Skil,herramientas_electricas,Skil,Mayorista Ferrero SRL,unidad,True,False
+HEL-0010,Amoladora Angular 115mm 710W Makita,herramientas_electricas,Makita,Distribuidora Del Sur,unidad,True,False
+HEL-0011,Atornillador Inalámbrico 18V Gamma,herramientas_electricas,Gamma,Mayorista Ferrero SRL,unidad,True,False
+HEL-0012,Sierra Circular 7 1/4 pulg 1800W Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,False
+HEL-0013,Lijadora Orbital 250W Makita,herramientas_electricas,Makita,Distribuidora Del Sur,unidad,True,False
+HEL-0014,Mecha Widia 12mm Skil,herramientas_electricas,Skil,Mayorista Ferrero SRL,unidad,True,True
+HEL-0015,Disco de Corte 230x2.0mm Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,True
+HEL-0016,Disco de Desbaste 180x6mm Bosch,herramientas_electricas,Bosch,Herrajes Avellaneda Distribuciones,unidad,True,False
+HEL-0017,Taladro Percutor 13mm 850W Black+Decker,herramientas_electricas,Black+Decker,Distribuidora Del Sur,unidad,True,False
+HEL-0018,Amoladora Angular 115mm 710W Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,False
+HEL-0019,Atornillador Inalámbrico 12V Gamma,herramientas_electricas,Gamma,Mayorista Ferrero SRL,unidad,True,False
+HEL-0020,Sierra Circular 7 1/4 pulg 1500W Black+Decker,herramientas_electricas,Black+Decker,Distribuidora Del Sur,unidad,True,False
+HEL-0021,Lijadora Orbital 250W Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,False
+HEL-0022,Mecha Widia 10mm Skil,herramientas_electricas,Skil,Mayorista Ferrero SRL,unidad,True,True
+HEL-0023,Disco de Corte 115x1.6mm Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,True
+HEL-0024,Disco de Desbaste 180x6mm Makita,herramientas_electricas,Makita,Distribuidora Del Sur,unidad,True,False
+HEL-0025,Taladro Percutor 13mm 750W Dewalt,herramientas_electricas,Dewalt,Distribuidora Del Sur,unidad,True,False
+PIN-0001,Látex Interior Blanco 20L Sherwin Williams,pinturas_y_accesorios,Sherwin Williams,Herrajes Avellaneda Distribuciones,balde,True,True
+PIN-0002,Látex Exterior 4L Plavicon,pinturas_y_accesorios,Plavicon,Mayorista Norte Hogar,balde,True,False
+PIN-0003,Esmalte Sintético Brillante 4L Tersuave,pinturas_y_accesorios,Tersuave,Distribuidora Del Sur,lata,True,False
+PIN-0004,Barniz Marino 1L Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,lata,True,False
+PIN-0005,Rodillo de Lana 22cm Sherwin Williams,pinturas_y_accesorios,Sherwin Williams,Herrajes Avellaneda Distribuciones,unidad,True,False
+PIN-0006,Pincel de Cerda 3 pulg Sherwin Williams,pinturas_y_accesorios,Sherwin Williams,Herrajes Avellaneda Distribuciones,unidad,True,False
+PIN-0007,Cinta de Enmascarar 48mm x 40m Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,rollo,True,True
+PIN-0008,Aguarrás 5L Sinteplast,pinturas_y_accesorios,Sinteplast,Mayorista Norte Hogar,litro,True,False
+PIN-0009,Látex Interior Blanco 10L Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,balde,True,True
+PIN-0010,Látex Exterior 20L Sinteplast,pinturas_y_accesorios,Sinteplast,Mayorista Norte Hogar,balde,True,False
+PIN-0011,Esmalte Sintético Brillante 0.5L Sinteplast,pinturas_y_accesorios,Sinteplast,Mayorista Norte Hogar,lata,True,False
+PIN-0012,Barniz Marino 1L Sherwin Williams,pinturas_y_accesorios,Sherwin Williams,Herrajes Avellaneda Distribuciones,lata,True,False
+PIN-0013,Rodillo de Lana 9cm Plavicon,pinturas_y_accesorios,Plavicon,Mayorista Norte Hogar,unidad,True,False
+PIN-0014,Pincel de Cerda 3 pulg Plavicon,pinturas_y_accesorios,Plavicon,Mayorista Norte Hogar,unidad,True,False
+PIN-0015,Cinta de Enmascarar 24mm x 40m Sherwin Williams,pinturas_y_accesorios,Sherwin Williams,Herrajes Avellaneda Distribuciones,rollo,True,True
+PIN-0016,Aguarrás 5L Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,litro,True,False
+PIN-0017,Látex Interior Blanco 20L Tersuave,pinturas_y_accesorios,Tersuave,Distribuidora Del Sur,balde,True,True
+PIN-0018,Látex Exterior 10L Tersuave,pinturas_y_accesorios,Tersuave,Distribuidora Del Sur,balde,True,False
+PIN-0019,Esmalte Sintético Brillante 1L Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,lata,True,False
+PIN-0020,Barniz Marino 4L Sherwin Williams,pinturas_y_accesorios,Sherwin Williams,Herrajes Avellaneda Distribuciones,lata,True,False
+PIN-0021,Rodillo de Lana 9cm Sinteplast,pinturas_y_accesorios,Sinteplast,Mayorista Norte Hogar,unidad,True,False
+PIN-0022,Pincel de Cerda 1 pulg Tersuave,pinturas_y_accesorios,Tersuave,Distribuidora Del Sur,unidad,True,False
+PIN-0023,Cinta de Enmascarar 48mm x 40m Sinteplast,pinturas_y_accesorios,Sinteplast,Mayorista Norte Hogar,rollo,True,True
+PIN-0024,Aguarrás 5L Tersuave,pinturas_y_accesorios,Tersuave,Distribuidora Del Sur,litro,True,False
+PIN-0025,Látex Interior Blanco 10L Sherwin Williams,pinturas_y_accesorios,Sherwin Williams,Herrajes Avellaneda Distribuciones,balde,True,True
+PIN-0026,Látex Exterior 10L Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,balde,True,False
+PIN-0027,Esmalte Sintético Brillante 4L Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,lata,True,False
+PIN-0028,Barniz Marino 1L Tersuave,pinturas_y_accesorios,Tersuave,Distribuidora Del Sur,lata,True,False
+PIN-0029,Rodillo de Lana 9cm Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,unidad,True,False
+PIN-0030,Pincel de Cerda 3 pulg Alba,pinturas_y_accesorios,Alba,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0001,Canilla Mezcladora Cocina Pico Alto Ferrum,sanitaria_y_plomeria,Ferrum,Herrajes Avellaneda Distribuciones,unidad,True,False
+SAN-0002,Flexible de Conexión 30cm FV,sanitaria_y_plomeria,FV,Mayorista Ferrero SRL,unidad,False,False
+SAN-0003,Codo PVC 40mm Tigre,sanitaria_y_plomeria,Tigre,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0004,Caño PVC Cloacal 110mm x 4m Aqua System,sanitaria_y_plomeria,Aqua System,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0005,Cinta Teflón 12mm x 10m Hidro 3,sanitaria_y_plomeria,Hidro 3,Herrajes Avellaneda Distribuciones,rollo,True,True
+SAN-0006,Sifón Doble 40mm Aqua System,sanitaria_y_plomeria,Aqua System,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0007,Llave de Paso 3/4 pulg Tigre,sanitaria_y_plomeria,Tigre,Distribuidora Pampa Industrial,unidad,False,False
+SAN-0008,Tanque de Agua 500L Ferrum,sanitaria_y_plomeria,Ferrum,Herrajes Avellaneda Distribuciones,unidad,True,False
+SAN-0009,Manguera Reforzada 3/4 pulg Ferrum,sanitaria_y_plomeria,Ferrum,Herrajes Avellaneda Distribuciones,metro,True,False
+SAN-0010,Canilla Mezcladora Cocina Pico Alto Aqua System,sanitaria_y_plomeria,Aqua System,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0011,Flexible de Conexión 50cm Aqua System,sanitaria_y_plomeria,Aqua System,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0012,Codo PVC 40mm Hidro 3,sanitaria_y_plomeria,Hidro 3,Herrajes Avellaneda Distribuciones,unidad,True,False
+SAN-0013,Caño PVC Cloacal 110mm x 4m Tigre,sanitaria_y_plomeria,Tigre,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0014,Cinta Teflón 19mm x 10m Hidro 3,sanitaria_y_plomeria,Hidro 3,Herrajes Avellaneda Distribuciones,rollo,True,True
+SAN-0015,Sifón Doble 50mm Hidro 3,sanitaria_y_plomeria,Hidro 3,Herrajes Avellaneda Distribuciones,unidad,True,False
+SAN-0016,Llave de Paso 1/2 pulg Ferrum,sanitaria_y_plomeria,Ferrum,Herrajes Avellaneda Distribuciones,unidad,True,False
+SAN-0017,Tanque de Agua 1000L Ferrum,sanitaria_y_plomeria,Ferrum,Herrajes Avellaneda Distribuciones,unidad,True,False
+SAN-0018,Manguera Reforzada 3/4 pulg Aqua System,sanitaria_y_plomeria,Aqua System,Distribuidora Pampa Industrial,metro,True,False
+SAN-0019,Canilla Mezcladora Cocina Pico Bajo FV,sanitaria_y_plomeria,FV,Mayorista Ferrero SRL,unidad,True,False
+SAN-0020,Flexible de Conexión 30cm Tigre,sanitaria_y_plomeria,Tigre,Distribuidora Pampa Industrial,unidad,True,False
+SAN-0021,Codo PVC 110mm FV,sanitaria_y_plomeria,FV,Mayorista Ferrero SRL,unidad,True,False
+SAN-0022,Caño PVC Cloacal 40mm x 3m Ferrum,sanitaria_y_plomeria,Ferrum,Herrajes Avellaneda Distribuciones,unidad,True,False
+SAN-0023,Cinta Teflón 19mm x 10m Tigre,sanitaria_y_plomeria,Tigre,Distribuidora Pampa Industrial,rollo,True,True
+SAN-0024,Sifón Doble 40mm Ferrum,sanitaria_y_plomeria,Ferrum,Herrajes Avellaneda Distribuciones,unidad,True,True
+SAN-0025,Llave de Paso 1/2 pulg Hidro 3,sanitaria_y_plomeria,Hidro 3,Herrajes Avellaneda Distribuciones,unidad,True,False
+ELE-0001,Cable Unipolar 2.5mm Schneider Electric,electricidad_e_iluminacion,Schneider Electric,Distribuidora Pampa Industrial,metro,True,True
+ELE-0002,Cable Taller 3x1.5mm Philips,electricidad_e_iluminacion,Philips,Herrajes Avellaneda Distribuciones,metro,True,False
+ELE-0003,Lámpara LED 12W Cambre,electricidad_e_iluminacion,Cambre,Distribuidora Del Sur,unidad,True,True
+ELE-0004,Tira LED 5m 12V Kalop,electricidad_e_iluminacion,Kalop,Mayorista Norte Hogar,rollo,True,False
+ELE-0005,Tomacorriente Doble 20A Sica,electricidad_e_iluminacion,Sica,Distribuidora Pampa Industrial,unidad,True,False
+ELE-0006,Llave Térmica 16A Kalop,electricidad_e_iluminacion,Kalop,Mayorista Norte Hogar,unidad,True,False
+ELE-0007,Interruptor Diferencial 40A 30mA Osram,electricidad_e_iluminacion,Osram,Distribuidora Del Sur,unidad,True,False
+ELE-0008,Cinta Aisladora 10m Philips,electricidad_e_iluminacion,Philips,Herrajes Avellaneda Distribuciones,rollo,True,True
+ELE-0009,Zapatilla 5 Tomas 3m Kalop,electricidad_e_iluminacion,Kalop,Mayorista Norte Hogar,unidad,True,False
+ELE-0010,Cable Unipolar 4mm Philips,electricidad_e_iluminacion,Philips,Herrajes Avellaneda Distribuciones,metro,True,True
+ELE-0011,Cable Taller 2x1mm Kalop,electricidad_e_iluminacion,Kalop,Mayorista Norte Hogar,metro,True,False
+ELE-0012,Lámpara LED 15W Philips,electricidad_e_iluminacion,Philips,Herrajes Avellaneda Distribuciones,unidad,True,True
+ELE-0013,Tira LED 5m 12V Schneider Electric,electricidad_e_iluminacion,Schneider Electric,Distribuidora Pampa Industrial,rollo,True,False
+ELE-0014,Tomacorriente Doble 20A Osram,electricidad_e_iluminacion,Osram,Distribuidora Del Sur,unidad,True,False
+ELE-0015,Llave Térmica 20A Schneider Electric,electricidad_e_iluminacion,Schneider Electric,Distribuidora Pampa Industrial,unidad,True,False
+ELE-0016,Interruptor Diferencial 40A 30mA Schneider Electric,electricidad_e_iluminacion,Schneider Electric,Distribuidora Pampa Industrial,unidad,True,False
+ELE-0017,Cinta Aisladora 20m Philips,electricidad_e_iluminacion,Philips,Herrajes Avellaneda Distribuciones,rollo,True,True
+ELE-0018,Zapatilla 5 Tomas 3m Cambre,electricidad_e_iluminacion,Cambre,Distribuidora Del Sur,unidad,True,False
+ELE-0019,Cable Unipolar 4mm Sica,electricidad_e_iluminacion,Sica,Distribuidora Pampa Industrial,metro,True,True
+ELE-0020,Cable Taller 3x1.5mm Cambre,electricidad_e_iluminacion,Cambre,Distribuidora Del Sur,metro,True,False
+ELE-0021,Lámpara LED 12W Osram,electricidad_e_iluminacion,Osram,Distribuidora Del Sur,unidad,True,True
+ELE-0022,Tira LED 5m 12V Sica,electricidad_e_iluminacion,Sica,Distribuidora Pampa Industrial,rollo,False,False
+ELE-0023,Tomacorriente Doble 10A Sica,electricidad_e_iluminacion,Sica,Distribuidora Pampa Industrial,unidad,True,False
+ELE-0024,Llave Térmica 16A Schneider Electric,electricidad_e_iluminacion,Schneider Electric,Distribuidora Pampa Industrial,unidad,True,False
+ELE-0025,Interruptor Diferencial 25A 30mA Sica,electricidad_e_iluminacion,Sica,Distribuidora Pampa Industrial,unidad,True,False
+ADH-0001,Silicona Neutra 280ml Transparente Loctite,adhesivos_y_selladores,Loctite,Mayorista Norte Hogar,cartucho,True,True
+ADH-0002,Silicona Acética 280ml Blanca Poxipol,adhesivos_y_selladores,Poxipol,Distribuidora Pampa Industrial,cartucho,True,True
+ADH-0003,Adhesivo de Contacto 250cc Akapol,adhesivos_y_selladores,Akapol,Distribuidora Del Sur,lata,True,False
+ADH-0004,Adhesivo Epoxi Bicomponente 10ml Fischer,adhesivos_y_selladores,Fischer,Mayorista Ferrero SRL,unidad,True,False
+ADH-0005,Pegamento Instantáneo 3g Loctite,adhesivos_y_selladores,Loctite,Mayorista Norte Hogar,unidad,True,False
+ADH-0006,Sellador Poliuretánico 300ml Akapol,adhesivos_y_selladores,Akapol,Distribuidora Del Sur,cartucho,True,False
+ADH-0007,Espuma de Poliuretano 500ml Poxipol,adhesivos_y_selladores,Poxipol,Distribuidora Pampa Industrial,lata,True,False
+ADH-0008,Silicona Neutra 280ml Transparente Fischer,adhesivos_y_selladores,Fischer,Mayorista Ferrero SRL,cartucho,True,True
+ADH-0009,Silicona Acética 280ml Negra Akapol,adhesivos_y_selladores,Akapol,Distribuidora Del Sur,cartucho,True,True
+ADH-0010,Adhesivo de Contacto 125cc Akapol,adhesivos_y_selladores,Akapol,Distribuidora Del Sur,lata,True,False
+ADH-0011,Adhesivo Epoxi Bicomponente 10ml Akapol,adhesivos_y_selladores,Akapol,Distribuidora Del Sur,unidad,True,False
+ADH-0012,Pegamento Instantáneo 3g Akapol,adhesivos_y_selladores,Akapol,Distribuidora Del Sur,unidad,True,False
+ADH-0013,Sellador Poliuretánico 300ml Loctite,adhesivos_y_selladores,Loctite,Mayorista Norte Hogar,cartucho,True,False
+ADH-0014,Espuma de Poliuretano 300ml Fischer,adhesivos_y_selladores,Fischer,Mayorista Ferrero SRL,lata,True,False
+ADH-0015,Silicona Neutra 280ml Blanca Poxipol,adhesivos_y_selladores,Poxipol,Distribuidora Pampa Industrial,cartucho,True,True
