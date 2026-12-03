@@ -30,6 +30,76 @@ RANGO_COST_ARS = {
     "adhesivos_y_selladores": (1_500, 14_000),
 }
 
+# Rango de costo inicial por TIPO de producto (ARS netos, escala logarítmica).
+# Pisa al rango de la categoría. La clave es el comienzo del nombre del producto.
+RANGO_COSTO_TIPO = {
+    # tornillería
+    "Tornillo Autoperforante": (2_500, 9_000),
+    "Tornillo para Madera": (2_500, 9_000),
+    "Tornillo Hexagonal": (3_000, 10_000),
+    "Bulón con Tuerca": (2_500, 8_000),
+    "Arandela Plana": (1_200, 4_000),
+    "Tuerca Hexagonal": (1_500, 5_000),
+    "Tarugo de Nylon": (800, 3_500),
+    "Clavo de Acero": (3_000, 6_500),
+    # herramientas manuales
+    "Martillo Carpintero": (6_000, 18_000),
+    "Destornillador Phillips": (2_500, 7_000),
+    "Destornillador Plano": (2_500, 7_000),
+    "Pinza Universal": (7_000, 20_000),
+    "Llave Combinada": (3_000, 10_000),
+    "Llave Ajustable": (8_000, 25_000),
+    "Cinta Métrica": (3_500, 14_000),
+    "Serrucho": (6_000, 18_000),
+    "Nivel de Aluminio": (8_000, 45_000),
+    # herramientas eléctricas
+    "Taladro Percutor": (60_000, 110_000),
+    "Amoladora Angular": (40_000, 150_000),
+    "Atornillador Inalámbrico": (60_000, 180_000),
+    "Sierra Circular": (70_000, 180_000),
+    "Lijadora Orbital": (40_000, 100_000),
+    "Mecha Widia": (1_500, 6_000),
+    "Disco de Corte": (1_500, 6_000),
+    "Disco de Desbaste": (2_500, 9_000),
+    # pinturas
+    "Látex Interior Blanco": (18_000, 95_000),
+    "Látex Exterior": (20_000, 95_000),
+    "Esmalte Sintético Brillante": (6_000, 45_000),
+    "Barniz Marino": (9_000, 38_000),
+    "Rodillo de Lana": (3_000, 9_000),
+    "Pincel de Cerda": (1_500, 7_000),
+    "Cinta de Enmascarar": (1_500, 5_000),
+    "Aguarrás": (2_500, 14_000),
+    # sanitaria
+    "Canilla Mezcladora Cocina": (25_000, 70_000),
+    "Flexible de Conexión": (2_500, 7_000),
+    "Codo PVC": (1_500, 5_000),
+    "Caño PVC Cloacal": (8_000, 30_000),
+    "Cinta Teflón": (1_500, 4_000),
+    "Sifón Doble": (4_000, 15_000),
+    "Llave de Paso": (5_000, 18_000),
+    "Tanque de Agua": (60_000, 120_000),
+    "Manguera Reforzada": (1_500, 5_000),
+    # electricidad
+    "Cable Unipolar": (700, 3_500),
+    "Cable Taller": (1_200, 6_500),
+    "Lámpara LED": (1_500, 6_000),
+    "Tira LED": (8_000, 28_000),
+    "Tomacorriente Doble": (3_500, 12_000),
+    "Llave Térmica": (6_000, 18_000),
+    "Interruptor Diferencial": (25_000, 55_000),
+    "Cinta Aisladora": (1_000, 3_500),
+    "Zapatilla 5 Tomas": (6_000, 20_000),
+    # adhesivos
+    "Silicona Neutra": (4_500, 9_000),
+    "Silicona Acética": (3_500, 7_500),
+    "Adhesivo de Contacto": (3_500, 25_000),
+    "Adhesivo Epoxi Bicomponente": (2_500, 7_000),
+    "Pegamento Instantáneo": (1_500, 4_000),
+    "Sellador Poliuretánico": (9_000, 22_000),
+    "Espuma de Poliuretano": (6_500, 13_000),
+}
+
 # Evolucion de costos
 SALTO_ARS = (0.02, 0.05)    # suba por actualizacion en lista de ARS
 INTERVALO_ARS = (4, 8)      # semanas entre actualizaciones en ARS
@@ -56,6 +126,13 @@ def cargar_config():
     with open(RUTA_YAML, encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
     return set(cfg["margenes_por_categoria"]), cfg["negocio"]["umbral_suba_costo"]
+
+def rango_costo(nombre, categoria):
+    """Rango (min, max) en ARS por tipo de producto; respaldo: el de categoria"""
+    tipos = [t for t in RANGO_COSTO_TIPO if nombre.startswith(t + " ")]
+    if tipos:
+        return RANGO_COSTO_TIPO[max(tipos, key=len)]
+    return RANGO_COST_ARS[categoria]
 
 def generar_tipo_cambio(fechas, rng):
     """Camina aleatoria multiplicativa con tendencia creciente"""
@@ -138,7 +215,7 @@ def simular_costos_sku(sku, moneda, costo_ini, fechas, rng, escenario, umbral):
 def generar_costos(productos, monedas, escenarios, fx0, fechas, umbral, rng):
     filas = []
     for p in productos.itertuples(index=False):
-        lo, hi = RANGO_COST_ARS[p.categoria]
+        lo, hi = rango_costo(p.nombre, p.categoria)
         costo_ars = math.exp(rng.uniform(math.log(lo), math.log(hi)))
         moneda = monedas[p.sku]
         costo_ini = round(costo_ars / fx0 if moneda == "USD" else costo_ars, 2)
@@ -192,6 +269,17 @@ def validar(productos, tc, costos, esc, fechas, umbral, cats_yaml):
         esperado = round(len(g) * PCT_USD.get(cat, 0.0))
         assert (g["moneda"] == "USD").sum() == esperado, f"Reparto de moneda incorrecta en {cat}"
     assert set(por_sku["categoria"]) <= cats_yaml, "Categoria fuera del YAML"
+
+    # costo inicial dentro del rango del tipo (en ARS, al dolar inicial)
+    inicial = costos.sort_values("fecha").drop_duplicates("sku").set_index("sku")
+    fx0 = tc["usd_ars"].iloc[0]
+    ini_ars = inicial["costo_unitario_neto"] * inicial["moneda"].map({"ARS": 1.0, "USD": fx0})
+    for p in productos.itertuples(index=False):
+        assert any(p.nombre.startswith(t + " ") for t in RANGO_COSTO_TIPO), (
+            f"Tipo sin rango en RANGO_COSTO_TIPO: {p.nombre}"
+        )
+        lo, hi = rango_costo(p.nombre, p.categoria)
+        assert lo * 0.98 <= ini_ars[p.sku] <= hi * 1.02, f"Costo inicial fuera de rango: {p.sku}"
 
     # escenarios: variacion en ARS entre la semana previa a la venta y la ultima
     assert len(esc) == N_ESCENARIOS and esc["sku"].is_unique, "Escenarios mal definidos"
