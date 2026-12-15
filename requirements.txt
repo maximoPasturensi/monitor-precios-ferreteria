@@ -1,4 +1,4 @@
-duckdb
 pandas
+numpy
 pyyaml
-faker
+duckdb
