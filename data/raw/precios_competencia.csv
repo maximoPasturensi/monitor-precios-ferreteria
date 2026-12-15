@@ -1,0 +1,3121 @@
+sku,fecha,competidor,precio_competidor_final,disponible
+ADH-0001,2025-12-08,Ferreteria Industrial Avenida,10450.00,True
+ADH-0001,2025-12-08,Mayorista Conurbano Sur,10050.00,True
+ADH-0001,2025-12-08,MercadoLibre,9500.00,True
+ADH-0001,2025-12-22,Ferreteria Industrial Avenida,10650.00,True
+ADH-0001,2025-12-22,Mayorista Conurbano Sur,10200.00,True
+ADH-0001,2025-12-22,MercadoLibre,9750.00,True
+ADH-0001,2026-01-05,Ferreteria Industrial Avenida,10450.00,True
+ADH-0001,2026-01-05,Mayorista Conurbano Sur,10300.00,True
+ADH-0001,2026-01-05,MercadoLibre,9850.00,True
+ADH-0001,2026-01-19,Ferreteria Industrial Avenida,10900.00,True
+ADH-0001,2026-01-19,Mayorista Conurbano Sur,10450.00,True
+ADH-0001,2026-01-19,MercadoLibre,10150.00,True
+ADH-0001,2026-02-02,Ferreteria Industrial Avenida,11050.00,True
+ADH-0001,2026-02-02,Mayorista Conurbano Sur,10500.00,True
+ADH-0001,2026-02-02,MercadoLibre,10300.00,True
+ADH-0001,2026-02-16,Ferreteria Industrial Avenida,10800.00,True
+ADH-0001,2026-02-16,Mayorista Conurbano Sur,10450.00,True
+ADH-0001,2026-02-16,MercadoLibre,10250.00,True
+ADH-0001,2026-03-02,Ferreteria Industrial Avenida,11050.00,True
+ADH-0001,2026-03-02,Mayorista Conurbano Sur,10850.00,True
+ADH-0001,2026-03-02,MercadoLibre,10400.00,True
+ADH-0001,2026-03-16,Ferreteria Industrial Avenida,11050.00,True
+ADH-0001,2026-03-16,Mayorista Conurbano Sur,10750.00,True
+ADH-0001,2026-03-16,MercadoLibre,10300.00,True
+ADH-0001,2026-03-30,Ferreteria Industrial Avenida,11050.00,True
+ADH-0001,2026-03-30,Mayorista Conurbano Sur,10850.00,False
+ADH-0001,2026-03-30,MercadoLibre,10300.00,True
+ADH-0001,2026-04-13,Ferreteria Industrial Avenida,11000.00,True
+ADH-0001,2026-04-13,Mayorista Conurbano Sur,10650.00,True
+ADH-0001,2026-04-13,MercadoLibre,10300.00,True
+ADH-0001,2026-04-27,Ferreteria Industrial Avenida,11500.00,True
+ADH-0001,2026-04-27,Mayorista Conurbano Sur,10950.00,True
+ADH-0001,2026-04-27,MercadoLibre,10550.00,True
+ADH-0001,2026-05-11,Ferreteria Industrial Avenida,11500.00,True
+ADH-0001,2026-05-11,Mayorista Conurbano Sur,11050.00,True
+ADH-0001,2026-05-11,MercadoLibre,10500.00,False
+ADH-0001,2026-05-25,Ferreteria Industrial Avenida,12250.00,True
+ADH-0001,2026-05-25,Mayorista Conurbano Sur,11650.00,True
+ADH-0001,2026-05-25,MercadoLibre,11000.00,True
+ADH-0001,2026-06-08,Ferreteria Industrial Avenida,12300.00,True
+ADH-0001,2026-06-08,Mayorista Conurbano Sur,11550.00,False
+ADH-0001,2026-06-08,MercadoLibre,10900.00,True
+ADH-0001,2026-06-22,Ferreteria Industrial Avenida,12200.00,True
+ADH-0001,2026-06-22,Mayorista Conurbano Sur,11550.00,True
+ADH-0001,2026-06-22,MercadoLibre,11050.00,True
+ADH-0001,2026-07-06,Ferreteria Industrial Avenida,12400.00,True
+ADH-0001,2026-07-06,Mayorista Conurbano Sur,11750.00,True
+ADH-0001,2026-07-06,MercadoLibre,11600.00,True
+ADH-0001,2026-07-20,Ferreteria Industrial Avenida,12600.00,True
+ADH-0001,2026-07-20,Mayorista Conurbano Sur,11800.00,True
+ADH-0001,2026-07-20,MercadoLibre,11500.00,True
+ADH-0001,2026-08-03,Ferreteria Industrial Avenida,12750.00,True
+ADH-0001,2026-08-03,Mayorista Conurbano Sur,11800.00,True
+ADH-0001,2026-08-03,MercadoLibre,11400.00,False
+ADH-0001,2026-08-17,Ferreteria Industrial Avenida,13150.00,True
+ADH-0001,2026-08-17,Mayorista Conurbano Sur,12150.00,True
+ADH-0001,2026-08-17,MercadoLibre,11700.00,True
+ADH-0001,2026-08-31,Ferreteria Industrial Avenida,13050.00,True
+ADH-0001,2026-08-31,Mayorista Conurbano Sur,12150.00,True
+ADH-0001,2026-08-31,MercadoLibre,11600.00,True
+ADH-0001,2026-09-14,Ferreteria Industrial Avenida,13500.00,True
+ADH-0001,2026-09-14,Mayorista Conurbano Sur,12600.00,True
+ADH-0001,2026-09-14,MercadoLibre,12200.00,True
+ADH-0001,2026-09-28,Ferreteria Industrial Avenida,13450.00,True
+ADH-0001,2026-09-28,Mayorista Conurbano Sur,13200.00,True
+ADH-0001,2026-09-28,MercadoLibre,12500.00,True
+ADH-0001,2026-10-12,Ferreteria Industrial Avenida,14000.00,True
+ADH-0001,2026-10-12,Mayorista Conurbano Sur,13600.00,True
+ADH-0001,2026-10-12,MercadoLibre,12900.00,True
+ADH-0001,2026-10-26,Ferreteria Industrial Avenida,14050.00,True
+ADH-0001,2026-10-26,Mayorista Conurbano Sur,13600.00,True
+ADH-0001,2026-10-26,MercadoLibre,13000.00,True
+ADH-0001,2026-11-09,Ferreteria Industrial Avenida,14050.00,True
+ADH-0001,2026-11-09,Mayorista Conurbano Sur,13450.00,True
+ADH-0001,2026-11-09,MercadoLibre,12900.00,True
+ADH-0001,2026-11-23,Ferreteria Industrial Avenida,14050.00,True
+ADH-0001,2026-11-23,Mayorista Conurbano Sur,13500.00,True
+ADH-0001,2026-11-23,MercadoLibre,9900.00,False
+ADH-0002,2025-12-08,Ferreteria Industrial Avenida,15000.00,True
+ADH-0002,2025-12-08,Mayorista Conurbano Sur,14650.00,True
+ADH-0002,2025-12-08,MercadoLibre,14700.00,True
+ADH-0002,2025-12-22,Ferreteria Industrial Avenida,15050.00,True
+ADH-0002,2025-12-22,Mayorista Conurbano Sur,14750.00,True
+ADH-0002,2025-12-22,MercadoLibre,14550.00,True
+ADH-0002,2026-01-05,Ferreteria Industrial Avenida,14950.00,True
+ADH-0002,2026-01-05,Mayorista Conurbano Sur,14750.00,True
+ADH-0002,2026-01-05,MercadoLibre,14500.00,True
+ADH-0002,2026-01-19,Ferreteria Industrial Avenida,14900.00,True
+ADH-0002,2026-01-19,Mayorista Conurbano Sur,14700.00,True
+ADH-0002,2026-01-19,MercadoLibre,14600.00,True
+ADH-0002,2026-02-02,Ferreteria Industrial Avenida,14950.00,True
+ADH-0002,2026-02-02,Mayorista Conurbano Sur,14650.00,True
+ADH-0002,2026-02-02,MercadoLibre,14750.00,True
+ADH-0002,2026-02-16,Ferreteria Industrial Avenida,14850.00,True
+ADH-0002,2026-02-16,Mayorista Conurbano Sur,14650.00,True
+ADH-0002,2026-02-16,MercadoLibre,14850.00,True
+ADH-0002,2026-03-02,Ferreteria Industrial Avenida,15000.00,True
+ADH-0002,2026-03-02,Mayorista Conurbano Sur,14750.00,True
+ADH-0002,2026-03-02,MercadoLibre,14700.00,True
+ADH-0002,2026-03-16,Ferreteria Industrial Avenida,15100.00,True
+ADH-0002,2026-03-16,Mayorista Conurbano Sur,14650.00,True
+ADH-0002,2026-03-16,MercadoLibre,14600.00,True
+ADH-0002,2026-03-30,Ferreteria Industrial Avenida,15100.00,True
+ADH-0002,2026-03-30,Mayorista Conurbano Sur,14750.00,True
+ADH-0002,2026-03-30,MercadoLibre,14250.00,True
+ADH-0002,2026-04-13,Ferreteria Industrial Avenida,15400.00,True
+ADH-0002,2026-04-13,Mayorista Conurbano Sur,14550.00,True
+ADH-0002,2026-04-13,MercadoLibre,14850.00,True
+ADH-0002,2026-04-27,Ferreteria Industrial Avenida,15350.00,True
+ADH-0002,2026-04-27,Mayorista Conurbano Sur,14800.00,True
+ADH-0002,2026-04-27,MercadoLibre,15000.00,False
+ADH-0002,2026-05-11,Ferreteria Industrial Avenida,15350.00,True
+ADH-0002,2026-05-11,Mayorista Conurbano Sur,14850.00,True
+ADH-0002,2026-05-11,MercadoLibre,14850.00,True
+ADH-0002,2026-05-25,Ferreteria Industrial Avenida,15450.00,True
+ADH-0002,2026-05-25,Mayorista Conurbano Sur,15250.00,False
+ADH-0002,2026-05-25,MercadoLibre,15500.00,True
+ADH-0002,2026-06-08,Ferreteria Industrial Avenida,15500.00,False
+ADH-0002,2026-06-08,Mayorista Conurbano Sur,15650.00,False
+ADH-0002,2026-06-08,MercadoLibre,15700.00,True
+ADH-0002,2026-06-22,Ferreteria Industrial Avenida,15450.00,True
+ADH-0002,2026-06-22,Mayorista Conurbano Sur,15200.00,True
+ADH-0002,2026-06-22,MercadoLibre,15700.00,True
+ADH-0002,2026-07-06,Ferreteria Industrial Avenida,15600.00,True
+ADH-0002,2026-07-06,Mayorista Conurbano Sur,15250.00,True
+ADH-0002,2026-07-06,MercadoLibre,15600.00,True
+ADH-0002,2026-07-20,Ferreteria Industrial Avenida,15950.00,True
+ADH-0002,2026-07-20,Mayorista Conurbano Sur,15500.00,True
+ADH-0002,2026-07-20,MercadoLibre,16200.00,True
+ADH-0002,2026-08-03,Ferreteria Industrial Avenida,16150.00,True
+ADH-0002,2026-08-03,Mayorista Conurbano Sur,15600.00,True
+ADH-0002,2026-08-03,MercadoLibre,16200.00,True
+ADH-0002,2026-08-17,Ferreteria Industrial Avenida,16550.00,True
+ADH-0002,2026-08-17,Mayorista Conurbano Sur,15950.00,True
+ADH-0002,2026-08-17,MercadoLibre,16450.00,False
+ADH-0002,2026-08-31,Ferreteria Industrial Avenida,16300.00,True
+ADH-0002,2026-08-31,Mayorista Conurbano Sur,16050.00,True
+ADH-0002,2026-08-31,MercadoLibre,16700.00,True
+ADH-0002,2026-09-14,Ferreteria Industrial Avenida,16600.00,True
+ADH-0002,2026-09-14,Mayorista Conurbano Sur,15950.00,True
+ADH-0002,2026-09-14,MercadoLibre,16700.00,True
+ADH-0002,2026-09-28,Ferreteria Industrial Avenida,16500.00,True
+ADH-0002,2026-09-28,Mayorista Conurbano Sur,15950.00,True
+ADH-0002,2026-09-28,MercadoLibre,16450.00,True
+ADH-0002,2026-10-12,Ferreteria Industrial Avenida,17100.00,True
+ADH-0002,2026-10-12,Mayorista Conurbano Sur,16450.00,True
+ADH-0002,2026-10-12,MercadoLibre,17200.00,True
+ADH-0002,2026-10-26,Ferreteria Industrial Avenida,16600.00,True
+ADH-0002,2026-10-26,Mayorista Conurbano Sur,16350.00,True
+ADH-0002,2026-10-26,MercadoLibre,16600.00,True
+ADH-0002,2026-11-09,Ferreteria Industrial Avenida,15750.00,True
+ADH-0002,2026-11-09,Mayorista Conurbano Sur,15750.00,True
+ADH-0002,2026-11-09,MercadoLibre,15750.00,True
+ADH-0002,2026-11-23,Ferreteria Industrial Avenida,14800.00,True
+ADH-0002,2026-11-23,Mayorista Conurbano Sur,15100.00,True
+ADH-0002,2026-11-23,MercadoLibre,14600.00,True
+ADH-0008,2025-12-08,Ferreteria Industrial Avenida,12400.00,True
+ADH-0008,2025-12-08,Mayorista Conurbano Sur,12500.00,True
+ADH-0008,2025-12-08,MercadoLibre,12400.00,True
+ADH-0008,2025-12-22,Ferreteria Industrial Avenida,12950.00,True
+ADH-0008,2025-12-22,Mayorista Conurbano Sur,13000.00,True
+ADH-0008,2025-12-22,MercadoLibre,12750.00,True
+ADH-0008,2026-01-05,Ferreteria Industrial Avenida,13650.00,True
+ADH-0008,2026-01-05,Mayorista Conurbano Sur,13600.00,True
+ADH-0008,2026-01-05,MercadoLibre,13650.00,False
+ADH-0008,2026-01-19,Ferreteria Industrial Avenida,13800.00,True
+ADH-0008,2026-01-19,Mayorista Conurbano Sur,13700.00,True
+ADH-0008,2026-01-19,MercadoLibre,13650.00,True
+ADH-0008,2026-02-02,Ferreteria Industrial Avenida,13450.00,False
+ADH-0008,2026-02-02,Mayorista Conurbano Sur,13750.00,True
+ADH-0008,2026-02-02,MercadoLibre,13600.00,True
+ADH-0008,2026-02-16,Ferreteria Industrial Avenida,13750.00,True
+ADH-0008,2026-02-16,Mayorista Conurbano Sur,13850.00,True
+ADH-0008,2026-02-16,MercadoLibre,13550.00,True
+ADH-0008,2026-03-02,Ferreteria Industrial Avenida,14500.00,True
+ADH-0008,2026-03-02,Mayorista Conurbano Sur,14350.00,True
+ADH-0008,2026-03-02,MercadoLibre,14250.00,True
+ADH-0008,2026-03-16,Ferreteria Industrial Avenida,14550.00,True
+ADH-0008,2026-03-16,Mayorista Conurbano Sur,14350.00,True
+ADH-0008,2026-03-16,MercadoLibre,14150.00,True
+ADH-0008,2026-03-30,Ferreteria Industrial Avenida,14350.00,True
+ADH-0008,2026-03-30,Mayorista Conurbano Sur,14450.00,True
+ADH-0008,2026-03-30,MercadoLibre,13950.00,True
+ADH-0008,2026-04-13,Ferreteria Industrial Avenida,14350.00,True
+ADH-0008,2026-04-13,Mayorista Conurbano Sur,14450.00,True
+ADH-0008,2026-04-13,MercadoLibre,14300.00,True
+ADH-0008,2026-04-27,Ferreteria Industrial Avenida,14600.00,True
+ADH-0008,2026-04-27,Mayorista Conurbano Sur,14600.00,True
+ADH-0008,2026-04-27,MercadoLibre,14400.00,True
+ADH-0008,2026-05-11,Ferreteria Industrial Avenida,14750.00,True
+ADH-0008,2026-05-11,Mayorista Conurbano Sur,14800.00,True
+ADH-0008,2026-05-11,MercadoLibre,14500.00,True
+ADH-0008,2026-05-25,Ferreteria Industrial Avenida,15150.00,True
+ADH-0008,2026-05-25,Mayorista Conurbano Sur,15000.00,False
+ADH-0008,2026-05-25,MercadoLibre,14850.00,True
+ADH-0008,2026-06-08,Ferreteria Industrial Avenida,15050.00,True
+ADH-0008,2026-06-08,Mayorista Conurbano Sur,15100.00,True
+ADH-0008,2026-06-08,MercadoLibre,15250.00,True
+ADH-0008,2026-06-22,Ferreteria Industrial Avenida,14900.00,True
+ADH-0008,2026-06-22,Mayorista Conurbano Sur,15050.00,False
+ADH-0008,2026-06-22,MercadoLibre,15250.00,True
+ADH-0008,2026-07-06,Ferreteria Industrial Avenida,15300.00,True
+ADH-0008,2026-07-06,Mayorista Conurbano Sur,15650.00,True
+ADH-0008,2026-07-06,MercadoLibre,15550.00,True
+ADH-0008,2026-07-20,Ferreteria Industrial Avenida,15400.00,True
+ADH-0008,2026-07-20,Mayorista Conurbano Sur,15950.00,True
+ADH-0008,2026-07-20,MercadoLibre,15550.00,True
+ADH-0008,2026-08-03,Ferreteria Industrial Avenida,15600.00,True
+ADH-0008,2026-08-03,Mayorista Conurbano Sur,15800.00,True
+ADH-0008,2026-08-03,MercadoLibre,15600.00,False
+ADH-0008,2026-08-17,Ferreteria Industrial Avenida,16100.00,True
+ADH-0008,2026-08-17,Mayorista Conurbano Sur,15800.00,True
+ADH-0008,2026-08-17,MercadoLibre,15700.00,True
+ADH-0008,2026-08-31,Ferreteria Industrial Avenida,15800.00,True
+ADH-0008,2026-08-31,Mayorista Conurbano Sur,15900.00,True
+ADH-0008,2026-08-31,MercadoLibre,15750.00,True
+ADH-0008,2026-09-14,Ferreteria Industrial Avenida,15800.00,True
+ADH-0008,2026-09-14,Mayorista Conurbano Sur,15950.00,True
+ADH-0008,2026-09-14,MercadoLibre,15800.00,True
+ADH-0008,2026-09-28,Ferreteria Industrial Avenida,16350.00,True
+ADH-0008,2026-09-28,Mayorista Conurbano Sur,16400.00,True
+ADH-0008,2026-09-28,MercadoLibre,16500.00,True
+ADH-0008,2026-10-12,Ferreteria Industrial Avenida,16300.00,True
+ADH-0008,2026-10-12,Mayorista Conurbano Sur,16400.00,True
+ADH-0008,2026-10-12,MercadoLibre,16450.00,True
+ADH-0008,2026-10-26,Ferreteria Industrial Avenida,16400.00,True
+ADH-0008,2026-10-26,Mayorista Conurbano Sur,16300.00,True
+ADH-0008,2026-10-26,MercadoLibre,16350.00,False
+ADH-0008,2026-11-09,Ferreteria Industrial Avenida,16750.00,True
+ADH-0008,2026-11-09,Mayorista Conurbano Sur,16100.00,True
+ADH-0008,2026-11-09,MercadoLibre,16150.00,True
+ADH-0008,2026-11-23,Ferreteria Industrial Avenida,16900.00,True
+ADH-0008,2026-11-23,Mayorista Conurbano Sur,16750.00,True
+ADH-0008,2026-11-23,MercadoLibre,16500.00,True
+ADH-0009,2025-12-08,Ferreteria Industrial Avenida,7000.00,True
+ADH-0009,2025-12-08,Mayorista Conurbano Sur,7350.00,True
+ADH-0009,2025-12-08,MercadoLibre,6950.00,True
+ADH-0009,2025-12-22,Ferreteria Industrial Avenida,6950.00,True
+ADH-0009,2025-12-22,Mayorista Conurbano Sur,7300.00,True
+ADH-0009,2025-12-22,MercadoLibre,7000.00,True
+ADH-0009,2026-01-05,Ferreteria Industrial Avenida,7000.00,True
+ADH-0009,2026-01-05,Mayorista Conurbano Sur,7150.00,True
+ADH-0009,2026-01-05,MercadoLibre,7100.00,True
+ADH-0009,2026-01-19,Ferreteria Industrial Avenida,7050.00,False
+ADH-0009,2026-01-19,Mayorista Conurbano Sur,7100.00,False
+ADH-0009,2026-01-19,MercadoLibre,7100.00,True
+ADH-0009,2026-02-02,Ferreteria Industrial Avenida,7250.00,False
+ADH-0009,2026-02-02,Mayorista Conurbano Sur,7250.00,True
+ADH-0009,2026-02-02,MercadoLibre,7150.00,True
+ADH-0009,2026-02-16,Ferreteria Industrial Avenida,7250.00,True
+ADH-0009,2026-02-16,Mayorista Conurbano Sur,7300.00,True
+ADH-0009,2026-02-16,MercadoLibre,7250.00,True
+ADH-0009,2026-03-02,Ferreteria Industrial Avenida,7250.00,False
+ADH-0009,2026-03-02,Mayorista Conurbano Sur,7300.00,True
+ADH-0009,2026-03-02,MercadoLibre,7200.00,True
+ADH-0009,2026-03-16,Ferreteria Industrial Avenida,7250.00,True
+ADH-0009,2026-03-16,Mayorista Conurbano Sur,7500.00,True
+ADH-0009,2026-03-16,MercadoLibre,7250.00,True
+ADH-0009,2026-03-30,Ferreteria Industrial Avenida,7550.00,True
+ADH-0009,2026-03-30,Mayorista Conurbano Sur,7700.00,True
+ADH-0009,2026-03-30,MercadoLibre,7350.00,True
+ADH-0009,2026-04-13,Ferreteria Industrial Avenida,7550.00,True
+ADH-0009,2026-04-13,Mayorista Conurbano Sur,7600.00,True
+ADH-0009,2026-04-13,MercadoLibre,7300.00,True
+ADH-0009,2026-04-27,Ferreteria Industrial Avenida,7500.00,True
+ADH-0009,2026-04-27,Mayorista Conurbano Sur,7650.00,True
+ADH-0009,2026-04-27,MercadoLibre,7200.00,True
+ADH-0009,2026-05-11,Ferreteria Industrial Avenida,7800.00,True
+ADH-0009,2026-05-11,Mayorista Conurbano Sur,7850.00,False
+ADH-0009,2026-05-11,MercadoLibre,7400.00,True
+ADH-0009,2026-05-25,Ferreteria Industrial Avenida,7750.00,True
+ADH-0009,2026-05-25,Mayorista Conurbano Sur,7850.00,True
+ADH-0009,2026-05-25,MercadoLibre,7500.00,True
+ADH-0009,2026-06-08,Ferreteria Industrial Avenida,7800.00,True
+ADH-0009,2026-06-08,Mayorista Conurbano Sur,7750.00,True
+ADH-0009,2026-06-08,MercadoLibre,7550.00,True
+ADH-0009,2026-06-22,Ferreteria Industrial Avenida,8000.00,True
+ADH-0009,2026-06-22,Mayorista Conurbano Sur,8000.00,True
+ADH-0009,2026-06-22,MercadoLibre,7750.00,True
+ADH-0009,2026-07-06,Ferreteria Industrial Avenida,8200.00,True
+ADH-0009,2026-07-06,Mayorista Conurbano Sur,8100.00,True
+ADH-0009,2026-07-06,MercadoLibre,7900.00,True
+ADH-0009,2026-07-20,Ferreteria Industrial Avenida,8100.00,True
+ADH-0009,2026-07-20,Mayorista Conurbano Sur,8050.00,True
+ADH-0009,2026-07-20,MercadoLibre,8050.00,True
+ADH-0009,2026-08-03,Ferreteria Industrial Avenida,8300.00,True
+ADH-0009,2026-08-03,Mayorista Conurbano Sur,8500.00,True
+ADH-0009,2026-08-03,MercadoLibre,8350.00,True
+ADH-0009,2026-08-17,Ferreteria Industrial Avenida,8800.00,True
+ADH-0009,2026-08-17,Mayorista Conurbano Sur,8900.00,True
+ADH-0009,2026-08-17,MercadoLibre,8750.00,True
+ADH-0009,2026-08-31,Ferreteria Industrial Avenida,8900.00,True
+ADH-0009,2026-08-31,Mayorista Conurbano Sur,9000.00,True
+ADH-0009,2026-08-31,MercadoLibre,8650.00,True
+ADH-0009,2026-09-14,Ferreteria Industrial Avenida,9000.00,True
+ADH-0009,2026-09-14,Mayorista Conurbano Sur,8950.00,True
+ADH-0009,2026-09-14,MercadoLibre,8650.00,True
+ADH-0009,2026-09-28,Ferreteria Industrial Avenida,9000.00,True
+ADH-0009,2026-09-28,Mayorista Conurbano Sur,9200.00,True
+ADH-0009,2026-09-28,MercadoLibre,8900.00,True
+ADH-0009,2026-10-12,Ferreteria Industrial Avenida,9050.00,True
+ADH-0009,2026-10-12,Mayorista Conurbano Sur,9200.00,False
+ADH-0009,2026-10-12,MercadoLibre,8900.00,True
+ADH-0009,2026-10-26,Ferreteria Industrial Avenida,9150.00,True
+ADH-0009,2026-10-26,Mayorista Conurbano Sur,9150.00,True
+ADH-0009,2026-10-26,MercadoLibre,9050.00,True
+ADH-0009,2026-11-09,Ferreteria Industrial Avenida,9000.00,True
+ADH-0009,2026-11-09,Mayorista Conurbano Sur,9300.00,True
+ADH-0009,2026-11-09,MercadoLibre,8800.00,False
+ADH-0009,2026-11-23,Ferreteria Industrial Avenida,9500.00,True
+ADH-0009,2026-11-23,Mayorista Conurbano Sur,9550.00,True
+ADH-0009,2026-11-23,MercadoLibre,9100.00,True
+ADH-0015,2025-12-08,Ferreteria Industrial Avenida,14800.00,True
+ADH-0015,2025-12-08,Mayorista Conurbano Sur,14500.00,True
+ADH-0015,2025-12-08,MercadoLibre,13900.00,True
+ADH-0015,2025-12-22,Ferreteria Industrial Avenida,15300.00,True
+ADH-0015,2025-12-22,Mayorista Conurbano Sur,14750.00,True
+ADH-0015,2025-12-22,MercadoLibre,14500.00,True
+ADH-0015,2026-01-05,Ferreteria Industrial Avenida,15400.00,True
+ADH-0015,2026-01-05,Mayorista Conurbano Sur,14800.00,True
+ADH-0015,2026-01-05,MercadoLibre,14650.00,True
+ADH-0015,2026-01-19,Ferreteria Industrial Avenida,15350.00,True
+ADH-0015,2026-01-19,Mayorista Conurbano Sur,15000.00,True
+ADH-0015,2026-01-19,MercadoLibre,14650.00,True
+ADH-0015,2026-02-02,Ferreteria Industrial Avenida,15300.00,True
+ADH-0015,2026-02-02,Mayorista Conurbano Sur,14850.00,True
+ADH-0015,2026-02-02,MercadoLibre,14650.00,True
+ADH-0015,2026-02-16,Ferreteria Industrial Avenida,16050.00,True
+ADH-0015,2026-02-16,Mayorista Conurbano Sur,15100.00,True
+ADH-0015,2026-02-16,MercadoLibre,14650.00,False
+ADH-0015,2026-03-02,Ferreteria Industrial Avenida,16300.00,True
+ADH-0015,2026-03-02,Mayorista Conurbano Sur,15050.00,True
+ADH-0015,2026-03-02,MercadoLibre,14800.00,True
+ADH-0015,2026-03-16,Ferreteria Industrial Avenida,16350.00,True
+ADH-0015,2026-03-16,Mayorista Conurbano Sur,15050.00,True
+ADH-0015,2026-03-16,MercadoLibre,15150.00,True
+ADH-0015,2026-03-30,Ferreteria Industrial Avenida,16750.00,True
+ADH-0015,2026-03-30,Mayorista Conurbano Sur,16000.00,True
+ADH-0015,2026-03-30,MercadoLibre,15700.00,True
+ADH-0015,2026-04-13,Ferreteria Industrial Avenida,16950.00,True
+ADH-0015,2026-04-13,Mayorista Conurbano Sur,15900.00,True
+ADH-0015,2026-04-13,MercadoLibre,15750.00,True
+ADH-0015,2026-04-27,Ferreteria Industrial Avenida,16900.00,True
+ADH-0015,2026-04-27,Mayorista Conurbano Sur,16100.00,True
+ADH-0015,2026-04-27,MercadoLibre,15750.00,True
+ADH-0015,2026-05-11,Ferreteria Industrial Avenida,16750.00,True
+ADH-0015,2026-05-11,Mayorista Conurbano Sur,15650.00,True
+ADH-0015,2026-05-11,MercadoLibre,15200.00,True
+ADH-0015,2026-05-25,Ferreteria Industrial Avenida,16700.00,True
+ADH-0015,2026-05-25,Mayorista Conurbano Sur,15650.00,True
+ADH-0015,2026-05-25,MercadoLibre,15100.00,True
+ADH-0015,2026-06-08,Ferreteria Industrial Avenida,17550.00,True
+ADH-0015,2026-06-08,Mayorista Conurbano Sur,16450.00,False
+ADH-0015,2026-06-08,MercadoLibre,15650.00,True
+ADH-0015,2026-06-22,Ferreteria Industrial Avenida,17650.00,True
+ADH-0015,2026-06-22,Mayorista Conurbano Sur,16500.00,True
+ADH-0015,2026-06-22,MercadoLibre,15700.00,True
+ADH-0015,2026-07-06,Ferreteria Industrial Avenida,18100.00,True
+ADH-0015,2026-07-06,Mayorista Conurbano Sur,16650.00,True
+ADH-0015,2026-07-06,MercadoLibre,16300.00,True
+ADH-0015,2026-07-20,Ferreteria Industrial Avenida,18300.00,True
+ADH-0015,2026-07-20,Mayorista Conurbano Sur,17000.00,True
+ADH-0015,2026-07-20,MercadoLibre,16450.00,True
+ADH-0015,2026-08-03,Ferreteria Industrial Avenida,18200.00,True
+ADH-0015,2026-08-03,Mayorista Conurbano Sur,17250.00,True
+ADH-0015,2026-08-03,MercadoLibre,16350.00,True
+ADH-0015,2026-08-17,Ferreteria Industrial Avenida,18400.00,True
+ADH-0015,2026-08-17,Mayorista Conurbano Sur,17950.00,True
+ADH-0015,2026-08-17,MercadoLibre,16950.00,True
+ADH-0015,2026-08-31,Ferreteria Industrial Avenida,18700.00,True
+ADH-0015,2026-08-31,Mayorista Conurbano Sur,17950.00,True
+ADH-0015,2026-08-31,MercadoLibre,16950.00,True
+ADH-0015,2026-09-14,Ferreteria Industrial Avenida,19400.00,True
+ADH-0015,2026-09-14,Mayorista Conurbano Sur,18750.00,True
+ADH-0015,2026-09-14,MercadoLibre,17550.00,True
+ADH-0015,2026-09-28,Ferreteria Industrial Avenida,19050.00,True
+ADH-0015,2026-09-28,Mayorista Conurbano Sur,18950.00,True
+ADH-0015,2026-09-28,MercadoLibre,17900.00,True
+ADH-0015,2026-10-12,Ferreteria Industrial Avenida,19050.00,True
+ADH-0015,2026-10-12,Mayorista Conurbano Sur,18950.00,True
+ADH-0015,2026-10-12,MercadoLibre,17900.00,True
+ADH-0015,2026-10-26,Ferreteria Industrial Avenida,19850.00,True
+ADH-0015,2026-10-26,Mayorista Conurbano Sur,19000.00,True
+ADH-0015,2026-10-26,MercadoLibre,18050.00,True
+ADH-0015,2026-11-09,Ferreteria Industrial Avenida,20200.00,True
+ADH-0015,2026-11-09,Mayorista Conurbano Sur,19350.00,True
+ADH-0015,2026-11-09,MercadoLibre,18200.00,True
+ADH-0015,2026-11-23,Ferreteria Industrial Avenida,19900.00,True
+ADH-0015,2026-11-23,Mayorista Conurbano Sur,19550.00,True
+ADH-0015,2026-11-23,MercadoLibre,18500.00,True
+ELE-0001,2025-12-08,Ferreteria Industrial Avenida,2350.00,True
+ELE-0001,2025-12-08,Mayorista Conurbano Sur,2300.00,True
+ELE-0001,2025-12-08,MercadoLibre,2150.00,True
+ELE-0001,2025-12-22,Ferreteria Industrial Avenida,2450.00,True
+ELE-0001,2025-12-22,Mayorista Conurbano Sur,2350.00,True
+ELE-0001,2025-12-22,MercadoLibre,2300.00,True
+ELE-0001,2026-01-05,Ferreteria Industrial Avenida,2450.00,True
+ELE-0001,2026-01-05,Mayorista Conurbano Sur,2400.00,True
+ELE-0001,2026-01-05,MercadoLibre,2250.00,True
+ELE-0001,2026-01-19,Ferreteria Industrial Avenida,2450.00,True
+ELE-0001,2026-01-19,Mayorista Conurbano Sur,2400.00,True
+ELE-0001,2026-01-19,MercadoLibre,2250.00,True
+ELE-0001,2026-02-02,Ferreteria Industrial Avenida,2450.00,True
+ELE-0001,2026-02-02,Mayorista Conurbano Sur,2400.00,True
+ELE-0001,2026-02-02,MercadoLibre,2300.00,True
+ELE-0001,2026-02-16,Ferreteria Industrial Avenida,2450.00,True
+ELE-0001,2026-02-16,Mayorista Conurbano Sur,2450.00,True
+ELE-0001,2026-02-16,MercadoLibre,2250.00,True
+ELE-0001,2026-03-02,Ferreteria Industrial Avenida,2450.00,True
+ELE-0001,2026-03-02,Mayorista Conurbano Sur,2450.00,True
+ELE-0001,2026-03-02,MercadoLibre,2300.00,True
+ELE-0001,2026-03-16,Ferreteria Industrial Avenida,2550.00,True
+ELE-0001,2026-03-16,Mayorista Conurbano Sur,2550.00,True
+ELE-0001,2026-03-16,MercadoLibre,2400.00,True
+ELE-0001,2026-03-30,Ferreteria Industrial Avenida,2550.00,True
+ELE-0001,2026-03-30,Mayorista Conurbano Sur,2550.00,True
+ELE-0001,2026-03-30,MercadoLibre,2450.00,True
+ELE-0001,2026-04-13,Ferreteria Industrial Avenida,2550.00,True
+ELE-0001,2026-04-13,Mayorista Conurbano Sur,2550.00,True
+ELE-0001,2026-04-13,MercadoLibre,2400.00,False
+ELE-0001,2026-04-27,Ferreteria Industrial Avenida,2550.00,True
+ELE-0001,2026-04-27,Mayorista Conurbano Sur,2500.00,True
+ELE-0001,2026-04-27,MercadoLibre,2350.00,True
+ELE-0001,2026-05-11,Ferreteria Industrial Avenida,2700.00,True
+ELE-0001,2026-05-11,Mayorista Conurbano Sur,2600.00,True
+ELE-0001,2026-05-11,MercadoLibre,2400.00,True
+ELE-0001,2026-05-25,Ferreteria Industrial Avenida,2650.00,True
+ELE-0001,2026-05-25,Mayorista Conurbano Sur,2600.00,True
+ELE-0001,2026-05-25,MercadoLibre,2450.00,True
+ELE-0001,2026-06-08,Ferreteria Industrial Avenida,2800.00,True
+ELE-0001,2026-06-08,Mayorista Conurbano Sur,2700.00,False
+ELE-0001,2026-06-08,MercadoLibre,2500.00,True
+ELE-0001,2026-06-22,Ferreteria Industrial Avenida,2850.00,True
+ELE-0001,2026-06-22,Mayorista Conurbano Sur,2700.00,True
+ELE-0001,2026-06-22,MercadoLibre,2550.00,True
+ELE-0001,2026-07-06,Ferreteria Industrial Avenida,2850.00,True
+ELE-0001,2026-07-06,Mayorista Conurbano Sur,2700.00,False
+ELE-0001,2026-07-06,MercadoLibre,2600.00,True
+ELE-0001,2026-07-20,Ferreteria Industrial Avenida,2800.00,True
+ELE-0001,2026-07-20,Mayorista Conurbano Sur,2700.00,True
+ELE-0001,2026-07-20,MercadoLibre,2600.00,False
+ELE-0001,2026-08-03,Ferreteria Industrial Avenida,2900.00,True
+ELE-0001,2026-08-03,Mayorista Conurbano Sur,2850.00,False
+ELE-0001,2026-08-03,MercadoLibre,2700.00,True
+ELE-0001,2026-08-17,Ferreteria Industrial Avenida,2900.00,True
+ELE-0001,2026-08-17,Mayorista Conurbano Sur,2800.00,True
+ELE-0001,2026-08-17,MercadoLibre,2700.00,False
+ELE-0001,2026-08-31,Ferreteria Industrial Avenida,2950.00,True
+ELE-0001,2026-08-31,Mayorista Conurbano Sur,2850.00,True
+ELE-0001,2026-08-31,MercadoLibre,2750.00,True
+ELE-0001,2026-09-14,Ferreteria Industrial Avenida,2900.00,True
+ELE-0001,2026-09-14,Mayorista Conurbano Sur,2900.00,True
+ELE-0001,2026-09-14,MercadoLibre,2750.00,False
+ELE-0001,2026-09-28,Ferreteria Industrial Avenida,3000.00,True
+ELE-0001,2026-09-28,Mayorista Conurbano Sur,3000.00,True
+ELE-0001,2026-09-28,MercadoLibre,2850.00,True
+ELE-0001,2026-10-12,Ferreteria Industrial Avenida,3000.00,True
+ELE-0001,2026-10-12,Mayorista Conurbano Sur,3000.00,True
+ELE-0001,2026-10-12,MercadoLibre,2800.00,True
+ELE-0001,2026-10-26,Ferreteria Industrial Avenida,3000.00,True
+ELE-0001,2026-10-26,Mayorista Conurbano Sur,3000.00,True
+ELE-0001,2026-10-26,MercadoLibre,2750.00,True
+ELE-0001,2026-11-09,Ferreteria Industrial Avenida,3000.00,True
+ELE-0001,2026-11-09,Mayorista Conurbano Sur,2950.00,True
+ELE-0001,2026-11-09,MercadoLibre,2750.00,True
+ELE-0001,2026-11-23,Ferreteria Industrial Avenida,3150.00,True
+ELE-0001,2026-11-23,Mayorista Conurbano Sur,3050.00,True
+ELE-0001,2026-11-23,MercadoLibre,2850.00,True
+ELE-0003,2025-12-08,Ferreteria Industrial Avenida,4800.00,True
+ELE-0003,2025-12-08,Mayorista Conurbano Sur,4700.00,True
+ELE-0003,2025-12-08,MercadoLibre,4550.00,True
+ELE-0003,2025-12-22,Ferreteria Industrial Avenida,4750.00,False
+ELE-0003,2025-12-22,Mayorista Conurbano Sur,4650.00,True
+ELE-0003,2025-12-22,MercadoLibre,4600.00,True
+ELE-0003,2026-01-05,Ferreteria Industrial Avenida,4650.00,True
+ELE-0003,2026-01-05,Mayorista Conurbano Sur,4700.00,True
+ELE-0003,2026-01-05,MercadoLibre,4650.00,True
+ELE-0003,2026-01-19,Ferreteria Industrial Avenida,4750.00,True
+ELE-0003,2026-01-19,Mayorista Conurbano Sur,4750.00,True
+ELE-0003,2026-01-19,MercadoLibre,4550.00,True
+ELE-0003,2026-02-02,Ferreteria Industrial Avenida,4800.00,True
+ELE-0003,2026-02-02,Mayorista Conurbano Sur,4700.00,True
+ELE-0003,2026-02-02,MercadoLibre,4600.00,True
+ELE-0003,2026-02-16,Ferreteria Industrial Avenida,4750.00,True
+ELE-0003,2026-02-16,Mayorista Conurbano Sur,4750.00,False
+ELE-0003,2026-02-16,MercadoLibre,4700.00,True
+ELE-0003,2026-03-02,Ferreteria Industrial Avenida,4700.00,True
+ELE-0003,2026-03-02,Mayorista Conurbano Sur,4700.00,True
+ELE-0003,2026-03-02,MercadoLibre,4700.00,True
+ELE-0003,2026-03-16,Ferreteria Industrial Avenida,4750.00,True
+ELE-0003,2026-03-16,Mayorista Conurbano Sur,4650.00,True
+ELE-0003,2026-03-16,MercadoLibre,4650.00,True
+ELE-0003,2026-03-30,Ferreteria Industrial Avenida,4850.00,True
+ELE-0003,2026-03-30,Mayorista Conurbano Sur,4650.00,True
+ELE-0003,2026-03-30,MercadoLibre,4700.00,True
+ELE-0003,2026-04-13,Ferreteria Industrial Avenida,4850.00,True
+ELE-0003,2026-04-13,Mayorista Conurbano Sur,4700.00,True
+ELE-0003,2026-04-13,MercadoLibre,4600.00,True
+ELE-0003,2026-04-27,Ferreteria Industrial Avenida,4750.00,True
+ELE-0003,2026-04-27,Mayorista Conurbano Sur,4600.00,True
+ELE-0003,2026-04-27,MercadoLibre,4600.00,True
+ELE-0003,2026-05-11,Ferreteria Industrial Avenida,4800.00,True
+ELE-0003,2026-05-11,Mayorista Conurbano Sur,4650.00,True
+ELE-0003,2026-05-11,MercadoLibre,4550.00,True
+ELE-0003,2026-05-25,Ferreteria Industrial Avenida,4800.00,True
+ELE-0003,2026-05-25,Mayorista Conurbano Sur,4600.00,True
+ELE-0003,2026-05-25,MercadoLibre,4550.00,True
+ELE-0003,2026-06-08,Ferreteria Industrial Avenida,5000.00,True
+ELE-0003,2026-06-08,Mayorista Conurbano Sur,4750.00,True
+ELE-0003,2026-06-08,MercadoLibre,4750.00,True
+ELE-0003,2026-06-22,Ferreteria Industrial Avenida,4900.00,True
+ELE-0003,2026-06-22,Mayorista Conurbano Sur,4750.00,True
+ELE-0003,2026-06-22,MercadoLibre,4750.00,True
+ELE-0003,2026-07-06,Ferreteria Industrial Avenida,4900.00,True
+ELE-0003,2026-07-06,Mayorista Conurbano Sur,4800.00,True
+ELE-0003,2026-07-06,MercadoLibre,4800.00,True
+ELE-0003,2026-07-20,Ferreteria Industrial Avenida,5000.00,True
+ELE-0003,2026-07-20,Mayorista Conurbano Sur,4850.00,True
+ELE-0003,2026-07-20,MercadoLibre,4750.00,True
+ELE-0003,2026-08-03,Ferreteria Industrial Avenida,5050.00,True
+ELE-0003,2026-08-03,Mayorista Conurbano Sur,4950.00,True
+ELE-0003,2026-08-03,MercadoLibre,4900.00,True
+ELE-0003,2026-08-17,Ferreteria Industrial Avenida,5150.00,True
+ELE-0003,2026-08-17,Mayorista Conurbano Sur,5050.00,True
+ELE-0003,2026-08-17,MercadoLibre,5000.00,True
+ELE-0003,2026-08-31,Ferreteria Industrial Avenida,5150.00,True
+ELE-0003,2026-08-31,Mayorista Conurbano Sur,5000.00,True
+ELE-0003,2026-08-31,MercadoLibre,5050.00,True
+ELE-0003,2026-09-14,Ferreteria Industrial Avenida,5150.00,True
+ELE-0003,2026-09-14,Mayorista Conurbano Sur,5000.00,True
+ELE-0003,2026-09-14,MercadoLibre,4950.00,True
+ELE-0003,2026-09-28,Ferreteria Industrial Avenida,5100.00,True
+ELE-0003,2026-09-28,Mayorista Conurbano Sur,5000.00,True
+ELE-0003,2026-09-28,MercadoLibre,5050.00,True
+ELE-0003,2026-10-12,Ferreteria Industrial Avenida,5100.00,True
+ELE-0003,2026-10-12,Mayorista Conurbano Sur,5050.00,True
+ELE-0003,2026-10-12,MercadoLibre,5100.00,True
+ELE-0003,2026-10-26,Ferreteria Industrial Avenida,5450.00,True
+ELE-0003,2026-10-26,Mayorista Conurbano Sur,5500.00,True
+ELE-0003,2026-10-26,MercadoLibre,5500.00,True
+ELE-0003,2026-11-09,Ferreteria Industrial Avenida,5800.00,True
+ELE-0003,2026-11-09,Mayorista Conurbano Sur,5800.00,True
+ELE-0003,2026-11-09,MercadoLibre,5900.00,False
+ELE-0003,2026-11-23,Ferreteria Industrial Avenida,6400.00,True
+ELE-0003,2026-11-23,Mayorista Conurbano Sur,6400.00,True
+ELE-0003,2026-11-23,MercadoLibre,6500.00,True
+ELE-0008,2025-12-08,Ferreteria Industrial Avenida,3300.00,True
+ELE-0008,2025-12-08,Mayorista Conurbano Sur,3100.00,False
+ELE-0008,2025-12-08,MercadoLibre,3300.00,True
+ELE-0008,2025-12-22,Ferreteria Industrial Avenida,3350.00,True
+ELE-0008,2025-12-22,Mayorista Conurbano Sur,3250.00,True
+ELE-0008,2025-12-22,MercadoLibre,3350.00,False
+ELE-0008,2026-01-05,Ferreteria Industrial Avenida,3400.00,True
+ELE-0008,2026-01-05,Mayorista Conurbano Sur,3250.00,False
+ELE-0008,2026-01-05,MercadoLibre,3350.00,True
+ELE-0008,2026-01-19,Ferreteria Industrial Avenida,3350.00,True
+ELE-0008,2026-01-19,Mayorista Conurbano Sur,3250.00,True
+ELE-0008,2026-01-19,MercadoLibre,3300.00,True
+ELE-0008,2026-02-02,Ferreteria Industrial Avenida,3300.00,True
+ELE-0008,2026-02-02,Mayorista Conurbano Sur,3250.00,True
+ELE-0008,2026-02-02,MercadoLibre,3300.00,True
+ELE-0008,2026-02-16,Ferreteria Industrial Avenida,3400.00,True
+ELE-0008,2026-02-16,Mayorista Conurbano Sur,3300.00,True
+ELE-0008,2026-02-16,MercadoLibre,3350.00,True
+ELE-0008,2026-03-02,Ferreteria Industrial Avenida,3400.00,True
+ELE-0008,2026-03-02,Mayorista Conurbano Sur,3350.00,True
+ELE-0008,2026-03-02,MercadoLibre,3350.00,True
+ELE-0008,2026-03-16,Ferreteria Industrial Avenida,3500.00,True
+ELE-0008,2026-03-16,Mayorista Conurbano Sur,3300.00,True
+ELE-0008,2026-03-16,MercadoLibre,3450.00,True
+ELE-0008,2026-03-30,Ferreteria Industrial Avenida,3500.00,True
+ELE-0008,2026-03-30,Mayorista Conurbano Sur,3300.00,True
+ELE-0008,2026-03-30,MercadoLibre,3450.00,True
+ELE-0008,2026-04-13,Ferreteria Industrial Avenida,3550.00,True
+ELE-0008,2026-04-13,Mayorista Conurbano Sur,3450.00,False
+ELE-0008,2026-04-13,MercadoLibre,3500.00,True
+ELE-0008,2026-04-27,Ferreteria Industrial Avenida,3500.00,True
+ELE-0008,2026-04-27,Mayorista Conurbano Sur,3450.00,True
+ELE-0008,2026-04-27,MercadoLibre,3550.00,True
+ELE-0008,2026-05-11,Ferreteria Industrial Avenida,3750.00,True
+ELE-0008,2026-05-11,Mayorista Conurbano Sur,3550.00,False
+ELE-0008,2026-05-11,MercadoLibre,3650.00,True
+ELE-0008,2026-05-25,Ferreteria Industrial Avenida,3750.00,True
+ELE-0008,2026-05-25,Mayorista Conurbano Sur,3600.00,True
+ELE-0008,2026-05-25,MercadoLibre,3650.00,True
+ELE-0008,2026-06-08,Ferreteria Industrial Avenida,3750.00,True
+ELE-0008,2026-06-08,Mayorista Conurbano Sur,3550.00,True
+ELE-0008,2026-06-08,MercadoLibre,3700.00,True
+ELE-0008,2026-06-22,Ferreteria Industrial Avenida,3800.00,True
+ELE-0008,2026-06-22,Mayorista Conurbano Sur,3600.00,True
+ELE-0008,2026-06-22,MercadoLibre,3700.00,True
+ELE-0008,2026-07-06,Ferreteria Industrial Avenida,3950.00,True
+ELE-0008,2026-07-06,Mayorista Conurbano Sur,3750.00,True
+ELE-0008,2026-07-06,MercadoLibre,3800.00,True
+ELE-0008,2026-07-20,Ferreteria Industrial Avenida,3850.00,True
+ELE-0008,2026-07-20,Mayorista Conurbano Sur,3750.00,True
+ELE-0008,2026-07-20,MercadoLibre,3750.00,True
+ELE-0008,2026-08-03,Ferreteria Industrial Avenida,3900.00,True
+ELE-0008,2026-08-03,Mayorista Conurbano Sur,3650.00,True
+ELE-0008,2026-08-03,MercadoLibre,3750.00,True
+ELE-0008,2026-08-17,Ferreteria Industrial Avenida,3900.00,True
+ELE-0008,2026-08-17,Mayorista Conurbano Sur,3700.00,True
+ELE-0008,2026-08-17,MercadoLibre,3750.00,True
+ELE-0008,2026-08-31,Ferreteria Industrial Avenida,4000.00,True
+ELE-0008,2026-08-31,Mayorista Conurbano Sur,3750.00,True
+ELE-0008,2026-08-31,MercadoLibre,3850.00,True
+ELE-0008,2026-09-14,Ferreteria Industrial Avenida,4050.00,True
+ELE-0008,2026-09-14,Mayorista Conurbano Sur,3800.00,False
+ELE-0008,2026-09-14,MercadoLibre,3850.00,True
+ELE-0008,2026-09-28,Ferreteria Industrial Avenida,4150.00,True
+ELE-0008,2026-09-28,Mayorista Conurbano Sur,3900.00,True
+ELE-0008,2026-09-28,MercadoLibre,3950.00,True
+ELE-0008,2026-10-12,Ferreteria Industrial Avenida,4100.00,True
+ELE-0008,2026-10-12,Mayorista Conurbano Sur,3900.00,True
+ELE-0008,2026-10-12,MercadoLibre,4050.00,True
+ELE-0008,2026-10-26,Ferreteria Industrial Avenida,4150.00,True
+ELE-0008,2026-10-26,Mayorista Conurbano Sur,3850.00,True
+ELE-0008,2026-10-26,MercadoLibre,4000.00,True
+ELE-0008,2026-11-09,Ferreteria Industrial Avenida,4150.00,True
+ELE-0008,2026-11-09,Mayorista Conurbano Sur,3950.00,False
+ELE-0008,2026-11-09,MercadoLibre,3950.00,True
+ELE-0008,2026-11-23,Ferreteria Industrial Avenida,4250.00,True
+ELE-0008,2026-11-23,Mayorista Conurbano Sur,4000.00,True
+ELE-0008,2026-11-23,MercadoLibre,4050.00,True
+ELE-0010,2025-12-08,Ferreteria Industrial Avenida,2800.00,True
+ELE-0010,2025-12-08,Mayorista Conurbano Sur,2600.00,True
+ELE-0010,2025-12-08,MercadoLibre,2700.00,True
+ELE-0010,2025-12-22,Ferreteria Industrial Avenida,2800.00,True
+ELE-0010,2025-12-22,Mayorista Conurbano Sur,2650.00,True
+ELE-0010,2025-12-22,MercadoLibre,2700.00,True
+ELE-0010,2026-01-05,Ferreteria Industrial Avenida,2750.00,False
+ELE-0010,2026-01-05,Mayorista Conurbano Sur,2600.00,True
+ELE-0010,2026-01-05,MercadoLibre,2700.00,True
+ELE-0010,2026-01-19,Ferreteria Industrial Avenida,2750.00,True
+ELE-0010,2026-01-19,Mayorista Conurbano Sur,2600.00,False
+ELE-0010,2026-01-19,MercadoLibre,2700.00,True
+ELE-0010,2026-02-02,Ferreteria Industrial Avenida,2750.00,True
+ELE-0010,2026-02-02,Mayorista Conurbano Sur,2600.00,True
+ELE-0010,2026-02-02,MercadoLibre,2650.00,True
+ELE-0010,2026-02-16,Ferreteria Industrial Avenida,2850.00,True
+ELE-0010,2026-02-16,Mayorista Conurbano Sur,2600.00,True
+ELE-0010,2026-02-16,MercadoLibre,2700.00,True
+ELE-0010,2026-03-02,Ferreteria Industrial Avenida,2850.00,True
+ELE-0010,2026-03-02,Mayorista Conurbano Sur,2650.00,True
+ELE-0010,2026-03-02,MercadoLibre,2700.00,True
+ELE-0010,2026-03-16,Ferreteria Industrial Avenida,2900.00,False
+ELE-0010,2026-03-16,Mayorista Conurbano Sur,2700.00,True
+ELE-0010,2026-03-16,MercadoLibre,2800.00,True
+ELE-0010,2026-03-30,Ferreteria Industrial Avenida,2900.00,True
+ELE-0010,2026-03-30,Mayorista Conurbano Sur,2700.00,True
+ELE-0010,2026-03-30,MercadoLibre,2800.00,True
+ELE-0010,2026-04-13,Ferreteria Industrial Avenida,3000.00,True
+ELE-0010,2026-04-13,Mayorista Conurbano Sur,2750.00,True
+ELE-0010,2026-04-13,MercadoLibre,2850.00,True
+ELE-0010,2026-04-27,Ferreteria Industrial Avenida,2950.00,True
+ELE-0010,2026-04-27,Mayorista Conurbano Sur,2750.00,True
+ELE-0010,2026-04-27,MercadoLibre,2900.00,False
+ELE-0010,2026-05-11,Ferreteria Industrial Avenida,3000.00,True
+ELE-0010,2026-05-11,Mayorista Conurbano Sur,2750.00,True
+ELE-0010,2026-05-11,MercadoLibre,2850.00,False
+ELE-0010,2026-05-25,Ferreteria Industrial Avenida,3000.00,True
+ELE-0010,2026-05-25,Mayorista Conurbano Sur,2800.00,True
+ELE-0010,2026-05-25,MercadoLibre,2900.00,True
+ELE-0010,2026-06-08,Ferreteria Industrial Avenida,3100.00,True
+ELE-0010,2026-06-08,Mayorista Conurbano Sur,2850.00,True
+ELE-0010,2026-06-08,MercadoLibre,3000.00,True
+ELE-0010,2026-06-22,Ferreteria Industrial Avenida,3100.00,True
+ELE-0010,2026-06-22,Mayorista Conurbano Sur,2900.00,True
+ELE-0010,2026-06-22,MercadoLibre,2950.00,True
+ELE-0010,2026-07-06,Ferreteria Industrial Avenida,3100.00,True
+ELE-0010,2026-07-06,Mayorista Conurbano Sur,2850.00,True
+ELE-0010,2026-07-06,MercadoLibre,2950.00,True
+ELE-0010,2026-07-20,Ferreteria Industrial Avenida,3150.00,True
+ELE-0010,2026-07-20,Mayorista Conurbano Sur,2900.00,True
+ELE-0010,2026-07-20,MercadoLibre,3000.00,True
+ELE-0010,2026-08-03,Ferreteria Industrial Avenida,3250.00,True
+ELE-0010,2026-08-03,Mayorista Conurbano Sur,3000.00,True
+ELE-0010,2026-08-03,MercadoLibre,3000.00,True
+ELE-0010,2026-08-17,Ferreteria Industrial Avenida,3200.00,True
+ELE-0010,2026-08-17,Mayorista Conurbano Sur,3000.00,True
+ELE-0010,2026-08-17,MercadoLibre,3050.00,True
+ELE-0010,2026-08-31,Ferreteria Industrial Avenida,3250.00,True
+ELE-0010,2026-08-31,Mayorista Conurbano Sur,3100.00,True
+ELE-0010,2026-08-31,MercadoLibre,3100.00,True
+ELE-0010,2026-09-14,Ferreteria Industrial Avenida,3300.00,True
+ELE-0010,2026-09-14,Mayorista Conurbano Sur,3100.00,True
+ELE-0010,2026-09-14,MercadoLibre,3150.00,True
+ELE-0010,2026-09-28,Ferreteria Industrial Avenida,3400.00,False
+ELE-0010,2026-09-28,Mayorista Conurbano Sur,3200.00,True
+ELE-0010,2026-09-28,MercadoLibre,3200.00,True
+ELE-0010,2026-10-12,Ferreteria Industrial Avenida,3300.00,True
+ELE-0010,2026-10-12,Mayorista Conurbano Sur,3200.00,True
+ELE-0010,2026-10-12,MercadoLibre,3250.00,True
+ELE-0010,2026-10-26,Ferreteria Industrial Avenida,3150.00,True
+ELE-0010,2026-10-26,Mayorista Conurbano Sur,3000.00,True
+ELE-0010,2026-10-26,MercadoLibre,3050.00,True
+ELE-0010,2026-11-09,Ferreteria Industrial Avenida,2900.00,True
+ELE-0010,2026-11-09,Mayorista Conurbano Sur,2800.00,True
+ELE-0010,2026-11-09,MercadoLibre,2850.00,True
+ELE-0010,2026-11-23,Ferreteria Industrial Avenida,2600.00,True
+ELE-0010,2026-11-23,Mayorista Conurbano Sur,2600.00,True
+ELE-0010,2026-11-23,MercadoLibre,2700.00,True
+ELE-0012,2025-12-08,Ferreteria Industrial Avenida,2950.00,True
+ELE-0012,2025-12-08,Mayorista Conurbano Sur,2950.00,True
+ELE-0012,2025-12-08,MercadoLibre,2850.00,True
+ELE-0012,2025-12-22,Ferreteria Industrial Avenida,3000.00,False
+ELE-0012,2025-12-22,Mayorista Conurbano Sur,2950.00,True
+ELE-0012,2025-12-22,MercadoLibre,2850.00,True
+ELE-0012,2026-01-05,Ferreteria Industrial Avenida,3000.00,True
+ELE-0012,2026-01-05,Mayorista Conurbano Sur,3000.00,True
+ELE-0012,2026-01-05,MercadoLibre,2800.00,True
+ELE-0012,2026-01-19,Ferreteria Industrial Avenida,3050.00,True
+ELE-0012,2026-01-19,Mayorista Conurbano Sur,2950.00,True
+ELE-0012,2026-01-19,MercadoLibre,2800.00,True
+ELE-0012,2026-02-02,Ferreteria Industrial Avenida,3050.00,True
+ELE-0012,2026-02-02,Mayorista Conurbano Sur,3000.00,False
+ELE-0012,2026-02-02,MercadoLibre,2750.00,True
+ELE-0012,2026-02-16,Ferreteria Industrial Avenida,3050.00,True
+ELE-0012,2026-02-16,Mayorista Conurbano Sur,3100.00,True
+ELE-0012,2026-02-16,MercadoLibre,2900.00,False
+ELE-0012,2026-03-02,Ferreteria Industrial Avenida,3100.00,True
+ELE-0012,2026-03-02,Mayorista Conurbano Sur,3100.00,True
+ELE-0012,2026-03-02,MercadoLibre,2950.00,True
+ELE-0012,2026-03-16,Ferreteria Industrial Avenida,3200.00,True
+ELE-0012,2026-03-16,Mayorista Conurbano Sur,3100.00,True
+ELE-0012,2026-03-16,MercadoLibre,3050.00,True
+ELE-0012,2026-03-30,Ferreteria Industrial Avenida,3150.00,True
+ELE-0012,2026-03-30,Mayorista Conurbano Sur,3150.00,True
+ELE-0012,2026-03-30,MercadoLibre,3050.00,True
+ELE-0012,2026-04-13,Ferreteria Industrial Avenida,3250.00,True
+ELE-0012,2026-04-13,Mayorista Conurbano Sur,3150.00,True
+ELE-0012,2026-04-13,MercadoLibre,3100.00,True
+ELE-0012,2026-04-27,Ferreteria Industrial Avenida,3250.00,True
+ELE-0012,2026-04-27,Mayorista Conurbano Sur,3250.00,True
+ELE-0012,2026-04-27,MercadoLibre,3100.00,True
+ELE-0012,2026-05-11,Ferreteria Industrial Avenida,3250.00,True
+ELE-0012,2026-05-11,Mayorista Conurbano Sur,3300.00,True
+ELE-0012,2026-05-11,MercadoLibre,3150.00,False
+ELE-0012,2026-05-25,Ferreteria Industrial Avenida,3250.00,True
+ELE-0012,2026-05-25,Mayorista Conurbano Sur,3300.00,True
+ELE-0012,2026-05-25,MercadoLibre,3100.00,True
+ELE-0012,2026-06-08,Ferreteria Industrial Avenida,3400.00,True
+ELE-0012,2026-06-08,Mayorista Conurbano Sur,3300.00,False
+ELE-0012,2026-06-08,MercadoLibre,3150.00,True
+ELE-0012,2026-06-22,Ferreteria Industrial Avenida,3350.00,True
+ELE-0012,2026-06-22,Mayorista Conurbano Sur,3300.00,True
+ELE-0012,2026-06-22,MercadoLibre,3150.00,True
+ELE-0012,2026-07-06,Ferreteria Industrial Avenida,3550.00,True
+ELE-0012,2026-07-06,Mayorista Conurbano Sur,3500.00,True
+ELE-0012,2026-07-06,MercadoLibre,3350.00,True
+ELE-0012,2026-07-20,Ferreteria Industrial Avenida,3500.00,True
+ELE-0012,2026-07-20,Mayorista Conurbano Sur,3500.00,True
+ELE-0012,2026-07-20,MercadoLibre,3350.00,True
+ELE-0012,2026-08-03,Ferreteria Industrial Avenida,3400.00,False
+ELE-0012,2026-08-03,Mayorista Conurbano Sur,3500.00,True
+ELE-0012,2026-08-03,MercadoLibre,3300.00,True
+ELE-0012,2026-08-17,Ferreteria Industrial Avenida,3450.00,True
+ELE-0012,2026-08-17,Mayorista Conurbano Sur,3500.00,True
+ELE-0012,2026-08-17,MercadoLibre,3250.00,True
+ELE-0012,2026-08-31,Ferreteria Industrial Avenida,3550.00,False
+ELE-0012,2026-08-31,Mayorista Conurbano Sur,3650.00,True
+ELE-0012,2026-08-31,MercadoLibre,3400.00,True
+ELE-0012,2026-09-14,Ferreteria Industrial Avenida,3600.00,True
+ELE-0012,2026-09-14,Mayorista Conurbano Sur,3650.00,True
+ELE-0012,2026-09-14,MercadoLibre,3400.00,True
+ELE-0012,2026-09-28,Ferreteria Industrial Avenida,3700.00,True
+ELE-0012,2026-09-28,Mayorista Conurbano Sur,3850.00,True
+ELE-0012,2026-09-28,MercadoLibre,3650.00,True
+ELE-0012,2026-10-12,Ferreteria Industrial Avenida,3700.00,True
+ELE-0012,2026-10-12,Mayorista Conurbano Sur,3850.00,True
+ELE-0012,2026-10-12,MercadoLibre,3600.00,True
+ELE-0012,2026-10-26,Ferreteria Industrial Avenida,3750.00,True
+ELE-0012,2026-10-26,Mayorista Conurbano Sur,3900.00,True
+ELE-0012,2026-10-26,MercadoLibre,3700.00,True
+ELE-0012,2026-11-09,Ferreteria Industrial Avenida,3750.00,True
+ELE-0012,2026-11-09,Mayorista Conurbano Sur,3850.00,True
+ELE-0012,2026-11-09,MercadoLibre,3700.00,True
+ELE-0012,2026-11-23,Ferreteria Industrial Avenida,3900.00,True
+ELE-0012,2026-11-23,Mayorista Conurbano Sur,3850.00,True
+ELE-0012,2026-11-23,MercadoLibre,3750.00,True
+ELE-0017,2025-12-08,Ferreteria Industrial Avenida,2650.00,True
+ELE-0017,2025-12-08,Mayorista Conurbano Sur,2700.00,True
+ELE-0017,2025-12-08,MercadoLibre,2650.00,True
+ELE-0017,2025-12-22,Ferreteria Industrial Avenida,2700.00,True
+ELE-0017,2025-12-22,Mayorista Conurbano Sur,2700.00,True
+ELE-0017,2025-12-22,MercadoLibre,2650.00,True
+ELE-0017,2026-01-05,Ferreteria Industrial Avenida,2750.00,True
+ELE-0017,2026-01-05,Mayorista Conurbano Sur,2700.00,True
+ELE-0017,2026-01-05,MercadoLibre,2750.00,True
+ELE-0017,2026-01-19,Ferreteria Industrial Avenida,2750.00,True
+ELE-0017,2026-01-19,Mayorista Conurbano Sur,2700.00,True
+ELE-0017,2026-01-19,MercadoLibre,2700.00,True
+ELE-0017,2026-02-02,Ferreteria Industrial Avenida,2700.00,True
+ELE-0017,2026-02-02,Mayorista Conurbano Sur,2700.00,True
+ELE-0017,2026-02-02,MercadoLibre,2700.00,True
+ELE-0017,2026-02-16,Ferreteria Industrial Avenida,2800.00,True
+ELE-0017,2026-02-16,Mayorista Conurbano Sur,2700.00,True
+ELE-0017,2026-02-16,MercadoLibre,2750.00,True
+ELE-0017,2026-03-02,Ferreteria Industrial Avenida,2800.00,True
+ELE-0017,2026-03-02,Mayorista Conurbano Sur,2700.00,True
+ELE-0017,2026-03-02,MercadoLibre,2750.00,True
+ELE-0017,2026-03-16,Ferreteria Industrial Avenida,2900.00,True
+ELE-0017,2026-03-16,Mayorista Conurbano Sur,2850.00,True
+ELE-0017,2026-03-16,MercadoLibre,2850.00,True
+ELE-0017,2026-03-30,Ferreteria Industrial Avenida,2850.00,True
+ELE-0017,2026-03-30,Mayorista Conurbano Sur,2800.00,True
+ELE-0017,2026-03-30,MercadoLibre,2800.00,True
+ELE-0017,2026-04-13,Ferreteria Industrial Avenida,2850.00,True
+ELE-0017,2026-04-13,Mayorista Conurbano Sur,2850.00,True
+ELE-0017,2026-04-13,MercadoLibre,2800.00,True
+ELE-0017,2026-04-27,Ferreteria Industrial Avenida,2850.00,True
+ELE-0017,2026-04-27,Mayorista Conurbano Sur,2900.00,True
+ELE-0017,2026-04-27,MercadoLibre,2800.00,False
+ELE-0017,2026-05-11,Ferreteria Industrial Avenida,2950.00,False
+ELE-0017,2026-05-11,Mayorista Conurbano Sur,3000.00,True
+ELE-0017,2026-05-11,MercadoLibre,2900.00,False
+ELE-0017,2026-05-25,Ferreteria Industrial Avenida,2950.00,True
+ELE-0017,2026-05-25,Mayorista Conurbano Sur,3000.00,True
+ELE-0017,2026-05-25,MercadoLibre,2900.00,True
+ELE-0017,2026-06-08,Ferreteria Industrial Avenida,3150.00,True
+ELE-0017,2026-06-08,Mayorista Conurbano Sur,3150.00,True
+ELE-0017,2026-06-08,MercadoLibre,3000.00,True
+ELE-0017,2026-06-22,Ferreteria Industrial Avenida,3100.00,True
+ELE-0017,2026-06-22,Mayorista Conurbano Sur,3050.00,True
+ELE-0017,2026-06-22,MercadoLibre,3000.00,True
+ELE-0017,2026-07-06,Ferreteria Industrial Avenida,3200.00,False
+ELE-0017,2026-07-06,Mayorista Conurbano Sur,3050.00,True
+ELE-0017,2026-07-06,MercadoLibre,3000.00,True
+ELE-0017,2026-07-20,Ferreteria Industrial Avenida,3200.00,True
+ELE-0017,2026-07-20,Mayorista Conurbano Sur,3050.00,True
+ELE-0017,2026-07-20,MercadoLibre,3050.00,True
+ELE-0017,2026-08-03,Ferreteria Industrial Avenida,3300.00,True
+ELE-0017,2026-08-03,Mayorista Conurbano Sur,3200.00,True
+ELE-0017,2026-08-03,MercadoLibre,3150.00,True
+ELE-0017,2026-08-17,Ferreteria Industrial Avenida,3300.00,True
+ELE-0017,2026-08-17,Mayorista Conurbano Sur,3200.00,True
+ELE-0017,2026-08-17,MercadoLibre,3200.00,True
+ELE-0017,2026-08-31,Ferreteria Industrial Avenida,3250.00,True
+ELE-0017,2026-08-31,Mayorista Conurbano Sur,3200.00,True
+ELE-0017,2026-08-31,MercadoLibre,3200.00,False
+ELE-0017,2026-09-14,Ferreteria Industrial Avenida,3250.00,True
+ELE-0017,2026-09-14,Mayorista Conurbano Sur,3200.00,True
+ELE-0017,2026-09-14,MercadoLibre,3300.00,True
+ELE-0017,2026-09-28,Ferreteria Industrial Avenida,3400.00,True
+ELE-0017,2026-09-28,Mayorista Conurbano Sur,3350.00,True
+ELE-0017,2026-09-28,MercadoLibre,3350.00,True
+ELE-0017,2026-10-12,Ferreteria Industrial Avenida,3350.00,True
+ELE-0017,2026-10-12,Mayorista Conurbano Sur,3400.00,True
+ELE-0017,2026-10-12,MercadoLibre,3250.00,False
+ELE-0017,2026-10-26,Ferreteria Industrial Avenida,3600.00,True
+ELE-0017,2026-10-26,Mayorista Conurbano Sur,3600.00,True
+ELE-0017,2026-10-26,MercadoLibre,3550.00,True
+ELE-0017,2026-11-09,Ferreteria Industrial Avenida,3850.00,True
+ELE-0017,2026-11-09,Mayorista Conurbano Sur,3850.00,False
+ELE-0017,2026-11-09,MercadoLibre,3800.00,True
+ELE-0017,2026-11-23,Ferreteria Industrial Avenida,4150.00,True
+ELE-0017,2026-11-23,Mayorista Conurbano Sur,4200.00,True
+ELE-0017,2026-11-23,MercadoLibre,4200.00,True
+ELE-0019,2025-12-08,Ferreteria Industrial Avenida,2950.00,True
+ELE-0019,2025-12-08,Mayorista Conurbano Sur,2950.00,True
+ELE-0019,2025-12-08,MercadoLibre,2850.00,True
+ELE-0019,2025-12-22,Ferreteria Industrial Avenida,3050.00,True
+ELE-0019,2025-12-22,Mayorista Conurbano Sur,3000.00,True
+ELE-0019,2025-12-22,MercadoLibre,3000.00,True
+ELE-0019,2026-01-05,Ferreteria Industrial Avenida,3050.00,True
+ELE-0019,2026-01-05,Mayorista Conurbano Sur,3000.00,True
+ELE-0019,2026-01-05,MercadoLibre,3000.00,True
+ELE-0019,2026-01-19,Ferreteria Industrial Avenida,3000.00,True
+ELE-0019,2026-01-19,Mayorista Conurbano Sur,2950.00,True
+ELE-0019,2026-01-19,MercadoLibre,2950.00,True
+ELE-0019,2026-02-02,Ferreteria Industrial Avenida,3050.00,False
+ELE-0019,2026-02-02,Mayorista Conurbano Sur,2950.00,False
+ELE-0019,2026-02-02,MercadoLibre,3050.00,True
+ELE-0019,2026-02-16,Ferreteria Industrial Avenida,3200.00,True
+ELE-0019,2026-02-16,Mayorista Conurbano Sur,3100.00,True
+ELE-0019,2026-02-16,MercadoLibre,3100.00,True
+ELE-0019,2026-03-02,Ferreteria Industrial Avenida,3250.00,True
+ELE-0019,2026-03-02,Mayorista Conurbano Sur,3150.00,True
+ELE-0019,2026-03-02,MercadoLibre,3150.00,False
+ELE-0019,2026-03-16,Ferreteria Industrial Avenida,3300.00,True
+ELE-0019,2026-03-16,Mayorista Conurbano Sur,3200.00,True
+ELE-0019,2026-03-16,MercadoLibre,3300.00,True
+ELE-0019,2026-03-30,Ferreteria Industrial Avenida,3300.00,True
+ELE-0019,2026-03-30,Mayorista Conurbano Sur,3200.00,True
+ELE-0019,2026-03-30,MercadoLibre,3250.00,True
+ELE-0019,2026-04-13,Ferreteria Industrial Avenida,3350.00,True
+ELE-0019,2026-04-13,Mayorista Conurbano Sur,3200.00,True
+ELE-0019,2026-04-13,MercadoLibre,3300.00,True
+ELE-0019,2026-04-27,Ferreteria Industrial Avenida,3350.00,True
+ELE-0019,2026-04-27,Mayorista Conurbano Sur,3200.00,True
+ELE-0019,2026-04-27,MercadoLibre,3300.00,True
+ELE-0019,2026-05-11,Ferreteria Industrial Avenida,3450.00,True
+ELE-0019,2026-05-11,Mayorista Conurbano Sur,3300.00,True
+ELE-0019,2026-05-11,MercadoLibre,3400.00,True
+ELE-0019,2026-05-25,Ferreteria Industrial Avenida,3450.00,True
+ELE-0019,2026-05-25,Mayorista Conurbano Sur,3250.00,True
+ELE-0019,2026-05-25,MercadoLibre,3400.00,True
+ELE-0019,2026-06-08,Ferreteria Industrial Avenida,3500.00,True
+ELE-0019,2026-06-08,Mayorista Conurbano Sur,3350.00,True
+ELE-0019,2026-06-08,MercadoLibre,3450.00,True
+ELE-0019,2026-06-22,Ferreteria Industrial Avenida,3450.00,True
+ELE-0019,2026-06-22,Mayorista Conurbano Sur,3350.00,False
+ELE-0019,2026-06-22,MercadoLibre,3350.00,True
+ELE-0019,2026-07-06,Ferreteria Industrial Avenida,3500.00,True
+ELE-0019,2026-07-06,Mayorista Conurbano Sur,3400.00,True
+ELE-0019,2026-07-06,MercadoLibre,3400.00,True
+ELE-0019,2026-07-20,Ferreteria Industrial Avenida,3500.00,True
+ELE-0019,2026-07-20,Mayorista Conurbano Sur,3400.00,True
+ELE-0019,2026-07-20,MercadoLibre,3350.00,True
+ELE-0019,2026-08-03,Ferreteria Industrial Avenida,3500.00,True
+ELE-0019,2026-08-03,Mayorista Conurbano Sur,3400.00,True
+ELE-0019,2026-08-03,MercadoLibre,3350.00,True
+ELE-0019,2026-08-17,Ferreteria Industrial Avenida,3500.00,True
+ELE-0019,2026-08-17,Mayorista Conurbano Sur,3450.00,True
+ELE-0019,2026-08-17,MercadoLibre,3400.00,True
+ELE-0019,2026-08-31,Ferreteria Industrial Avenida,3650.00,True
+ELE-0019,2026-08-31,Mayorista Conurbano Sur,3450.00,True
+ELE-0019,2026-08-31,MercadoLibre,3500.00,True
+ELE-0019,2026-09-14,Ferreteria Industrial Avenida,3600.00,True
+ELE-0019,2026-09-14,Mayorista Conurbano Sur,3450.00,True
+ELE-0019,2026-09-14,MercadoLibre,3550.00,True
+ELE-0019,2026-09-28,Ferreteria Industrial Avenida,3750.00,True
+ELE-0019,2026-09-28,Mayorista Conurbano Sur,3600.00,True
+ELE-0019,2026-09-28,MercadoLibre,3750.00,True
+ELE-0019,2026-10-12,Ferreteria Industrial Avenida,3750.00,False
+ELE-0019,2026-10-12,Mayorista Conurbano Sur,3550.00,False
+ELE-0019,2026-10-12,MercadoLibre,3750.00,True
+ELE-0019,2026-10-26,Ferreteria Industrial Avenida,4000.00,True
+ELE-0019,2026-10-26,Mayorista Conurbano Sur,3750.00,True
+ELE-0019,2026-10-26,MercadoLibre,3950.00,True
+ELE-0019,2026-11-09,Ferreteria Industrial Avenida,3900.00,True
+ELE-0019,2026-11-09,Mayorista Conurbano Sur,3800.00,True
+ELE-0019,2026-11-09,MercadoLibre,3900.00,False
+ELE-0019,2026-11-23,Ferreteria Industrial Avenida,3900.00,True
+ELE-0019,2026-11-23,Mayorista Conurbano Sur,3850.00,True
+ELE-0019,2026-11-23,MercadoLibre,4000.00,True
+ELE-0021,2025-12-08,Ferreteria Industrial Avenida,8950.00,True
+ELE-0021,2025-12-08,Mayorista Conurbano Sur,8800.00,True
+ELE-0021,2025-12-08,MercadoLibre,9000.00,False
+ELE-0021,2025-12-22,Ferreteria Industrial Avenida,9150.00,True
+ELE-0021,2025-12-22,Mayorista Conurbano Sur,8900.00,True
+ELE-0021,2025-12-22,MercadoLibre,9350.00,True
+ELE-0021,2026-01-05,Ferreteria Industrial Avenida,9000.00,True
+ELE-0021,2026-01-05,Mayorista Conurbano Sur,9050.00,True
+ELE-0021,2026-01-05,MercadoLibre,9300.00,True
+ELE-0021,2026-01-19,Ferreteria Industrial Avenida,9000.00,True
+ELE-0021,2026-01-19,Mayorista Conurbano Sur,9000.00,True
+ELE-0021,2026-01-19,MercadoLibre,8950.00,True
+ELE-0021,2026-02-02,Ferreteria Industrial Avenida,8950.00,True
+ELE-0021,2026-02-02,Mayorista Conurbano Sur,9050.00,True
+ELE-0021,2026-02-02,MercadoLibre,8950.00,True
+ELE-0021,2026-02-16,Ferreteria Industrial Avenida,9250.00,True
+ELE-0021,2026-02-16,Mayorista Conurbano Sur,9450.00,True
+ELE-0021,2026-02-16,MercadoLibre,9450.00,True
+ELE-0021,2026-03-02,Ferreteria Industrial Avenida,9250.00,True
+ELE-0021,2026-03-02,Mayorista Conurbano Sur,9550.00,True
+ELE-0021,2026-03-02,MercadoLibre,9300.00,False
+ELE-0021,2026-03-16,Ferreteria Industrial Avenida,9600.00,True
+ELE-0021,2026-03-16,Mayorista Conurbano Sur,9600.00,True
+ELE-0021,2026-03-16,MercadoLibre,9750.00,False
+ELE-0021,2026-03-30,Ferreteria Industrial Avenida,9600.00,True
+ELE-0021,2026-03-30,Mayorista Conurbano Sur,9550.00,True
+ELE-0021,2026-03-30,MercadoLibre,9750.00,True
+ELE-0021,2026-04-13,Ferreteria Industrial Avenida,10250.00,True
+ELE-0021,2026-04-13,Mayorista Conurbano Sur,10100.00,True
+ELE-0021,2026-04-13,MercadoLibre,10200.00,True
+ELE-0021,2026-04-27,Ferreteria Industrial Avenida,10150.00,True
+ELE-0021,2026-04-27,Mayorista Conurbano Sur,10250.00,True
+ELE-0021,2026-04-27,MercadoLibre,10300.00,True
+ELE-0021,2026-05-11,Ferreteria Industrial Avenida,10150.00,True
+ELE-0021,2026-05-11,Mayorista Conurbano Sur,10400.00,True
+ELE-0021,2026-05-11,MercadoLibre,10350.00,True
+ELE-0021,2026-05-25,Ferreteria Industrial Avenida,10150.00,True
+ELE-0021,2026-05-25,Mayorista Conurbano Sur,10400.00,True
+ELE-0021,2026-05-25,MercadoLibre,10350.00,True
+ELE-0021,2026-06-08,Ferreteria Industrial Avenida,10500.00,True
+ELE-0021,2026-06-08,Mayorista Conurbano Sur,10650.00,True
+ELE-0021,2026-06-08,MercadoLibre,10750.00,True
+ELE-0021,2026-06-22,Ferreteria Industrial Avenida,10550.00,True
+ELE-0021,2026-06-22,Mayorista Conurbano Sur,10650.00,True
+ELE-0021,2026-06-22,MercadoLibre,10600.00,False
+ELE-0021,2026-07-06,Ferreteria Industrial Avenida,10950.00,True
+ELE-0021,2026-07-06,Mayorista Conurbano Sur,10950.00,True
+ELE-0021,2026-07-06,MercadoLibre,10700.00,False
+ELE-0021,2026-07-20,Ferreteria Industrial Avenida,10750.00,True
+ELE-0021,2026-07-20,Mayorista Conurbano Sur,10800.00,True
+ELE-0021,2026-07-20,MercadoLibre,10750.00,True
+ELE-0021,2026-08-03,Ferreteria Industrial Avenida,11100.00,True
+ELE-0021,2026-08-03,Mayorista Conurbano Sur,11200.00,True
+ELE-0021,2026-08-03,MercadoLibre,11250.00,True
+ELE-0021,2026-08-17,Ferreteria Industrial Avenida,11300.00,True
+ELE-0021,2026-08-17,Mayorista Conurbano Sur,10850.00,True
+ELE-0021,2026-08-17,MercadoLibre,11300.00,True
+ELE-0021,2026-08-31,Ferreteria Industrial Avenida,11250.00,True
+ELE-0021,2026-08-31,Mayorista Conurbano Sur,11050.00,True
+ELE-0021,2026-08-31,MercadoLibre,11350.00,True
+ELE-0021,2026-09-14,Ferreteria Industrial Avenida,11300.00,True
+ELE-0021,2026-09-14,Mayorista Conurbano Sur,11050.00,True
+ELE-0021,2026-09-14,MercadoLibre,11350.00,True
+ELE-0021,2026-09-28,Ferreteria Industrial Avenida,11650.00,True
+ELE-0021,2026-09-28,Mayorista Conurbano Sur,11500.00,True
+ELE-0021,2026-09-28,MercadoLibre,11600.00,True
+ELE-0021,2026-10-12,Ferreteria Industrial Avenida,11450.00,True
+ELE-0021,2026-10-12,Mayorista Conurbano Sur,11650.00,True
+ELE-0021,2026-10-12,MercadoLibre,11500.00,True
+ELE-0021,2026-10-26,Ferreteria Industrial Avenida,11800.00,True
+ELE-0021,2026-10-26,Mayorista Conurbano Sur,12100.00,True
+ELE-0021,2026-10-26,MercadoLibre,12350.00,True
+ELE-0021,2026-11-09,Ferreteria Industrial Avenida,11800.00,True
+ELE-0021,2026-11-09,Mayorista Conurbano Sur,12000.00,True
+ELE-0021,2026-11-09,MercadoLibre,12250.00,True
+ELE-0021,2026-11-23,Ferreteria Industrial Avenida,11850.00,True
+ELE-0021,2026-11-23,Mayorista Conurbano Sur,11950.00,True
+ELE-0021,2026-11-23,MercadoLibre,8950.00,False
+HEL-0006,2025-12-08,Ferreteria Industrial Avenida,9250.00,False
+HEL-0006,2025-12-08,Mayorista Conurbano Sur,9100.00,True
+HEL-0006,2025-12-08,MercadoLibre,9000.00,True
+HEL-0006,2025-12-22,Ferreteria Industrial Avenida,9150.00,False
+HEL-0006,2025-12-22,Mayorista Conurbano Sur,9200.00,True
+HEL-0006,2025-12-22,MercadoLibre,9100.00,False
+HEL-0006,2026-01-05,Ferreteria Industrial Avenida,9000.00,True
+HEL-0006,2026-01-05,Mayorista Conurbano Sur,9150.00,True
+HEL-0006,2026-01-05,MercadoLibre,9100.00,True
+HEL-0006,2026-01-19,Ferreteria Industrial Avenida,9000.00,True
+HEL-0006,2026-01-19,Mayorista Conurbano Sur,9150.00,True
+HEL-0006,2026-01-19,MercadoLibre,9000.00,True
+HEL-0006,2026-02-02,Ferreteria Industrial Avenida,9050.00,True
+HEL-0006,2026-02-02,Mayorista Conurbano Sur,9100.00,True
+HEL-0006,2026-02-02,MercadoLibre,9000.00,True
+HEL-0006,2026-02-16,Ferreteria Industrial Avenida,9250.00,True
+HEL-0006,2026-02-16,Mayorista Conurbano Sur,9350.00,True
+HEL-0006,2026-02-16,MercadoLibre,8800.00,True
+HEL-0006,2026-03-02,Ferreteria Industrial Avenida,9100.00,True
+HEL-0006,2026-03-02,Mayorista Conurbano Sur,9150.00,True
+HEL-0006,2026-03-02,MercadoLibre,8950.00,True
+HEL-0006,2026-03-16,Ferreteria Industrial Avenida,9450.00,True
+HEL-0006,2026-03-16,Mayorista Conurbano Sur,9400.00,True
+HEL-0006,2026-03-16,MercadoLibre,9150.00,True
+HEL-0006,2026-03-30,Ferreteria Industrial Avenida,9250.00,True
+HEL-0006,2026-03-30,Mayorista Conurbano Sur,9300.00,True
+HEL-0006,2026-03-30,MercadoLibre,9350.00,True
+HEL-0006,2026-04-13,Ferreteria Industrial Avenida,9250.00,True
+HEL-0006,2026-04-13,Mayorista Conurbano Sur,9300.00,True
+HEL-0006,2026-04-13,MercadoLibre,9150.00,True
+HEL-0006,2026-04-27,Ferreteria Industrial Avenida,9200.00,True
+HEL-0006,2026-04-27,Mayorista Conurbano Sur,9200.00,True
+HEL-0006,2026-04-27,MercadoLibre,9100.00,False
+HEL-0006,2026-05-11,Ferreteria Industrial Avenida,10200.00,True
+HEL-0006,2026-05-11,Mayorista Conurbano Sur,10300.00,True
+HEL-0006,2026-05-11,MercadoLibre,10200.00,True
+HEL-0006,2026-05-25,Ferreteria Industrial Avenida,10200.00,True
+HEL-0006,2026-05-25,Mayorista Conurbano Sur,10100.00,True
+HEL-0006,2026-05-25,MercadoLibre,9950.00,True
+HEL-0006,2026-06-08,Ferreteria Industrial Avenida,10050.00,True
+HEL-0006,2026-06-08,Mayorista Conurbano Sur,10100.00,True
+HEL-0006,2026-06-08,MercadoLibre,10050.00,True
+HEL-0006,2026-06-22,Ferreteria Industrial Avenida,10200.00,True
+HEL-0006,2026-06-22,Mayorista Conurbano Sur,10100.00,True
+HEL-0006,2026-06-22,MercadoLibre,9900.00,True
+HEL-0006,2026-07-06,Ferreteria Industrial Avenida,10500.00,True
+HEL-0006,2026-07-06,Mayorista Conurbano Sur,10650.00,True
+HEL-0006,2026-07-06,MercadoLibre,10200.00,True
+HEL-0006,2026-07-20,Ferreteria Industrial Avenida,10400.00,True
+HEL-0006,2026-07-20,Mayorista Conurbano Sur,10650.00,True
+HEL-0006,2026-07-20,MercadoLibre,10550.00,True
+HEL-0006,2026-08-03,Ferreteria Industrial Avenida,10350.00,True
+HEL-0006,2026-08-03,Mayorista Conurbano Sur,10500.00,True
+HEL-0006,2026-08-03,MercadoLibre,10250.00,True
+HEL-0006,2026-08-17,Ferreteria Industrial Avenida,10350.00,True
+HEL-0006,2026-08-17,Mayorista Conurbano Sur,10450.00,True
+HEL-0006,2026-08-17,MercadoLibre,10150.00,True
+HEL-0006,2026-08-31,Ferreteria Industrial Avenida,10850.00,True
+HEL-0006,2026-08-31,Mayorista Conurbano Sur,10850.00,False
+HEL-0006,2026-08-31,MercadoLibre,10650.00,True
+HEL-0006,2026-09-14,Ferreteria Industrial Avenida,11100.00,True
+HEL-0006,2026-09-14,Mayorista Conurbano Sur,10900.00,True
+HEL-0006,2026-09-14,MercadoLibre,10700.00,True
+HEL-0006,2026-09-28,Ferreteria Industrial Avenida,11050.00,True
+HEL-0006,2026-09-28,Mayorista Conurbano Sur,10950.00,True
+HEL-0006,2026-09-28,MercadoLibre,10850.00,True
+HEL-0006,2026-10-12,Ferreteria Industrial Avenida,11050.00,True
+HEL-0006,2026-10-12,Mayorista Conurbano Sur,10750.00,True
+HEL-0006,2026-10-12,MercadoLibre,10900.00,True
+HEL-0006,2026-10-26,Ferreteria Industrial Avenida,10800.00,True
+HEL-0006,2026-10-26,Mayorista Conurbano Sur,10700.00,True
+HEL-0006,2026-10-26,MercadoLibre,10700.00,True
+HEL-0006,2026-11-09,Ferreteria Industrial Avenida,10150.00,True
+HEL-0006,2026-11-09,Mayorista Conurbano Sur,10150.00,True
+HEL-0006,2026-11-09,MercadoLibre,10200.00,True
+HEL-0006,2026-11-23,Ferreteria Industrial Avenida,9400.00,True
+HEL-0006,2026-11-23,Mayorista Conurbano Sur,9350.00,True
+HEL-0006,2026-11-23,MercadoLibre,9650.00,True
+HEL-0007,2025-12-08,Ferreteria Industrial Avenida,3300.00,True
+HEL-0007,2025-12-08,Mayorista Conurbano Sur,3350.00,True
+HEL-0007,2025-12-08,MercadoLibre,3150.00,True
+HEL-0007,2025-12-22,Ferreteria Industrial Avenida,3300.00,True
+HEL-0007,2025-12-22,Mayorista Conurbano Sur,3400.00,True
+HEL-0007,2025-12-22,MercadoLibre,3150.00,True
+HEL-0007,2026-01-05,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-01-05,Mayorista Conurbano Sur,3350.00,True
+HEL-0007,2026-01-05,MercadoLibre,3200.00,True
+HEL-0007,2026-01-19,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-01-19,Mayorista Conurbano Sur,3350.00,True
+HEL-0007,2026-01-19,MercadoLibre,3200.00,True
+HEL-0007,2026-02-02,Ferreteria Industrial Avenida,3400.00,True
+HEL-0007,2026-02-02,Mayorista Conurbano Sur,3350.00,True
+HEL-0007,2026-02-02,MercadoLibre,3200.00,True
+HEL-0007,2026-02-16,Ferreteria Industrial Avenida,3450.00,True
+HEL-0007,2026-02-16,Mayorista Conurbano Sur,3450.00,True
+HEL-0007,2026-02-16,MercadoLibre,3200.00,True
+HEL-0007,2026-03-02,Ferreteria Industrial Avenida,3450.00,True
+HEL-0007,2026-03-02,Mayorista Conurbano Sur,3450.00,False
+HEL-0007,2026-03-02,MercadoLibre,3150.00,True
+HEL-0007,2026-03-16,Ferreteria Industrial Avenida,3400.00,True
+HEL-0007,2026-03-16,Mayorista Conurbano Sur,3450.00,True
+HEL-0007,2026-03-16,MercadoLibre,3200.00,True
+HEL-0007,2026-03-30,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-03-30,Mayorista Conurbano Sur,3450.00,True
+HEL-0007,2026-03-30,MercadoLibre,3150.00,True
+HEL-0007,2026-04-13,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-04-13,Mayorista Conurbano Sur,3450.00,True
+HEL-0007,2026-04-13,MercadoLibre,3150.00,True
+HEL-0007,2026-04-27,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-04-27,Mayorista Conurbano Sur,3400.00,True
+HEL-0007,2026-04-27,MercadoLibre,3200.00,True
+HEL-0007,2026-05-11,Ferreteria Industrial Avenida,3400.00,True
+HEL-0007,2026-05-11,Mayorista Conurbano Sur,3350.00,True
+HEL-0007,2026-05-11,MercadoLibre,3100.00,True
+HEL-0007,2026-05-25,Ferreteria Industrial Avenida,3400.00,True
+HEL-0007,2026-05-25,Mayorista Conurbano Sur,3400.00,True
+HEL-0007,2026-05-25,MercadoLibre,3100.00,True
+HEL-0007,2026-06-08,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-06-08,Mayorista Conurbano Sur,3400.00,True
+HEL-0007,2026-06-08,MercadoLibre,3150.00,True
+HEL-0007,2026-06-22,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-06-22,Mayorista Conurbano Sur,3450.00,True
+HEL-0007,2026-06-22,MercadoLibre,3150.00,True
+HEL-0007,2026-07-06,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-07-06,Mayorista Conurbano Sur,3400.00,True
+HEL-0007,2026-07-06,MercadoLibre,3150.00,False
+HEL-0007,2026-07-20,Ferreteria Industrial Avenida,3450.00,True
+HEL-0007,2026-07-20,Mayorista Conurbano Sur,3500.00,False
+HEL-0007,2026-07-20,MercadoLibre,3250.00,True
+HEL-0007,2026-08-03,Ferreteria Industrial Avenida,3550.00,True
+HEL-0007,2026-08-03,Mayorista Conurbano Sur,3550.00,True
+HEL-0007,2026-08-03,MercadoLibre,3300.00,True
+HEL-0007,2026-08-17,Ferreteria Industrial Avenida,3550.00,True
+HEL-0007,2026-08-17,Mayorista Conurbano Sur,3500.00,True
+HEL-0007,2026-08-17,MercadoLibre,3300.00,True
+HEL-0007,2026-08-31,Ferreteria Industrial Avenida,3700.00,True
+HEL-0007,2026-08-31,Mayorista Conurbano Sur,3800.00,True
+HEL-0007,2026-08-31,MercadoLibre,3450.00,True
+HEL-0007,2026-09-14,Ferreteria Industrial Avenida,3700.00,True
+HEL-0007,2026-09-14,Mayorista Conurbano Sur,3800.00,True
+HEL-0007,2026-09-14,MercadoLibre,3500.00,True
+HEL-0007,2026-09-28,Ferreteria Industrial Avenida,3800.00,True
+HEL-0007,2026-09-28,Mayorista Conurbano Sur,3750.00,True
+HEL-0007,2026-09-28,MercadoLibre,3500.00,True
+HEL-0007,2026-10-12,Ferreteria Industrial Avenida,3750.00,True
+HEL-0007,2026-10-12,Mayorista Conurbano Sur,3750.00,True
+HEL-0007,2026-10-12,MercadoLibre,3500.00,True
+HEL-0007,2026-10-26,Ferreteria Industrial Avenida,3850.00,True
+HEL-0007,2026-10-26,Mayorista Conurbano Sur,3800.00,True
+HEL-0007,2026-10-26,MercadoLibre,3650.00,True
+HEL-0007,2026-11-09,Ferreteria Industrial Avenida,3600.00,True
+HEL-0007,2026-11-09,Mayorista Conurbano Sur,3700.00,True
+HEL-0007,2026-11-09,MercadoLibre,3550.00,False
+HEL-0007,2026-11-23,Ferreteria Industrial Avenida,3350.00,True
+HEL-0007,2026-11-23,Mayorista Conurbano Sur,3500.00,True
+HEL-0007,2026-11-23,MercadoLibre,3350.00,True
+HEL-0014,2025-12-08,Ferreteria Industrial Avenida,2800.00,True
+HEL-0014,2025-12-08,Mayorista Conurbano Sur,2650.00,True
+HEL-0014,2025-12-08,MercadoLibre,2650.00,True
+HEL-0014,2025-12-22,Ferreteria Industrial Avenida,2800.00,True
+HEL-0014,2025-12-22,Mayorista Conurbano Sur,2650.00,True
+HEL-0014,2025-12-22,MercadoLibre,2650.00,True
+HEL-0014,2026-01-05,Ferreteria Industrial Avenida,2750.00,True
+HEL-0014,2026-01-05,Mayorista Conurbano Sur,2650.00,True
+HEL-0014,2026-01-05,MercadoLibre,2700.00,False
+HEL-0014,2026-01-19,Ferreteria Industrial Avenida,2750.00,True
+HEL-0014,2026-01-19,Mayorista Conurbano Sur,2600.00,True
+HEL-0014,2026-01-19,MercadoLibre,2700.00,True
+HEL-0014,2026-02-02,Ferreteria Industrial Avenida,2700.00,True
+HEL-0014,2026-02-02,Mayorista Conurbano Sur,2650.00,True
+HEL-0014,2026-02-02,MercadoLibre,2700.00,True
+HEL-0014,2026-02-16,Ferreteria Industrial Avenida,2750.00,True
+HEL-0014,2026-02-16,Mayorista Conurbano Sur,2650.00,True
+HEL-0014,2026-02-16,MercadoLibre,2700.00,True
+HEL-0014,2026-03-02,Ferreteria Industrial Avenida,2800.00,True
+HEL-0014,2026-03-02,Mayorista Conurbano Sur,2750.00,True
+HEL-0014,2026-03-02,MercadoLibre,2750.00,True
+HEL-0014,2026-03-16,Ferreteria Industrial Avenida,2800.00,True
+HEL-0014,2026-03-16,Mayorista Conurbano Sur,2750.00,True
+HEL-0014,2026-03-16,MercadoLibre,2700.00,True
+HEL-0014,2026-03-30,Ferreteria Industrial Avenida,2750.00,True
+HEL-0014,2026-03-30,Mayorista Conurbano Sur,2700.00,True
+HEL-0014,2026-03-30,MercadoLibre,2700.00,True
+HEL-0014,2026-04-13,Ferreteria Industrial Avenida,2850.00,True
+HEL-0014,2026-04-13,Mayorista Conurbano Sur,2700.00,True
+HEL-0014,2026-04-13,MercadoLibre,2700.00,True
+HEL-0014,2026-04-27,Ferreteria Industrial Avenida,2850.00,True
+HEL-0014,2026-04-27,Mayorista Conurbano Sur,2700.00,True
+HEL-0014,2026-04-27,MercadoLibre,2700.00,True
+HEL-0014,2026-05-11,Ferreteria Industrial Avenida,2900.00,True
+HEL-0014,2026-05-11,Mayorista Conurbano Sur,2800.00,True
+HEL-0014,2026-05-11,MercadoLibre,2800.00,True
+HEL-0014,2026-05-25,Ferreteria Industrial Avenida,2900.00,True
+HEL-0014,2026-05-25,Mayorista Conurbano Sur,2850.00,True
+HEL-0014,2026-05-25,MercadoLibre,2800.00,True
+HEL-0014,2026-06-08,Ferreteria Industrial Avenida,2850.00,True
+HEL-0014,2026-06-08,Mayorista Conurbano Sur,2850.00,True
+HEL-0014,2026-06-08,MercadoLibre,2800.00,True
+HEL-0014,2026-06-22,Ferreteria Industrial Avenida,2950.00,True
+HEL-0014,2026-06-22,Mayorista Conurbano Sur,2900.00,True
+HEL-0014,2026-06-22,MercadoLibre,2950.00,True
+HEL-0014,2026-07-06,Ferreteria Industrial Avenida,2950.00,True
+HEL-0014,2026-07-06,Mayorista Conurbano Sur,2900.00,True
+HEL-0014,2026-07-06,MercadoLibre,2950.00,True
+HEL-0014,2026-07-20,Ferreteria Industrial Avenida,2950.00,True
+HEL-0014,2026-07-20,Mayorista Conurbano Sur,2850.00,True
+HEL-0014,2026-07-20,MercadoLibre,3000.00,True
+HEL-0014,2026-08-03,Ferreteria Industrial Avenida,3000.00,True
+HEL-0014,2026-08-03,Mayorista Conurbano Sur,2950.00,True
+HEL-0014,2026-08-03,MercadoLibre,3000.00,True
+HEL-0014,2026-08-17,Ferreteria Industrial Avenida,3050.00,True
+HEL-0014,2026-08-17,Mayorista Conurbano Sur,3000.00,False
+HEL-0014,2026-08-17,MercadoLibre,3050.00,True
+HEL-0014,2026-08-31,Ferreteria Industrial Avenida,3050.00,True
+HEL-0014,2026-08-31,Mayorista Conurbano Sur,3000.00,True
+HEL-0014,2026-08-31,MercadoLibre,3000.00,True
+HEL-0014,2026-09-14,Ferreteria Industrial Avenida,3050.00,True
+HEL-0014,2026-09-14,Mayorista Conurbano Sur,3000.00,True
+HEL-0014,2026-09-14,MercadoLibre,3000.00,False
+HEL-0014,2026-09-28,Ferreteria Industrial Avenida,3150.00,False
+HEL-0014,2026-09-28,Mayorista Conurbano Sur,3000.00,True
+HEL-0014,2026-09-28,MercadoLibre,2950.00,True
+HEL-0014,2026-10-12,Ferreteria Industrial Avenida,3050.00,True
+HEL-0014,2026-10-12,Mayorista Conurbano Sur,3000.00,False
+HEL-0014,2026-10-12,MercadoLibre,3000.00,True
+HEL-0014,2026-10-26,Ferreteria Industrial Avenida,3400.00,True
+HEL-0014,2026-10-26,Mayorista Conurbano Sur,3350.00,True
+HEL-0014,2026-10-26,MercadoLibre,3250.00,True
+HEL-0014,2026-11-09,Ferreteria Industrial Avenida,3450.00,True
+HEL-0014,2026-11-09,Mayorista Conurbano Sur,3200.00,True
+HEL-0014,2026-11-09,MercadoLibre,3250.00,True
+HEL-0014,2026-11-23,Ferreteria Industrial Avenida,3450.00,True
+HEL-0014,2026-11-23,Mayorista Conurbano Sur,3200.00,True
+HEL-0014,2026-11-23,MercadoLibre,2450.00,False
+HEL-0015,2025-12-08,Ferreteria Industrial Avenida,4050.00,True
+HEL-0015,2025-12-08,Mayorista Conurbano Sur,3900.00,True
+HEL-0015,2025-12-08,MercadoLibre,3750.00,True
+HEL-0015,2025-12-22,Ferreteria Industrial Avenida,4100.00,True
+HEL-0015,2025-12-22,Mayorista Conurbano Sur,3850.00,True
+HEL-0015,2025-12-22,MercadoLibre,3800.00,False
+HEL-0015,2026-01-05,Ferreteria Industrial Avenida,4050.00,False
+HEL-0015,2026-01-05,Mayorista Conurbano Sur,3900.00,True
+HEL-0015,2026-01-05,MercadoLibre,3850.00,False
+HEL-0015,2026-01-19,Ferreteria Industrial Avenida,4150.00,True
+HEL-0015,2026-01-19,Mayorista Conurbano Sur,3850.00,True
+HEL-0015,2026-01-19,MercadoLibre,3900.00,True
+HEL-0015,2026-02-02,Ferreteria Industrial Avenida,4200.00,False
+HEL-0015,2026-02-02,Mayorista Conurbano Sur,3800.00,True
+HEL-0015,2026-02-02,MercadoLibre,3900.00,True
+HEL-0015,2026-02-16,Ferreteria Industrial Avenida,4200.00,True
+HEL-0015,2026-02-16,Mayorista Conurbano Sur,3850.00,True
+HEL-0015,2026-02-16,MercadoLibre,3950.00,True
+HEL-0015,2026-03-02,Ferreteria Industrial Avenida,4350.00,True
+HEL-0015,2026-03-02,Mayorista Conurbano Sur,3900.00,False
+HEL-0015,2026-03-02,MercadoLibre,3950.00,True
+HEL-0015,2026-03-16,Ferreteria Industrial Avenida,4350.00,True
+HEL-0015,2026-03-16,Mayorista Conurbano Sur,3950.00,True
+HEL-0015,2026-03-16,MercadoLibre,4000.00,True
+HEL-0015,2026-03-30,Ferreteria Industrial Avenida,4300.00,True
+HEL-0015,2026-03-30,Mayorista Conurbano Sur,3950.00,True
+HEL-0015,2026-03-30,MercadoLibre,4050.00,True
+HEL-0015,2026-04-13,Ferreteria Industrial Avenida,4250.00,True
+HEL-0015,2026-04-13,Mayorista Conurbano Sur,3950.00,True
+HEL-0015,2026-04-13,MercadoLibre,3950.00,True
+HEL-0015,2026-04-27,Ferreteria Industrial Avenida,4200.00,True
+HEL-0015,2026-04-27,Mayorista Conurbano Sur,3950.00,True
+HEL-0015,2026-04-27,MercadoLibre,3950.00,True
+HEL-0015,2026-05-11,Ferreteria Industrial Avenida,4250.00,True
+HEL-0015,2026-05-11,Mayorista Conurbano Sur,4000.00,True
+HEL-0015,2026-05-11,MercadoLibre,3950.00,True
+HEL-0015,2026-05-25,Ferreteria Industrial Avenida,4300.00,True
+HEL-0015,2026-05-25,Mayorista Conurbano Sur,4100.00,True
+HEL-0015,2026-05-25,MercadoLibre,4050.00,True
+HEL-0015,2026-06-08,Ferreteria Industrial Avenida,4300.00,True
+HEL-0015,2026-06-08,Mayorista Conurbano Sur,4100.00,True
+HEL-0015,2026-06-08,MercadoLibre,4100.00,True
+HEL-0015,2026-06-22,Ferreteria Industrial Avenida,4300.00,True
+HEL-0015,2026-06-22,Mayorista Conurbano Sur,4050.00,True
+HEL-0015,2026-06-22,MercadoLibre,4000.00,True
+HEL-0015,2026-07-06,Ferreteria Industrial Avenida,4350.00,True
+HEL-0015,2026-07-06,Mayorista Conurbano Sur,4150.00,False
+HEL-0015,2026-07-06,MercadoLibre,4150.00,True
+HEL-0015,2026-07-20,Ferreteria Industrial Avenida,4450.00,False
+HEL-0015,2026-07-20,Mayorista Conurbano Sur,4100.00,True
+HEL-0015,2026-07-20,MercadoLibre,4150.00,True
+HEL-0015,2026-08-03,Ferreteria Industrial Avenida,4400.00,True
+HEL-0015,2026-08-03,Mayorista Conurbano Sur,4200.00,True
+HEL-0015,2026-08-03,MercadoLibre,4100.00,True
+HEL-0015,2026-08-17,Ferreteria Industrial Avenida,4400.00,True
+HEL-0015,2026-08-17,Mayorista Conurbano Sur,4300.00,True
+HEL-0015,2026-08-17,MercadoLibre,4250.00,True
+HEL-0015,2026-08-31,Ferreteria Industrial Avenida,4400.00,True
+HEL-0015,2026-08-31,Mayorista Conurbano Sur,4300.00,True
+HEL-0015,2026-08-31,MercadoLibre,4200.00,True
+HEL-0015,2026-09-14,Ferreteria Industrial Avenida,4450.00,True
+HEL-0015,2026-09-14,Mayorista Conurbano Sur,4300.00,True
+HEL-0015,2026-09-14,MercadoLibre,4150.00,True
+HEL-0015,2026-09-28,Ferreteria Industrial Avenida,4550.00,True
+HEL-0015,2026-09-28,Mayorista Conurbano Sur,4400.00,True
+HEL-0015,2026-09-28,MercadoLibre,4350.00,True
+HEL-0015,2026-10-12,Ferreteria Industrial Avenida,4600.00,True
+HEL-0015,2026-10-12,Mayorista Conurbano Sur,4350.00,True
+HEL-0015,2026-10-12,MercadoLibre,4400.00,True
+HEL-0015,2026-10-26,Ferreteria Industrial Avenida,4650.00,True
+HEL-0015,2026-10-26,Mayorista Conurbano Sur,4300.00,True
+HEL-0015,2026-10-26,MercadoLibre,4350.00,True
+HEL-0015,2026-11-09,Ferreteria Industrial Avenida,4750.00,True
+HEL-0015,2026-11-09,Mayorista Conurbano Sur,4550.00,True
+HEL-0015,2026-11-09,MercadoLibre,4500.00,True
+HEL-0015,2026-11-23,Ferreteria Industrial Avenida,4750.00,True
+HEL-0015,2026-11-23,Mayorista Conurbano Sur,4550.00,True
+HEL-0015,2026-11-23,MercadoLibre,4500.00,True
+HEL-0022,2025-12-08,Ferreteria Industrial Avenida,3950.00,True
+HEL-0022,2025-12-08,Mayorista Conurbano Sur,3900.00,True
+HEL-0022,2025-12-08,MercadoLibre,3800.00,True
+HEL-0022,2025-12-22,Ferreteria Industrial Avenida,3950.00,True
+HEL-0022,2025-12-22,Mayorista Conurbano Sur,3850.00,True
+HEL-0022,2025-12-22,MercadoLibre,3800.00,True
+HEL-0022,2026-01-05,Ferreteria Industrial Avenida,4000.00,False
+HEL-0022,2026-01-05,Mayorista Conurbano Sur,3850.00,True
+HEL-0022,2026-01-05,MercadoLibre,3750.00,True
+HEL-0022,2026-01-19,Ferreteria Industrial Avenida,4100.00,True
+HEL-0022,2026-01-19,Mayorista Conurbano Sur,4000.00,True
+HEL-0022,2026-01-19,MercadoLibre,3900.00,True
+HEL-0022,2026-02-02,Ferreteria Industrial Avenida,4200.00,False
+HEL-0022,2026-02-02,Mayorista Conurbano Sur,4100.00,True
+HEL-0022,2026-02-02,MercadoLibre,3900.00,True
+HEL-0022,2026-02-16,Ferreteria Industrial Avenida,4200.00,True
+HEL-0022,2026-02-16,Mayorista Conurbano Sur,4150.00,True
+HEL-0022,2026-02-16,MercadoLibre,4000.00,True
+HEL-0022,2026-03-02,Ferreteria Industrial Avenida,4200.00,True
+HEL-0022,2026-03-02,Mayorista Conurbano Sur,4100.00,True
+HEL-0022,2026-03-02,MercadoLibre,3950.00,True
+HEL-0022,2026-03-16,Ferreteria Industrial Avenida,4500.00,True
+HEL-0022,2026-03-16,Mayorista Conurbano Sur,4400.00,True
+HEL-0022,2026-03-16,MercadoLibre,4200.00,True
+HEL-0022,2026-03-30,Ferreteria Industrial Avenida,4400.00,True
+HEL-0022,2026-03-30,Mayorista Conurbano Sur,4350.00,True
+HEL-0022,2026-03-30,MercadoLibre,4150.00,True
+HEL-0022,2026-04-13,Ferreteria Industrial Avenida,4500.00,True
+HEL-0022,2026-04-13,Mayorista Conurbano Sur,4350.00,True
+HEL-0022,2026-04-13,MercadoLibre,4200.00,True
+HEL-0022,2026-04-27,Ferreteria Industrial Avenida,4400.00,True
+HEL-0022,2026-04-27,Mayorista Conurbano Sur,4350.00,True
+HEL-0022,2026-04-27,MercadoLibre,4200.00,True
+HEL-0022,2026-05-11,Ferreteria Industrial Avenida,4550.00,True
+HEL-0022,2026-05-11,Mayorista Conurbano Sur,4450.00,True
+HEL-0022,2026-05-11,MercadoLibre,4250.00,False
+HEL-0022,2026-05-25,Ferreteria Industrial Avenida,4500.00,True
+HEL-0022,2026-05-25,Mayorista Conurbano Sur,4400.00,True
+HEL-0022,2026-05-25,MercadoLibre,4250.00,True
+HEL-0022,2026-06-08,Ferreteria Industrial Avenida,4450.00,True
+HEL-0022,2026-06-08,Mayorista Conurbano Sur,4350.00,True
+HEL-0022,2026-06-08,MercadoLibre,4250.00,True
+HEL-0022,2026-06-22,Ferreteria Industrial Avenida,4500.00,True
+HEL-0022,2026-06-22,Mayorista Conurbano Sur,4400.00,True
+HEL-0022,2026-06-22,MercadoLibre,4300.00,True
+HEL-0022,2026-07-06,Ferreteria Industrial Avenida,4700.00,True
+HEL-0022,2026-07-06,Mayorista Conurbano Sur,4600.00,True
+HEL-0022,2026-07-06,MercadoLibre,4550.00,True
+HEL-0022,2026-07-20,Ferreteria Industrial Avenida,4650.00,True
+HEL-0022,2026-07-20,Mayorista Conurbano Sur,4700.00,True
+HEL-0022,2026-07-20,MercadoLibre,4500.00,True
+HEL-0022,2026-08-03,Ferreteria Industrial Avenida,4650.00,True
+HEL-0022,2026-08-03,Mayorista Conurbano Sur,4650.00,True
+HEL-0022,2026-08-03,MercadoLibre,4500.00,True
+HEL-0022,2026-08-17,Ferreteria Industrial Avenida,4650.00,False
+HEL-0022,2026-08-17,Mayorista Conurbano Sur,4600.00,True
+HEL-0022,2026-08-17,MercadoLibre,4550.00,True
+HEL-0022,2026-08-31,Ferreteria Industrial Avenida,4800.00,True
+HEL-0022,2026-08-31,Mayorista Conurbano Sur,4750.00,True
+HEL-0022,2026-08-31,MercadoLibre,4700.00,True
+HEL-0022,2026-09-14,Ferreteria Industrial Avenida,4900.00,True
+HEL-0022,2026-09-14,Mayorista Conurbano Sur,4800.00,True
+HEL-0022,2026-09-14,MercadoLibre,4650.00,False
+HEL-0022,2026-09-28,Ferreteria Industrial Avenida,4900.00,True
+HEL-0022,2026-09-28,Mayorista Conurbano Sur,4800.00,True
+HEL-0022,2026-09-28,MercadoLibre,4700.00,True
+HEL-0022,2026-10-12,Ferreteria Industrial Avenida,4900.00,True
+HEL-0022,2026-10-12,Mayorista Conurbano Sur,4750.00,True
+HEL-0022,2026-10-12,MercadoLibre,4700.00,True
+HEL-0022,2026-10-26,Ferreteria Industrial Avenida,5350.00,True
+HEL-0022,2026-10-26,Mayorista Conurbano Sur,5150.00,True
+HEL-0022,2026-10-26,MercadoLibre,5050.00,True
+HEL-0022,2026-11-09,Ferreteria Industrial Avenida,5300.00,True
+HEL-0022,2026-11-09,Mayorista Conurbano Sur,5300.00,True
+HEL-0022,2026-11-09,MercadoLibre,5100.00,True
+HEL-0022,2026-11-23,Ferreteria Industrial Avenida,5250.00,True
+HEL-0022,2026-11-23,Mayorista Conurbano Sur,5300.00,True
+HEL-0022,2026-11-23,MercadoLibre,5100.00,True
+HEL-0023,2025-12-08,Ferreteria Industrial Avenida,4700.00,True
+HEL-0023,2025-12-08,Mayorista Conurbano Sur,4500.00,True
+HEL-0023,2025-12-08,MercadoLibre,4550.00,True
+HEL-0023,2025-12-22,Ferreteria Industrial Avenida,4750.00,True
+HEL-0023,2025-12-22,Mayorista Conurbano Sur,4600.00,True
+HEL-0023,2025-12-22,MercadoLibre,4600.00,True
+HEL-0023,2026-01-05,Ferreteria Industrial Avenida,4700.00,True
+HEL-0023,2026-01-05,Mayorista Conurbano Sur,4600.00,True
+HEL-0023,2026-01-05,MercadoLibre,4650.00,True
+HEL-0023,2026-01-19,Ferreteria Industrial Avenida,4750.00,True
+HEL-0023,2026-01-19,Mayorista Conurbano Sur,4600.00,True
+HEL-0023,2026-01-19,MercadoLibre,4700.00,True
+HEL-0023,2026-02-02,Ferreteria Industrial Avenida,4800.00,True
+HEL-0023,2026-02-02,Mayorista Conurbano Sur,4700.00,True
+HEL-0023,2026-02-02,MercadoLibre,4650.00,True
+HEL-0023,2026-02-16,Ferreteria Industrial Avenida,4750.00,True
+HEL-0023,2026-02-16,Mayorista Conurbano Sur,4800.00,True
+HEL-0023,2026-02-16,MercadoLibre,4700.00,True
+HEL-0023,2026-03-02,Ferreteria Industrial Avenida,4800.00,False
+HEL-0023,2026-03-02,Mayorista Conurbano Sur,4750.00,True
+HEL-0023,2026-03-02,MercadoLibre,4800.00,True
+HEL-0023,2026-03-16,Ferreteria Industrial Avenida,4850.00,False
+HEL-0023,2026-03-16,Mayorista Conurbano Sur,4800.00,True
+HEL-0023,2026-03-16,MercadoLibre,4850.00,True
+HEL-0023,2026-03-30,Ferreteria Industrial Avenida,5100.00,True
+HEL-0023,2026-03-30,Mayorista Conurbano Sur,4900.00,True
+HEL-0023,2026-03-30,MercadoLibre,4950.00,True
+HEL-0023,2026-04-13,Ferreteria Industrial Avenida,5150.00,True
+HEL-0023,2026-04-13,Mayorista Conurbano Sur,4950.00,False
+HEL-0023,2026-04-13,MercadoLibre,4950.00,True
+HEL-0023,2026-04-27,Ferreteria Industrial Avenida,5250.00,True
+HEL-0023,2026-04-27,Mayorista Conurbano Sur,5100.00,True
+HEL-0023,2026-04-27,MercadoLibre,5100.00,True
+HEL-0023,2026-05-11,Ferreteria Industrial Avenida,5500.00,True
+HEL-0023,2026-05-11,Mayorista Conurbano Sur,5350.00,True
+HEL-0023,2026-05-11,MercadoLibre,5300.00,True
+HEL-0023,2026-05-25,Ferreteria Industrial Avenida,5500.00,True
+HEL-0023,2026-05-25,Mayorista Conurbano Sur,5350.00,True
+HEL-0023,2026-05-25,MercadoLibre,5250.00,True
+HEL-0023,2026-06-08,Ferreteria Industrial Avenida,5400.00,True
+HEL-0023,2026-06-08,Mayorista Conurbano Sur,5250.00,True
+HEL-0023,2026-06-08,MercadoLibre,5350.00,True
+HEL-0023,2026-06-22,Ferreteria Industrial Avenida,5500.00,True
+HEL-0023,2026-06-22,Mayorista Conurbano Sur,5350.00,True
+HEL-0023,2026-06-22,MercadoLibre,5350.00,False
+HEL-0023,2026-07-06,Ferreteria Industrial Avenida,5600.00,True
+HEL-0023,2026-07-06,Mayorista Conurbano Sur,5450.00,True
+HEL-0023,2026-07-06,MercadoLibre,5500.00,True
+HEL-0023,2026-07-20,Ferreteria Industrial Avenida,5650.00,True
+HEL-0023,2026-07-20,Mayorista Conurbano Sur,5500.00,True
+HEL-0023,2026-07-20,MercadoLibre,5450.00,True
+HEL-0023,2026-08-03,Ferreteria Industrial Avenida,5650.00,True
+HEL-0023,2026-08-03,Mayorista Conurbano Sur,5500.00,True
+HEL-0023,2026-08-03,MercadoLibre,5550.00,True
+HEL-0023,2026-08-17,Ferreteria Industrial Avenida,5650.00,True
+HEL-0023,2026-08-17,Mayorista Conurbano Sur,5650.00,True
+HEL-0023,2026-08-17,MercadoLibre,5650.00,False
+HEL-0023,2026-08-31,Ferreteria Industrial Avenida,5750.00,True
+HEL-0023,2026-08-31,Mayorista Conurbano Sur,5650.00,True
+HEL-0023,2026-08-31,MercadoLibre,5700.00,True
+HEL-0023,2026-09-14,Ferreteria Industrial Avenida,5750.00,True
+HEL-0023,2026-09-14,Mayorista Conurbano Sur,5600.00,True
+HEL-0023,2026-09-14,MercadoLibre,5650.00,True
+HEL-0023,2026-09-28,Ferreteria Industrial Avenida,6000.00,True
+HEL-0023,2026-09-28,Mayorista Conurbano Sur,5700.00,True
+HEL-0023,2026-09-28,MercadoLibre,5900.00,True
+HEL-0023,2026-10-12,Ferreteria Industrial Avenida,6000.00,True
+HEL-0023,2026-10-12,Mayorista Conurbano Sur,5800.00,True
+HEL-0023,2026-10-12,MercadoLibre,5850.00,True
+HEL-0023,2026-10-26,Ferreteria Industrial Avenida,5950.00,True
+HEL-0023,2026-10-26,Mayorista Conurbano Sur,5800.00,True
+HEL-0023,2026-10-26,MercadoLibre,5850.00,False
+HEL-0023,2026-11-09,Ferreteria Industrial Avenida,6100.00,True
+HEL-0023,2026-11-09,Mayorista Conurbano Sur,6000.00,True
+HEL-0023,2026-11-09,MercadoLibre,6200.00,True
+HEL-0023,2026-11-23,Ferreteria Industrial Avenida,6050.00,True
+HEL-0023,2026-11-23,Mayorista Conurbano Sur,5900.00,True
+HEL-0023,2026-11-23,MercadoLibre,6150.00,True
+HMA-0007,2025-12-08,Ferreteria Industrial Avenida,12400.00,True
+HMA-0007,2025-12-08,Mayorista Conurbano Sur,12650.00,True
+HMA-0007,2025-12-08,MercadoLibre,12200.00,True
+HMA-0007,2025-12-22,Ferreteria Industrial Avenida,12450.00,True
+HMA-0007,2025-12-22,Mayorista Conurbano Sur,12850.00,True
+HMA-0007,2025-12-22,MercadoLibre,12100.00,True
+HMA-0007,2026-01-05,Ferreteria Industrial Avenida,12700.00,False
+HMA-0007,2026-01-05,Mayorista Conurbano Sur,12700.00,True
+HMA-0007,2026-01-05,MercadoLibre,12100.00,True
+HMA-0007,2026-01-19,Ferreteria Industrial Avenida,12650.00,True
+HMA-0007,2026-01-19,Mayorista Conurbano Sur,12950.00,True
+HMA-0007,2026-01-19,MercadoLibre,12300.00,True
+HMA-0007,2026-02-02,Ferreteria Industrial Avenida,12400.00,True
+HMA-0007,2026-02-02,Mayorista Conurbano Sur,13050.00,True
+HMA-0007,2026-02-02,MercadoLibre,12500.00,True
+HMA-0007,2026-02-16,Ferreteria Industrial Avenida,12650.00,True
+HMA-0007,2026-02-16,Mayorista Conurbano Sur,13050.00,True
+HMA-0007,2026-02-16,MercadoLibre,12500.00,True
+HMA-0007,2026-03-02,Ferreteria Industrial Avenida,12750.00,True
+HMA-0007,2026-03-02,Mayorista Conurbano Sur,13150.00,True
+HMA-0007,2026-03-02,MercadoLibre,12500.00,True
+HMA-0007,2026-03-16,Ferreteria Industrial Avenida,12750.00,True
+HMA-0007,2026-03-16,Mayorista Conurbano Sur,13350.00,True
+HMA-0007,2026-03-16,MercadoLibre,12850.00,True
+HMA-0007,2026-03-30,Ferreteria Industrial Avenida,13150.00,False
+HMA-0007,2026-03-30,Mayorista Conurbano Sur,13100.00,True
+HMA-0007,2026-03-30,MercadoLibre,13050.00,True
+HMA-0007,2026-04-13,Ferreteria Industrial Avenida,13650.00,True
+HMA-0007,2026-04-13,Mayorista Conurbano Sur,13900.00,True
+HMA-0007,2026-04-13,MercadoLibre,13400.00,True
+HMA-0007,2026-04-27,Ferreteria Industrial Avenida,13600.00,False
+HMA-0007,2026-04-27,Mayorista Conurbano Sur,13700.00,True
+HMA-0007,2026-04-27,MercadoLibre,13200.00,True
+HMA-0007,2026-05-11,Ferreteria Industrial Avenida,13850.00,True
+HMA-0007,2026-05-11,Mayorista Conurbano Sur,14250.00,False
+HMA-0007,2026-05-11,MercadoLibre,13500.00,True
+HMA-0007,2026-05-25,Ferreteria Industrial Avenida,14150.00,True
+HMA-0007,2026-05-25,Mayorista Conurbano Sur,13900.00,True
+HMA-0007,2026-05-25,MercadoLibre,13500.00,True
+HMA-0007,2026-06-08,Ferreteria Industrial Avenida,14250.00,False
+HMA-0007,2026-06-08,Mayorista Conurbano Sur,14100.00,True
+HMA-0007,2026-06-08,MercadoLibre,13600.00,True
+HMA-0007,2026-06-22,Ferreteria Industrial Avenida,14150.00,True
+HMA-0007,2026-06-22,Mayorista Conurbano Sur,14050.00,True
+HMA-0007,2026-06-22,MercadoLibre,13800.00,True
+HMA-0007,2026-07-06,Ferreteria Industrial Avenida,14000.00,True
+HMA-0007,2026-07-06,Mayorista Conurbano Sur,14200.00,True
+HMA-0007,2026-07-06,MercadoLibre,13750.00,True
+HMA-0007,2026-07-20,Ferreteria Industrial Avenida,13950.00,True
+HMA-0007,2026-07-20,Mayorista Conurbano Sur,14250.00,True
+HMA-0007,2026-07-20,MercadoLibre,13950.00,True
+HMA-0007,2026-08-03,Ferreteria Industrial Avenida,14350.00,True
+HMA-0007,2026-08-03,Mayorista Conurbano Sur,14750.00,False
+HMA-0007,2026-08-03,MercadoLibre,14300.00,True
+HMA-0007,2026-08-17,Ferreteria Industrial Avenida,14500.00,True
+HMA-0007,2026-08-17,Mayorista Conurbano Sur,14600.00,True
+HMA-0007,2026-08-17,MercadoLibre,14000.00,True
+HMA-0007,2026-08-31,Ferreteria Industrial Avenida,14900.00,True
+HMA-0007,2026-08-31,Mayorista Conurbano Sur,14950.00,True
+HMA-0007,2026-08-31,MercadoLibre,14400.00,True
+HMA-0007,2026-09-14,Ferreteria Industrial Avenida,14900.00,True
+HMA-0007,2026-09-14,Mayorista Conurbano Sur,15050.00,True
+HMA-0007,2026-09-14,MercadoLibre,14300.00,True
+HMA-0007,2026-09-28,Ferreteria Industrial Avenida,15400.00,True
+HMA-0007,2026-09-28,Mayorista Conurbano Sur,15400.00,True
+HMA-0007,2026-09-28,MercadoLibre,14850.00,True
+HMA-0007,2026-10-12,Ferreteria Industrial Avenida,15300.00,True
+HMA-0007,2026-10-12,Mayorista Conurbano Sur,15350.00,True
+HMA-0007,2026-10-12,MercadoLibre,15050.00,True
+HMA-0007,2026-10-26,Ferreteria Industrial Avenida,15850.00,True
+HMA-0007,2026-10-26,Mayorista Conurbano Sur,15900.00,True
+HMA-0007,2026-10-26,MercadoLibre,15750.00,True
+HMA-0007,2026-11-09,Ferreteria Industrial Avenida,15700.00,True
+HMA-0007,2026-11-09,Mayorista Conurbano Sur,15700.00,True
+HMA-0007,2026-11-09,MercadoLibre,15950.00,True
+HMA-0007,2026-11-23,Ferreteria Industrial Avenida,15550.00,True
+HMA-0007,2026-11-23,Mayorista Conurbano Sur,15950.00,True
+HMA-0007,2026-11-23,MercadoLibre,15950.00,True
+HMA-0016,2025-12-08,Ferreteria Industrial Avenida,20200.00,True
+HMA-0016,2025-12-08,Mayorista Conurbano Sur,20100.00,True
+HMA-0016,2025-12-08,MercadoLibre,19500.00,True
+HMA-0016,2025-12-22,Ferreteria Industrial Avenida,20200.00,True
+HMA-0016,2025-12-22,Mayorista Conurbano Sur,20200.00,True
+HMA-0016,2025-12-22,MercadoLibre,19700.00,True
+HMA-0016,2026-01-05,Ferreteria Industrial Avenida,20000.00,True
+HMA-0016,2026-01-05,Mayorista Conurbano Sur,20200.00,True
+HMA-0016,2026-01-05,MercadoLibre,19850.00,True
+HMA-0016,2026-01-19,Ferreteria Industrial Avenida,19900.00,True
+HMA-0016,2026-01-19,Mayorista Conurbano Sur,19950.00,True
+HMA-0016,2026-01-19,MercadoLibre,20100.00,True
+HMA-0016,2026-02-02,Ferreteria Industrial Avenida,20000.00,True
+HMA-0016,2026-02-02,Mayorista Conurbano Sur,20100.00,True
+HMA-0016,2026-02-02,MercadoLibre,20100.00,True
+HMA-0016,2026-02-16,Ferreteria Industrial Avenida,20200.00,True
+HMA-0016,2026-02-16,Mayorista Conurbano Sur,19950.00,True
+HMA-0016,2026-02-16,MercadoLibre,20100.00,True
+HMA-0016,2026-03-02,Ferreteria Industrial Avenida,20200.00,True
+HMA-0016,2026-03-02,Mayorista Conurbano Sur,20200.00,True
+HMA-0016,2026-03-02,MercadoLibre,19950.00,True
+HMA-0016,2026-03-16,Ferreteria Industrial Avenida,20500.00,True
+HMA-0016,2026-03-16,Mayorista Conurbano Sur,20700.00,True
+HMA-0016,2026-03-16,MercadoLibre,20600.00,True
+HMA-0016,2026-03-30,Ferreteria Industrial Avenida,20500.00,True
+HMA-0016,2026-03-30,Mayorista Conurbano Sur,19900.00,True
+HMA-0016,2026-03-30,MercadoLibre,20200.00,True
+HMA-0016,2026-04-13,Ferreteria Industrial Avenida,20100.00,True
+HMA-0016,2026-04-13,Mayorista Conurbano Sur,20300.00,False
+HMA-0016,2026-04-13,MercadoLibre,20300.00,True
+HMA-0016,2026-04-27,Ferreteria Industrial Avenida,20000.00,True
+HMA-0016,2026-04-27,Mayorista Conurbano Sur,20300.00,True
+HMA-0016,2026-04-27,MercadoLibre,20200.00,True
+HMA-0016,2026-05-11,Ferreteria Industrial Avenida,21200.00,True
+HMA-0016,2026-05-11,Mayorista Conurbano Sur,21000.00,True
+HMA-0016,2026-05-11,MercadoLibre,21300.00,True
+HMA-0016,2026-05-25,Ferreteria Industrial Avenida,21200.00,True
+HMA-0016,2026-05-25,Mayorista Conurbano Sur,21300.00,True
+HMA-0016,2026-05-25,MercadoLibre,20800.00,True
+HMA-0016,2026-06-08,Ferreteria Industrial Avenida,21200.00,True
+HMA-0016,2026-06-08,Mayorista Conurbano Sur,21700.00,True
+HMA-0016,2026-06-08,MercadoLibre,20800.00,True
+HMA-0016,2026-06-22,Ferreteria Industrial Avenida,21600.00,True
+HMA-0016,2026-06-22,Mayorista Conurbano Sur,21500.00,False
+HMA-0016,2026-06-22,MercadoLibre,21100.00,True
+HMA-0016,2026-07-06,Ferreteria Industrial Avenida,22100.00,True
+HMA-0016,2026-07-06,Mayorista Conurbano Sur,22200.00,True
+HMA-0016,2026-07-06,MercadoLibre,22500.00,True
+HMA-0016,2026-07-20,Ferreteria Industrial Avenida,22600.00,True
+HMA-0016,2026-07-20,Mayorista Conurbano Sur,22800.00,True
+HMA-0016,2026-07-20,MercadoLibre,22100.00,True
+HMA-0016,2026-08-03,Ferreteria Industrial Avenida,22400.00,True
+HMA-0016,2026-08-03,Mayorista Conurbano Sur,22800.00,True
+HMA-0016,2026-08-03,MercadoLibre,22300.00,True
+HMA-0016,2026-08-17,Ferreteria Industrial Avenida,22100.00,True
+HMA-0016,2026-08-17,Mayorista Conurbano Sur,22400.00,False
+HMA-0016,2026-08-17,MercadoLibre,22500.00,True
+HMA-0016,2026-08-31,Ferreteria Industrial Avenida,22200.00,True
+HMA-0016,2026-08-31,Mayorista Conurbano Sur,23000.00,True
+HMA-0016,2026-08-31,MercadoLibre,22700.00,True
+HMA-0016,2026-09-14,Ferreteria Industrial Avenida,22500.00,True
+HMA-0016,2026-09-14,Mayorista Conurbano Sur,23100.00,True
+HMA-0016,2026-09-14,MercadoLibre,22600.00,True
+HMA-0016,2026-09-28,Ferreteria Industrial Avenida,23600.00,True
+HMA-0016,2026-09-28,Mayorista Conurbano Sur,23700.00,True
+HMA-0016,2026-09-28,MercadoLibre,23500.00,True
+HMA-0016,2026-10-12,Ferreteria Industrial Avenida,23700.00,True
+HMA-0016,2026-10-12,Mayorista Conurbano Sur,24400.00,True
+HMA-0016,2026-10-12,MercadoLibre,23500.00,True
+HMA-0016,2026-10-26,Ferreteria Industrial Avenida,22800.00,True
+HMA-0016,2026-10-26,Mayorista Conurbano Sur,22800.00,True
+HMA-0016,2026-10-26,MercadoLibre,22800.00,True
+HMA-0016,2026-11-09,Ferreteria Industrial Avenida,21500.00,True
+HMA-0016,2026-11-09,Mayorista Conurbano Sur,21400.00,True
+HMA-0016,2026-11-09,MercadoLibre,21900.00,True
+HMA-0016,2026-11-23,Ferreteria Industrial Avenida,20400.00,True
+HMA-0016,2026-11-23,Mayorista Conurbano Sur,20800.00,True
+HMA-0016,2026-11-23,MercadoLibre,21100.00,True
+PIN-0001,2025-12-08,Ferreteria Industrial Avenida,46200.00,True
+PIN-0001,2025-12-08,Mayorista Conurbano Sur,45200.00,True
+PIN-0001,2025-12-08,MercadoLibre,47000.00,False
+PIN-0001,2025-12-22,Ferreteria Industrial Avenida,46500.00,True
+PIN-0001,2025-12-22,Mayorista Conurbano Sur,46200.00,True
+PIN-0001,2025-12-22,MercadoLibre,47800.00,True
+PIN-0001,2026-01-05,Ferreteria Industrial Avenida,46500.00,True
+PIN-0001,2026-01-05,Mayorista Conurbano Sur,45500.00,True
+PIN-0001,2026-01-05,MercadoLibre,47200.00,True
+PIN-0001,2026-01-19,Ferreteria Industrial Avenida,46500.00,False
+PIN-0001,2026-01-19,Mayorista Conurbano Sur,45200.00,True
+PIN-0001,2026-01-19,MercadoLibre,46700.00,True
+PIN-0001,2026-02-02,Ferreteria Industrial Avenida,46900.00,True
+PIN-0001,2026-02-02,Mayorista Conurbano Sur,45200.00,True
+PIN-0001,2026-02-02,MercadoLibre,46700.00,False
+PIN-0001,2026-02-16,Ferreteria Industrial Avenida,47800.00,True
+PIN-0001,2026-02-16,Mayorista Conurbano Sur,46200.00,True
+PIN-0001,2026-02-16,MercadoLibre,49000.00,True
+PIN-0001,2026-03-02,Ferreteria Industrial Avenida,47500.00,True
+PIN-0001,2026-03-02,Mayorista Conurbano Sur,47300.00,True
+PIN-0001,2026-03-02,MercadoLibre,48800.00,True
+PIN-0001,2026-03-16,Ferreteria Industrial Avenida,50100.00,True
+PIN-0001,2026-03-16,Mayorista Conurbano Sur,48800.00,True
+PIN-0001,2026-03-16,MercadoLibre,50900.00,True
+PIN-0001,2026-03-30,Ferreteria Industrial Avenida,49700.00,False
+PIN-0001,2026-03-30,Mayorista Conurbano Sur,48200.00,True
+PIN-0001,2026-03-30,MercadoLibre,50400.00,True
+PIN-0001,2026-04-13,Ferreteria Industrial Avenida,49600.00,True
+PIN-0001,2026-04-13,Mayorista Conurbano Sur,48700.00,True
+PIN-0001,2026-04-13,MercadoLibre,50500.00,True
+PIN-0001,2026-04-27,Ferreteria Industrial Avenida,49500.00,True
+PIN-0001,2026-04-27,Mayorista Conurbano Sur,48900.00,True
+PIN-0001,2026-04-27,MercadoLibre,50200.00,True
+PIN-0001,2026-05-11,Ferreteria Industrial Avenida,51400.00,True
+PIN-0001,2026-05-11,Mayorista Conurbano Sur,49300.00,True
+PIN-0001,2026-05-11,MercadoLibre,50800.00,True
+PIN-0001,2026-05-25,Ferreteria Industrial Avenida,52300.00,True
+PIN-0001,2026-05-25,Mayorista Conurbano Sur,49600.00,True
+PIN-0001,2026-05-25,MercadoLibre,51600.00,True
+PIN-0001,2026-06-08,Ferreteria Industrial Avenida,50900.00,False
+PIN-0001,2026-06-08,Mayorista Conurbano Sur,50300.00,True
+PIN-0001,2026-06-08,MercadoLibre,52700.00,True
+PIN-0001,2026-06-22,Ferreteria Industrial Avenida,51300.00,True
+PIN-0001,2026-06-22,Mayorista Conurbano Sur,50100.00,True
+PIN-0001,2026-06-22,MercadoLibre,53000.00,True
+PIN-0001,2026-07-06,Ferreteria Industrial Avenida,53900.00,True
+PIN-0001,2026-07-06,Mayorista Conurbano Sur,52500.00,True
+PIN-0001,2026-07-06,MercadoLibre,55000.00,True
+PIN-0001,2026-07-20,Ferreteria Industrial Avenida,54400.00,True
+PIN-0001,2026-07-20,Mayorista Conurbano Sur,52200.00,True
+PIN-0001,2026-07-20,MercadoLibre,54300.00,True
+PIN-0001,2026-08-03,Ferreteria Industrial Avenida,56100.00,True
+PIN-0001,2026-08-03,Mayorista Conurbano Sur,54500.00,True
+PIN-0001,2026-08-03,MercadoLibre,56500.00,True
+PIN-0001,2026-08-17,Ferreteria Industrial Avenida,55400.00,True
+PIN-0001,2026-08-17,Mayorista Conurbano Sur,55300.00,True
+PIN-0001,2026-08-17,MercadoLibre,57900.00,True
+PIN-0001,2026-08-31,Ferreteria Industrial Avenida,56500.00,True
+PIN-0001,2026-08-31,Mayorista Conurbano Sur,55900.00,True
+PIN-0001,2026-08-31,MercadoLibre,57700.00,True
+PIN-0001,2026-09-14,Ferreteria Industrial Avenida,56500.00,True
+PIN-0001,2026-09-14,Mayorista Conurbano Sur,56800.00,False
+PIN-0001,2026-09-14,MercadoLibre,58600.00,True
+PIN-0001,2026-09-28,Ferreteria Industrial Avenida,57500.00,True
+PIN-0001,2026-09-28,Mayorista Conurbano Sur,58900.00,True
+PIN-0001,2026-09-28,MercadoLibre,60800.00,True
+PIN-0001,2026-10-12,Ferreteria Industrial Avenida,58200.00,True
+PIN-0001,2026-10-12,Mayorista Conurbano Sur,58300.00,True
+PIN-0001,2026-10-12,MercadoLibre,61000.00,True
+PIN-0001,2026-10-26,Ferreteria Industrial Avenida,58200.00,True
+PIN-0001,2026-10-26,Mayorista Conurbano Sur,59500.00,True
+PIN-0001,2026-10-26,MercadoLibre,60400.00,True
+PIN-0001,2026-11-09,Ferreteria Industrial Avenida,60400.00,True
+PIN-0001,2026-11-09,Mayorista Conurbano Sur,60900.00,True
+PIN-0001,2026-11-09,MercadoLibre,61800.00,True
+PIN-0001,2026-11-23,Ferreteria Industrial Avenida,60000.00,True
+PIN-0001,2026-11-23,Mayorista Conurbano Sur,60800.00,True
+PIN-0001,2026-11-23,MercadoLibre,63200.00,True
+PIN-0007,2025-12-08,Ferreteria Industrial Avenida,4450.00,True
+PIN-0007,2025-12-08,Mayorista Conurbano Sur,4350.00,True
+PIN-0007,2025-12-08,MercadoLibre,4350.00,True
+PIN-0007,2025-12-22,Ferreteria Industrial Avenida,4350.00,True
+PIN-0007,2025-12-22,Mayorista Conurbano Sur,4350.00,True
+PIN-0007,2025-12-22,MercadoLibre,4350.00,True
+PIN-0007,2026-01-05,Ferreteria Industrial Avenida,4450.00,True
+PIN-0007,2026-01-05,Mayorista Conurbano Sur,4350.00,False
+PIN-0007,2026-01-05,MercadoLibre,4300.00,True
+PIN-0007,2026-01-19,Ferreteria Industrial Avenida,4550.00,True
+PIN-0007,2026-01-19,Mayorista Conurbano Sur,4350.00,True
+PIN-0007,2026-01-19,MercadoLibre,4300.00,True
+PIN-0007,2026-02-02,Ferreteria Industrial Avenida,4650.00,True
+PIN-0007,2026-02-02,Mayorista Conurbano Sur,4400.00,True
+PIN-0007,2026-02-02,MercadoLibre,4400.00,True
+PIN-0007,2026-02-16,Ferreteria Industrial Avenida,4650.00,True
+PIN-0007,2026-02-16,Mayorista Conurbano Sur,4450.00,False
+PIN-0007,2026-02-16,MercadoLibre,4400.00,True
+PIN-0007,2026-03-02,Ferreteria Industrial Avenida,4550.00,True
+PIN-0007,2026-03-02,Mayorista Conurbano Sur,4500.00,True
+PIN-0007,2026-03-02,MercadoLibre,4450.00,True
+PIN-0007,2026-03-16,Ferreteria Industrial Avenida,4550.00,True
+PIN-0007,2026-03-16,Mayorista Conurbano Sur,4500.00,True
+PIN-0007,2026-03-16,MercadoLibre,4450.00,True
+PIN-0007,2026-03-30,Ferreteria Industrial Avenida,4750.00,True
+PIN-0007,2026-03-30,Mayorista Conurbano Sur,4650.00,True
+PIN-0007,2026-03-30,MercadoLibre,4650.00,True
+PIN-0007,2026-04-13,Ferreteria Industrial Avenida,4650.00,True
+PIN-0007,2026-04-13,Mayorista Conurbano Sur,4650.00,True
+PIN-0007,2026-04-13,MercadoLibre,4600.00,True
+PIN-0007,2026-04-27,Ferreteria Industrial Avenida,5000.00,True
+PIN-0007,2026-04-27,Mayorista Conurbano Sur,4750.00,True
+PIN-0007,2026-04-27,MercadoLibre,4850.00,False
+PIN-0007,2026-05-11,Ferreteria Industrial Avenida,5050.00,True
+PIN-0007,2026-05-11,Mayorista Conurbano Sur,4750.00,True
+PIN-0007,2026-05-11,MercadoLibre,4850.00,True
+PIN-0007,2026-05-25,Ferreteria Industrial Avenida,5000.00,True
+PIN-0007,2026-05-25,Mayorista Conurbano Sur,4800.00,True
+PIN-0007,2026-05-25,MercadoLibre,4800.00,True
+PIN-0007,2026-06-08,Ferreteria Industrial Avenida,5050.00,True
+PIN-0007,2026-06-08,Mayorista Conurbano Sur,4900.00,True
+PIN-0007,2026-06-08,MercadoLibre,4900.00,True
+PIN-0007,2026-06-22,Ferreteria Industrial Avenida,5000.00,True
+PIN-0007,2026-06-22,Mayorista Conurbano Sur,4850.00,True
+PIN-0007,2026-06-22,MercadoLibre,4900.00,True
+PIN-0007,2026-07-06,Ferreteria Industrial Avenida,5200.00,True
+PIN-0007,2026-07-06,Mayorista Conurbano Sur,5000.00,False
+PIN-0007,2026-07-06,MercadoLibre,5000.00,True
+PIN-0007,2026-07-20,Ferreteria Industrial Avenida,5050.00,True
+PIN-0007,2026-07-20,Mayorista Conurbano Sur,5000.00,True
+PIN-0007,2026-07-20,MercadoLibre,5050.00,True
+PIN-0007,2026-08-03,Ferreteria Industrial Avenida,5150.00,True
+PIN-0007,2026-08-03,Mayorista Conurbano Sur,5000.00,True
+PIN-0007,2026-08-03,MercadoLibre,5100.00,True
+PIN-0007,2026-08-17,Ferreteria Industrial Avenida,5350.00,True
+PIN-0007,2026-08-17,Mayorista Conurbano Sur,5200.00,True
+PIN-0007,2026-08-17,MercadoLibre,5250.00,True
+PIN-0007,2026-08-31,Ferreteria Industrial Avenida,5350.00,True
+PIN-0007,2026-08-31,Mayorista Conurbano Sur,5200.00,True
+PIN-0007,2026-08-31,MercadoLibre,5150.00,True
+PIN-0007,2026-09-14,Ferreteria Industrial Avenida,5450.00,False
+PIN-0007,2026-09-14,Mayorista Conurbano Sur,5250.00,True
+PIN-0007,2026-09-14,MercadoLibre,5250.00,True
+PIN-0007,2026-09-28,Ferreteria Industrial Avenida,5300.00,True
+PIN-0007,2026-09-28,Mayorista Conurbano Sur,5150.00,False
+PIN-0007,2026-09-28,MercadoLibre,5150.00,True
+PIN-0007,2026-10-12,Ferreteria Industrial Avenida,5300.00,True
+PIN-0007,2026-10-12,Mayorista Conurbano Sur,5250.00,True
+PIN-0007,2026-10-12,MercadoLibre,5250.00,True
+PIN-0007,2026-10-26,Ferreteria Industrial Avenida,5400.00,True
+PIN-0007,2026-10-26,Mayorista Conurbano Sur,5350.00,True
+PIN-0007,2026-10-26,MercadoLibre,5250.00,True
+PIN-0007,2026-11-09,Ferreteria Industrial Avenida,5450.00,True
+PIN-0007,2026-11-09,Mayorista Conurbano Sur,5250.00,True
+PIN-0007,2026-11-09,MercadoLibre,5300.00,True
+PIN-0007,2026-11-23,Ferreteria Industrial Avenida,5650.00,True
+PIN-0007,2026-11-23,Mayorista Conurbano Sur,5500.00,True
+PIN-0007,2026-11-23,MercadoLibre,5350.00,True
+PIN-0009,2025-12-08,Ferreteria Industrial Avenida,35300.00,True
+PIN-0009,2025-12-08,Mayorista Conurbano Sur,35600.00,False
+PIN-0009,2025-12-08,MercadoLibre,33700.00,True
+PIN-0009,2025-12-22,Ferreteria Industrial Avenida,35500.00,True
+PIN-0009,2025-12-22,Mayorista Conurbano Sur,35200.00,True
+PIN-0009,2025-12-22,MercadoLibre,33900.00,True
+PIN-0009,2026-01-05,Ferreteria Industrial Avenida,36000.00,True
+PIN-0009,2026-01-05,Mayorista Conurbano Sur,34600.00,True
+PIN-0009,2026-01-05,MercadoLibre,34700.00,True
+PIN-0009,2026-01-19,Ferreteria Industrial Avenida,36200.00,True
+PIN-0009,2026-01-19,Mayorista Conurbano Sur,35000.00,True
+PIN-0009,2026-01-19,MercadoLibre,33900.00,True
+PIN-0009,2026-02-02,Ferreteria Industrial Avenida,35200.00,False
+PIN-0009,2026-02-02,Mayorista Conurbano Sur,35500.00,True
+PIN-0009,2026-02-02,MercadoLibre,34000.00,True
+PIN-0009,2026-02-16,Ferreteria Industrial Avenida,36200.00,True
+PIN-0009,2026-02-16,Mayorista Conurbano Sur,36500.00,True
+PIN-0009,2026-02-16,MercadoLibre,34800.00,True
+PIN-0009,2026-03-02,Ferreteria Industrial Avenida,38700.00,True
+PIN-0009,2026-03-02,Mayorista Conurbano Sur,38200.00,True
+PIN-0009,2026-03-02,MercadoLibre,37600.00,True
+PIN-0009,2026-03-16,Ferreteria Industrial Avenida,38300.00,False
+PIN-0009,2026-03-16,Mayorista Conurbano Sur,38800.00,True
+PIN-0009,2026-03-16,MercadoLibre,37900.00,True
+PIN-0009,2026-03-30,Ferreteria Industrial Avenida,38200.00,True
+PIN-0009,2026-03-30,Mayorista Conurbano Sur,38400.00,True
+PIN-0009,2026-03-30,MercadoLibre,37100.00,True
+PIN-0009,2026-04-13,Ferreteria Industrial Avenida,39900.00,True
+PIN-0009,2026-04-13,Mayorista Conurbano Sur,39900.00,True
+PIN-0009,2026-04-13,MercadoLibre,38500.00,True
+PIN-0009,2026-04-27,Ferreteria Industrial Avenida,39800.00,True
+PIN-0009,2026-04-27,Mayorista Conurbano Sur,40100.00,True
+PIN-0009,2026-04-27,MercadoLibre,38800.00,True
+PIN-0009,2026-05-11,Ferreteria Industrial Avenida,41600.00,False
+PIN-0009,2026-05-11,Mayorista Conurbano Sur,41100.00,True
+PIN-0009,2026-05-11,MercadoLibre,40500.00,True
+PIN-0009,2026-05-25,Ferreteria Industrial Avenida,41200.00,True
+PIN-0009,2026-05-25,Mayorista Conurbano Sur,41200.00,True
+PIN-0009,2026-05-25,MercadoLibre,40100.00,True
+PIN-0009,2026-06-08,Ferreteria Industrial Avenida,41700.00,True
+PIN-0009,2026-06-08,Mayorista Conurbano Sur,40900.00,True
+PIN-0009,2026-06-08,MercadoLibre,40200.00,True
+PIN-0009,2026-06-22,Ferreteria Industrial Avenida,42200.00,True
+PIN-0009,2026-06-22,Mayorista Conurbano Sur,41500.00,True
+PIN-0009,2026-06-22,MercadoLibre,40800.00,True
+PIN-0009,2026-07-06,Ferreteria Industrial Avenida,42900.00,True
+PIN-0009,2026-07-06,Mayorista Conurbano Sur,42600.00,True
+PIN-0009,2026-07-06,MercadoLibre,42200.00,True
+PIN-0009,2026-07-20,Ferreteria Industrial Avenida,42800.00,False
+PIN-0009,2026-07-20,Mayorista Conurbano Sur,42200.00,True
+PIN-0009,2026-07-20,MercadoLibre,41700.00,True
+PIN-0009,2026-08-03,Ferreteria Industrial Avenida,43400.00,True
+PIN-0009,2026-08-03,Mayorista Conurbano Sur,41600.00,True
+PIN-0009,2026-08-03,MercadoLibre,42100.00,True
+PIN-0009,2026-08-17,Ferreteria Industrial Avenida,45000.00,True
+PIN-0009,2026-08-17,Mayorista Conurbano Sur,43200.00,True
+PIN-0009,2026-08-17,MercadoLibre,42200.00,True
+PIN-0009,2026-08-31,Ferreteria Industrial Avenida,45900.00,True
+PIN-0009,2026-08-31,Mayorista Conurbano Sur,43500.00,True
+PIN-0009,2026-08-31,MercadoLibre,42900.00,True
+PIN-0009,2026-09-14,Ferreteria Industrial Avenida,47000.00,True
+PIN-0009,2026-09-14,Mayorista Conurbano Sur,47000.00,True
+PIN-0009,2026-09-14,MercadoLibre,44700.00,True
+PIN-0009,2026-09-28,Ferreteria Industrial Avenida,48100.00,True
+PIN-0009,2026-09-28,Mayorista Conurbano Sur,47100.00,True
+PIN-0009,2026-09-28,MercadoLibre,45100.00,True
+PIN-0009,2026-10-12,Ferreteria Industrial Avenida,48300.00,True
+PIN-0009,2026-10-12,Mayorista Conurbano Sur,47100.00,True
+PIN-0009,2026-10-12,MercadoLibre,45200.00,True
+PIN-0009,2026-10-26,Ferreteria Industrial Avenida,50700.00,True
+PIN-0009,2026-10-26,Mayorista Conurbano Sur,50200.00,True
+PIN-0009,2026-10-26,MercadoLibre,48400.00,True
+PIN-0009,2026-11-09,Ferreteria Industrial Avenida,52900.00,True
+PIN-0009,2026-11-09,Mayorista Conurbano Sur,51900.00,True
+PIN-0009,2026-11-09,MercadoLibre,50800.00,True
+PIN-0009,2026-11-23,Ferreteria Industrial Avenida,57300.00,True
+PIN-0009,2026-11-23,Mayorista Conurbano Sur,56200.00,True
+PIN-0009,2026-11-23,MercadoLibre,55700.00,True
+PIN-0015,2025-12-08,Ferreteria Industrial Avenida,3400.00,True
+PIN-0015,2025-12-08,Mayorista Conurbano Sur,3200.00,False
+PIN-0015,2025-12-08,MercadoLibre,3150.00,True
+PIN-0015,2025-12-22,Ferreteria Industrial Avenida,3500.00,True
+PIN-0015,2025-12-22,Mayorista Conurbano Sur,3400.00,True
+PIN-0015,2025-12-22,MercadoLibre,3200.00,False
+PIN-0015,2026-01-05,Ferreteria Industrial Avenida,3450.00,True
+PIN-0015,2026-01-05,Mayorista Conurbano Sur,3350.00,False
+PIN-0015,2026-01-05,MercadoLibre,3250.00,True
+PIN-0015,2026-01-19,Ferreteria Industrial Avenida,3700.00,True
+PIN-0015,2026-01-19,Mayorista Conurbano Sur,3550.00,True
+PIN-0015,2026-01-19,MercadoLibre,3450.00,True
+PIN-0015,2026-02-02,Ferreteria Industrial Avenida,3700.00,True
+PIN-0015,2026-02-02,Mayorista Conurbano Sur,3550.00,True
+PIN-0015,2026-02-02,MercadoLibre,3350.00,True
+PIN-0015,2026-02-16,Ferreteria Industrial Avenida,3700.00,True
+PIN-0015,2026-02-16,Mayorista Conurbano Sur,3450.00,True
+PIN-0015,2026-02-16,MercadoLibre,3400.00,True
+PIN-0015,2026-03-02,Ferreteria Industrial Avenida,3650.00,True
+PIN-0015,2026-03-02,Mayorista Conurbano Sur,3550.00,True
+PIN-0015,2026-03-02,MercadoLibre,3400.00,True
+PIN-0015,2026-03-16,Ferreteria Industrial Avenida,3750.00,True
+PIN-0015,2026-03-16,Mayorista Conurbano Sur,3600.00,True
+PIN-0015,2026-03-16,MercadoLibre,3400.00,False
+PIN-0015,2026-03-30,Ferreteria Industrial Avenida,3800.00,True
+PIN-0015,2026-03-30,Mayorista Conurbano Sur,3550.00,True
+PIN-0015,2026-03-30,MercadoLibre,3450.00,True
+PIN-0015,2026-04-13,Ferreteria Industrial Avenida,3750.00,False
+PIN-0015,2026-04-13,Mayorista Conurbano Sur,3550.00,True
+PIN-0015,2026-04-13,MercadoLibre,3450.00,True
+PIN-0015,2026-04-27,Ferreteria Industrial Avenida,3950.00,True
+PIN-0015,2026-04-27,Mayorista Conurbano Sur,3700.00,True
+PIN-0015,2026-04-27,MercadoLibre,3650.00,True
+PIN-0015,2026-05-11,Ferreteria Industrial Avenida,3800.00,True
+PIN-0015,2026-05-11,Mayorista Conurbano Sur,3650.00,True
+PIN-0015,2026-05-11,MercadoLibre,3600.00,True
+PIN-0015,2026-05-25,Ferreteria Industrial Avenida,4050.00,True
+PIN-0015,2026-05-25,Mayorista Conurbano Sur,3950.00,True
+PIN-0015,2026-05-25,MercadoLibre,3750.00,True
+PIN-0015,2026-06-08,Ferreteria Industrial Avenida,4000.00,False
+PIN-0015,2026-06-08,Mayorista Conurbano Sur,3850.00,True
+PIN-0015,2026-06-08,MercadoLibre,3750.00,True
+PIN-0015,2026-06-22,Ferreteria Industrial Avenida,4100.00,True
+PIN-0015,2026-06-22,Mayorista Conurbano Sur,3850.00,True
+PIN-0015,2026-06-22,MercadoLibre,3750.00,False
+PIN-0015,2026-07-06,Ferreteria Industrial Avenida,4000.00,True
+PIN-0015,2026-07-06,Mayorista Conurbano Sur,3850.00,True
+PIN-0015,2026-07-06,MercadoLibre,3700.00,True
+PIN-0015,2026-07-20,Ferreteria Industrial Avenida,4100.00,True
+PIN-0015,2026-07-20,Mayorista Conurbano Sur,4000.00,True
+PIN-0015,2026-07-20,MercadoLibre,3800.00,True
+PIN-0015,2026-08-03,Ferreteria Industrial Avenida,4150.00,True
+PIN-0015,2026-08-03,Mayorista Conurbano Sur,4000.00,True
+PIN-0015,2026-08-03,MercadoLibre,3800.00,True
+PIN-0015,2026-08-17,Ferreteria Industrial Avenida,4350.00,True
+PIN-0015,2026-08-17,Mayorista Conurbano Sur,4200.00,True
+PIN-0015,2026-08-17,MercadoLibre,3950.00,True
+PIN-0015,2026-08-31,Ferreteria Industrial Avenida,4350.00,True
+PIN-0015,2026-08-31,Mayorista Conurbano Sur,4100.00,True
+PIN-0015,2026-08-31,MercadoLibre,3950.00,True
+PIN-0015,2026-09-14,Ferreteria Industrial Avenida,4400.00,True
+PIN-0015,2026-09-14,Mayorista Conurbano Sur,4300.00,True
+PIN-0015,2026-09-14,MercadoLibre,4100.00,True
+PIN-0015,2026-09-28,Ferreteria Industrial Avenida,4400.00,True
+PIN-0015,2026-09-28,Mayorista Conurbano Sur,4200.00,False
+PIN-0015,2026-09-28,MercadoLibre,4150.00,True
+PIN-0015,2026-10-12,Ferreteria Industrial Avenida,4400.00,True
+PIN-0015,2026-10-12,Mayorista Conurbano Sur,4300.00,True
+PIN-0015,2026-10-12,MercadoLibre,4050.00,True
+PIN-0015,2026-10-26,Ferreteria Industrial Avenida,4450.00,True
+PIN-0015,2026-10-26,Mayorista Conurbano Sur,4300.00,True
+PIN-0015,2026-10-26,MercadoLibre,4050.00,True
+PIN-0015,2026-11-09,Ferreteria Industrial Avenida,4350.00,True
+PIN-0015,2026-11-09,Mayorista Conurbano Sur,4300.00,True
+PIN-0015,2026-11-09,MercadoLibre,4150.00,True
+PIN-0015,2026-11-23,Ferreteria Industrial Avenida,4550.00,True
+PIN-0015,2026-11-23,Mayorista Conurbano Sur,4400.00,True
+PIN-0015,2026-11-23,MercadoLibre,4350.00,True
+PIN-0017,2025-12-08,Ferreteria Industrial Avenida,166900.00,True
+PIN-0017,2025-12-08,Mayorista Conurbano Sur,162700.00,True
+PIN-0017,2025-12-08,MercadoLibre,167000.00,True
+PIN-0017,2025-12-22,Ferreteria Industrial Avenida,166900.00,True
+PIN-0017,2025-12-22,Mayorista Conurbano Sur,163200.00,False
+PIN-0017,2025-12-22,MercadoLibre,165700.00,True
+PIN-0017,2026-01-05,Ferreteria Industrial Avenida,165000.00,True
+PIN-0017,2026-01-05,Mayorista Conurbano Sur,163100.00,True
+PIN-0017,2026-01-05,MercadoLibre,166700.00,True
+PIN-0017,2026-01-19,Ferreteria Industrial Avenida,166300.00,True
+PIN-0017,2026-01-19,Mayorista Conurbano Sur,166700.00,True
+PIN-0017,2026-01-19,MercadoLibre,167000.00,True
+PIN-0017,2026-02-02,Ferreteria Industrial Avenida,168400.00,True
+PIN-0017,2026-02-02,Mayorista Conurbano Sur,163100.00,True
+PIN-0017,2026-02-02,MercadoLibre,167000.00,False
+PIN-0017,2026-02-16,Ferreteria Industrial Avenida,162900.00,True
+PIN-0017,2026-02-16,Mayorista Conurbano Sur,167200.00,True
+PIN-0017,2026-02-16,MercadoLibre,165900.00,True
+PIN-0017,2026-03-02,Ferreteria Industrial Avenida,164000.00,False
+PIN-0017,2026-03-02,Mayorista Conurbano Sur,165100.00,True
+PIN-0017,2026-03-02,MercadoLibre,164800.00,True
+PIN-0017,2026-03-16,Ferreteria Industrial Avenida,167500.00,True
+PIN-0017,2026-03-16,Mayorista Conurbano Sur,171600.00,True
+PIN-0017,2026-03-16,MercadoLibre,170100.00,True
+PIN-0017,2026-03-30,Ferreteria Industrial Avenida,168000.00,True
+PIN-0017,2026-03-30,Mayorista Conurbano Sur,172200.00,True
+PIN-0017,2026-03-30,MercadoLibre,168600.00,True
+PIN-0017,2026-04-13,Ferreteria Industrial Avenida,170200.00,True
+PIN-0017,2026-04-13,Mayorista Conurbano Sur,177400.00,True
+PIN-0017,2026-04-13,MercadoLibre,170700.00,True
+PIN-0017,2026-04-27,Ferreteria Industrial Avenida,173700.00,True
+PIN-0017,2026-04-27,Mayorista Conurbano Sur,178800.00,True
+PIN-0017,2026-04-27,MercadoLibre,171500.00,True
+PIN-0017,2026-05-11,Ferreteria Industrial Avenida,176600.00,True
+PIN-0017,2026-05-11,Mayorista Conurbano Sur,179100.00,True
+PIN-0017,2026-05-11,MercadoLibre,170900.00,True
+PIN-0017,2026-05-25,Ferreteria Industrial Avenida,179400.00,True
+PIN-0017,2026-05-25,Mayorista Conurbano Sur,183000.00,True
+PIN-0017,2026-05-25,MercadoLibre,175400.00,True
+PIN-0017,2026-06-08,Ferreteria Industrial Avenida,178600.00,False
+PIN-0017,2026-06-08,Mayorista Conurbano Sur,180100.00,True
+PIN-0017,2026-06-08,MercadoLibre,176100.00,True
+PIN-0017,2026-06-22,Ferreteria Industrial Avenida,181200.00,True
+PIN-0017,2026-06-22,Mayorista Conurbano Sur,179500.00,True
+PIN-0017,2026-06-22,MercadoLibre,175300.00,False
+PIN-0017,2026-07-06,Ferreteria Industrial Avenida,179200.00,True
+PIN-0017,2026-07-06,Mayorista Conurbano Sur,177600.00,True
+PIN-0017,2026-07-06,MercadoLibre,176900.00,True
+PIN-0017,2026-07-20,Ferreteria Industrial Avenida,178700.00,True
+PIN-0017,2026-07-20,Mayorista Conurbano Sur,178800.00,True
+PIN-0017,2026-07-20,MercadoLibre,178100.00,True
+PIN-0017,2026-08-03,Ferreteria Industrial Avenida,184100.00,True
+PIN-0017,2026-08-03,Mayorista Conurbano Sur,185600.00,True
+PIN-0017,2026-08-03,MercadoLibre,181500.00,True
+PIN-0017,2026-08-17,Ferreteria Industrial Avenida,185500.00,True
+PIN-0017,2026-08-17,Mayorista Conurbano Sur,184700.00,True
+PIN-0017,2026-08-17,MercadoLibre,182600.00,True
+PIN-0017,2026-08-31,Ferreteria Industrial Avenida,189400.00,True
+PIN-0017,2026-08-31,Mayorista Conurbano Sur,188800.00,False
+PIN-0017,2026-08-31,MercadoLibre,189400.00,True
+PIN-0017,2026-09-14,Ferreteria Industrial Avenida,191900.00,True
+PIN-0017,2026-09-14,Mayorista Conurbano Sur,190200.00,True
+PIN-0017,2026-09-14,MercadoLibre,192000.00,True
+PIN-0017,2026-09-28,Ferreteria Industrial Avenida,191100.00,True
+PIN-0017,2026-09-28,Mayorista Conurbano Sur,193700.00,True
+PIN-0017,2026-09-28,MercadoLibre,190200.00,True
+PIN-0017,2026-10-12,Ferreteria Industrial Avenida,195400.00,True
+PIN-0017,2026-10-12,Mayorista Conurbano Sur,192000.00,False
+PIN-0017,2026-10-12,MercadoLibre,189200.00,True
+PIN-0017,2026-10-26,Ferreteria Industrial Avenida,201300.00,True
+PIN-0017,2026-10-26,Mayorista Conurbano Sur,195200.00,False
+PIN-0017,2026-10-26,MercadoLibre,198700.00,True
+PIN-0017,2026-11-09,Ferreteria Industrial Avenida,197800.00,True
+PIN-0017,2026-11-09,Mayorista Conurbano Sur,201500.00,True
+PIN-0017,2026-11-09,MercadoLibre,195400.00,True
+PIN-0017,2026-11-23,Ferreteria Industrial Avenida,197900.00,True
+PIN-0017,2026-11-23,Mayorista Conurbano Sur,203200.00,True
+PIN-0017,2026-11-23,MercadoLibre,198500.00,True
+PIN-0023,2025-12-08,Ferreteria Industrial Avenida,3300.00,True
+PIN-0023,2025-12-08,Mayorista Conurbano Sur,3100.00,True
+PIN-0023,2025-12-08,MercadoLibre,3150.00,False
+PIN-0023,2025-12-22,Ferreteria Industrial Avenida,3350.00,True
+PIN-0023,2025-12-22,Mayorista Conurbano Sur,3100.00,True
+PIN-0023,2025-12-22,MercadoLibre,3150.00,True
+PIN-0023,2026-01-05,Ferreteria Industrial Avenida,3300.00,True
+PIN-0023,2026-01-05,Mayorista Conurbano Sur,3100.00,True
+PIN-0023,2026-01-05,MercadoLibre,3200.00,True
+PIN-0023,2026-01-19,Ferreteria Industrial Avenida,3350.00,True
+PIN-0023,2026-01-19,Mayorista Conurbano Sur,3100.00,True
+PIN-0023,2026-01-19,MercadoLibre,3250.00,True
+PIN-0023,2026-02-02,Ferreteria Industrial Avenida,3300.00,True
+PIN-0023,2026-02-02,Mayorista Conurbano Sur,3100.00,True
+PIN-0023,2026-02-02,MercadoLibre,3250.00,True
+PIN-0023,2026-02-16,Ferreteria Industrial Avenida,3300.00,True
+PIN-0023,2026-02-16,Mayorista Conurbano Sur,3150.00,True
+PIN-0023,2026-02-16,MercadoLibre,3250.00,True
+PIN-0023,2026-03-02,Ferreteria Industrial Avenida,3350.00,True
+PIN-0023,2026-03-02,Mayorista Conurbano Sur,3200.00,True
+PIN-0023,2026-03-02,MercadoLibre,3300.00,True
+PIN-0023,2026-03-16,Ferreteria Industrial Avenida,3450.00,True
+PIN-0023,2026-03-16,Mayorista Conurbano Sur,3250.00,True
+PIN-0023,2026-03-16,MercadoLibre,3350.00,True
+PIN-0023,2026-03-30,Ferreteria Industrial Avenida,3500.00,True
+PIN-0023,2026-03-30,Mayorista Conurbano Sur,3200.00,False
+PIN-0023,2026-03-30,MercadoLibre,3350.00,True
+PIN-0023,2026-04-13,Ferreteria Industrial Avenida,3550.00,True
+PIN-0023,2026-04-13,Mayorista Conurbano Sur,3250.00,True
+PIN-0023,2026-04-13,MercadoLibre,3400.00,True
+PIN-0023,2026-04-27,Ferreteria Industrial Avenida,3650.00,True
+PIN-0023,2026-04-27,Mayorista Conurbano Sur,3350.00,True
+PIN-0023,2026-04-27,MercadoLibre,3550.00,True
+PIN-0023,2026-05-11,Ferreteria Industrial Avenida,3700.00,True
+PIN-0023,2026-05-11,Mayorista Conurbano Sur,3450.00,True
+PIN-0023,2026-05-11,MercadoLibre,3600.00,True
+PIN-0023,2026-05-25,Ferreteria Industrial Avenida,3700.00,True
+PIN-0023,2026-05-25,Mayorista Conurbano Sur,3450.00,True
+PIN-0023,2026-05-25,MercadoLibre,3550.00,True
+PIN-0023,2026-06-08,Ferreteria Industrial Avenida,3800.00,True
+PIN-0023,2026-06-08,Mayorista Conurbano Sur,3550.00,True
+PIN-0023,2026-06-08,MercadoLibre,3750.00,True
+PIN-0023,2026-06-22,Ferreteria Industrial Avenida,3850.00,True
+PIN-0023,2026-06-22,Mayorista Conurbano Sur,3600.00,True
+PIN-0023,2026-06-22,MercadoLibre,3700.00,True
+PIN-0023,2026-07-06,Ferreteria Industrial Avenida,3850.00,True
+PIN-0023,2026-07-06,Mayorista Conurbano Sur,3600.00,False
+PIN-0023,2026-07-06,MercadoLibre,3700.00,True
+PIN-0023,2026-07-20,Ferreteria Industrial Avenida,3900.00,True
+PIN-0023,2026-07-20,Mayorista Conurbano Sur,3750.00,True
+PIN-0023,2026-07-20,MercadoLibre,3750.00,True
+PIN-0023,2026-08-03,Ferreteria Industrial Avenida,3950.00,True
+PIN-0023,2026-08-03,Mayorista Conurbano Sur,3750.00,True
+PIN-0023,2026-08-03,MercadoLibre,3750.00,True
+PIN-0023,2026-08-17,Ferreteria Industrial Avenida,4050.00,True
+PIN-0023,2026-08-17,Mayorista Conurbano Sur,3800.00,True
+PIN-0023,2026-08-17,MercadoLibre,3950.00,True
+PIN-0023,2026-08-31,Ferreteria Industrial Avenida,4150.00,True
+PIN-0023,2026-08-31,Mayorista Conurbano Sur,3850.00,True
+PIN-0023,2026-08-31,MercadoLibre,3900.00,True
+PIN-0023,2026-09-14,Ferreteria Industrial Avenida,4100.00,True
+PIN-0023,2026-09-14,Mayorista Conurbano Sur,3750.00,True
+PIN-0023,2026-09-14,MercadoLibre,3950.00,True
+PIN-0023,2026-09-28,Ferreteria Industrial Avenida,4150.00,True
+PIN-0023,2026-09-28,Mayorista Conurbano Sur,3750.00,True
+PIN-0023,2026-09-28,MercadoLibre,3900.00,True
+PIN-0023,2026-10-12,Ferreteria Industrial Avenida,4150.00,True
+PIN-0023,2026-10-12,Mayorista Conurbano Sur,4000.00,True
+PIN-0023,2026-10-12,MercadoLibre,4050.00,True
+PIN-0023,2026-10-26,Ferreteria Industrial Avenida,4450.00,True
+PIN-0023,2026-10-26,Mayorista Conurbano Sur,4250.00,True
+PIN-0023,2026-10-26,MercadoLibre,4350.00,True
+PIN-0023,2026-11-09,Ferreteria Industrial Avenida,4900.00,True
+PIN-0023,2026-11-09,Mayorista Conurbano Sur,4800.00,True
+PIN-0023,2026-11-09,MercadoLibre,4900.00,True
+PIN-0023,2026-11-23,Ferreteria Industrial Avenida,5450.00,True
+PIN-0023,2026-11-23,Mayorista Conurbano Sur,5400.00,True
+PIN-0023,2026-11-23,MercadoLibre,5450.00,True
+PIN-0025,2025-12-08,Ferreteria Industrial Avenida,151400.00,True
+PIN-0025,2025-12-08,Mayorista Conurbano Sur,146900.00,True
+PIN-0025,2025-12-08,MercadoLibre,147400.00,True
+PIN-0025,2025-12-22,Ferreteria Industrial Avenida,151700.00,True
+PIN-0025,2025-12-22,Mayorista Conurbano Sur,146800.00,True
+PIN-0025,2025-12-22,MercadoLibre,145400.00,True
+PIN-0025,2026-01-05,Ferreteria Industrial Avenida,151100.00,True
+PIN-0025,2026-01-05,Mayorista Conurbano Sur,146500.00,True
+PIN-0025,2026-01-05,MercadoLibre,146600.00,True
+PIN-0025,2026-01-19,Ferreteria Industrial Avenida,151900.00,True
+PIN-0025,2026-01-19,Mayorista Conurbano Sur,146200.00,True
+PIN-0025,2026-01-19,MercadoLibre,148600.00,True
+PIN-0025,2026-02-02,Ferreteria Industrial Avenida,150000.00,True
+PIN-0025,2026-02-02,Mayorista Conurbano Sur,146400.00,True
+PIN-0025,2026-02-02,MercadoLibre,148300.00,True
+PIN-0025,2026-02-16,Ferreteria Industrial Avenida,151100.00,True
+PIN-0025,2026-02-16,Mayorista Conurbano Sur,149700.00,True
+PIN-0025,2026-02-16,MercadoLibre,146500.00,True
+PIN-0025,2026-03-02,Ferreteria Industrial Avenida,151800.00,True
+PIN-0025,2026-03-02,Mayorista Conurbano Sur,148500.00,True
+PIN-0025,2026-03-02,MercadoLibre,149000.00,True
+PIN-0025,2026-03-16,Ferreteria Industrial Avenida,161200.00,True
+PIN-0025,2026-03-16,Mayorista Conurbano Sur,151600.00,True
+PIN-0025,2026-03-16,MercadoLibre,155000.00,True
+PIN-0025,2026-03-30,Ferreteria Industrial Avenida,158600.00,True
+PIN-0025,2026-03-30,Mayorista Conurbano Sur,150600.00,True
+PIN-0025,2026-03-30,MercadoLibre,155300.00,True
+PIN-0025,2026-04-13,Ferreteria Industrial Avenida,163700.00,True
+PIN-0025,2026-04-13,Mayorista Conurbano Sur,155500.00,True
+PIN-0025,2026-04-13,MercadoLibre,158100.00,True
+PIN-0025,2026-04-27,Ferreteria Industrial Avenida,166700.00,True
+PIN-0025,2026-04-27,Mayorista Conurbano Sur,159700.00,True
+PIN-0025,2026-04-27,MercadoLibre,158100.00,True
+PIN-0025,2026-05-11,Ferreteria Industrial Avenida,167700.00,True
+PIN-0025,2026-05-11,Mayorista Conurbano Sur,161100.00,True
+PIN-0025,2026-05-11,MercadoLibre,161700.00,True
+PIN-0025,2026-05-25,Ferreteria Industrial Avenida,173100.00,False
+PIN-0025,2026-05-25,Mayorista Conurbano Sur,165500.00,True
+PIN-0025,2026-05-25,MercadoLibre,167000.00,True
+PIN-0025,2026-06-08,Ferreteria Industrial Avenida,174100.00,True
+PIN-0025,2026-06-08,Mayorista Conurbano Sur,167800.00,True
+PIN-0025,2026-06-08,MercadoLibre,168200.00,True
+PIN-0025,2026-06-22,Ferreteria Industrial Avenida,179800.00,True
+PIN-0025,2026-06-22,Mayorista Conurbano Sur,173500.00,True
+PIN-0025,2026-06-22,MercadoLibre,173300.00,False
+PIN-0025,2026-07-06,Ferreteria Industrial Avenida,180300.00,True
+PIN-0025,2026-07-06,Mayorista Conurbano Sur,171000.00,True
+PIN-0025,2026-07-06,MercadoLibre,175600.00,True
+PIN-0025,2026-07-20,Ferreteria Industrial Avenida,180700.00,True
+PIN-0025,2026-07-20,Mayorista Conurbano Sur,169900.00,True
+PIN-0025,2026-07-20,MercadoLibre,178600.00,True
+PIN-0025,2026-08-03,Ferreteria Industrial Avenida,184300.00,True
+PIN-0025,2026-08-03,Mayorista Conurbano Sur,174000.00,True
+PIN-0025,2026-08-03,MercadoLibre,183000.00,True
+PIN-0025,2026-08-17,Ferreteria Industrial Avenida,184700.00,True
+PIN-0025,2026-08-17,Mayorista Conurbano Sur,179400.00,True
+PIN-0025,2026-08-17,MercadoLibre,180400.00,True
+PIN-0025,2026-08-31,Ferreteria Industrial Avenida,193000.00,True
+PIN-0025,2026-08-31,Mayorista Conurbano Sur,183700.00,True
+PIN-0025,2026-08-31,MercadoLibre,181600.00,True
+PIN-0025,2026-09-14,Ferreteria Industrial Avenida,193700.00,True
+PIN-0025,2026-09-14,Mayorista Conurbano Sur,183300.00,True
+PIN-0025,2026-09-14,MercadoLibre,185800.00,True
+PIN-0025,2026-09-28,Ferreteria Industrial Avenida,193700.00,True
+PIN-0025,2026-09-28,Mayorista Conurbano Sur,181200.00,True
+PIN-0025,2026-09-28,MercadoLibre,185100.00,False
+PIN-0025,2026-10-12,Ferreteria Industrial Avenida,200300.00,True
+PIN-0025,2026-10-12,Mayorista Conurbano Sur,186700.00,True
+PIN-0025,2026-10-12,MercadoLibre,196400.00,True
+PIN-0025,2026-10-26,Ferreteria Industrial Avenida,199300.00,True
+PIN-0025,2026-10-26,Mayorista Conurbano Sur,189300.00,True
+PIN-0025,2026-10-26,MercadoLibre,190600.00,True
+PIN-0025,2026-11-09,Ferreteria Industrial Avenida,204000.00,True
+PIN-0025,2026-11-09,Mayorista Conurbano Sur,195200.00,True
+PIN-0025,2026-11-09,MercadoLibre,195400.00,False
+PIN-0025,2026-11-23,Ferreteria Industrial Avenida,203200.00,True
+PIN-0025,2026-11-23,Mayorista Conurbano Sur,193400.00,True
+PIN-0025,2026-11-23,MercadoLibre,199300.00,True
+SAN-0005,2025-12-08,Ferreteria Industrial Avenida,4950.00,True
+SAN-0005,2025-12-08,Mayorista Conurbano Sur,4750.00,True
+SAN-0005,2025-12-08,MercadoLibre,4700.00,True
+SAN-0005,2025-12-22,Ferreteria Industrial Avenida,4900.00,True
+SAN-0005,2025-12-22,Mayorista Conurbano Sur,4750.00,True
+SAN-0005,2025-12-22,MercadoLibre,4650.00,True
+SAN-0005,2026-01-05,Ferreteria Industrial Avenida,4900.00,True
+SAN-0005,2026-01-05,Mayorista Conurbano Sur,4700.00,True
+SAN-0005,2026-01-05,MercadoLibre,4700.00,True
+SAN-0005,2026-01-19,Ferreteria Industrial Avenida,5000.00,True
+SAN-0005,2026-01-19,Mayorista Conurbano Sur,4700.00,True
+SAN-0005,2026-01-19,MercadoLibre,4600.00,True
+SAN-0005,2026-02-02,Ferreteria Industrial Avenida,4900.00,True
+SAN-0005,2026-02-02,Mayorista Conurbano Sur,4750.00,False
+SAN-0005,2026-02-02,MercadoLibre,4600.00,True
+SAN-0005,2026-02-16,Ferreteria Industrial Avenida,4850.00,True
+SAN-0005,2026-02-16,Mayorista Conurbano Sur,4800.00,True
+SAN-0005,2026-02-16,MercadoLibre,4600.00,True
+SAN-0005,2026-03-02,Ferreteria Industrial Avenida,4850.00,True
+SAN-0005,2026-03-02,Mayorista Conurbano Sur,4850.00,True
+SAN-0005,2026-03-02,MercadoLibre,4650.00,True
+SAN-0005,2026-03-16,Ferreteria Industrial Avenida,5000.00,True
+SAN-0005,2026-03-16,Mayorista Conurbano Sur,4850.00,True
+SAN-0005,2026-03-16,MercadoLibre,4800.00,True
+SAN-0005,2026-03-30,Ferreteria Industrial Avenida,5050.00,True
+SAN-0005,2026-03-30,Mayorista Conurbano Sur,4800.00,False
+SAN-0005,2026-03-30,MercadoLibre,4850.00,True
+SAN-0005,2026-04-13,Ferreteria Industrial Avenida,4900.00,True
+SAN-0005,2026-04-13,Mayorista Conurbano Sur,4700.00,True
+SAN-0005,2026-04-13,MercadoLibre,4800.00,True
+SAN-0005,2026-04-27,Ferreteria Industrial Avenida,5000.00,True
+SAN-0005,2026-04-27,Mayorista Conurbano Sur,4700.00,True
+SAN-0005,2026-04-27,MercadoLibre,4750.00,True
+SAN-0005,2026-05-11,Ferreteria Industrial Avenida,5150.00,True
+SAN-0005,2026-05-11,Mayorista Conurbano Sur,4950.00,False
+SAN-0005,2026-05-11,MercadoLibre,4900.00,True
+SAN-0005,2026-05-25,Ferreteria Industrial Avenida,5200.00,True
+SAN-0005,2026-05-25,Mayorista Conurbano Sur,5000.00,True
+SAN-0005,2026-05-25,MercadoLibre,4950.00,True
+SAN-0005,2026-06-08,Ferreteria Industrial Avenida,5200.00,True
+SAN-0005,2026-06-08,Mayorista Conurbano Sur,5050.00,True
+SAN-0005,2026-06-08,MercadoLibre,4900.00,True
+SAN-0005,2026-06-22,Ferreteria Industrial Avenida,5150.00,True
+SAN-0005,2026-06-22,Mayorista Conurbano Sur,5050.00,True
+SAN-0005,2026-06-22,MercadoLibre,4850.00,True
+SAN-0005,2026-07-06,Ferreteria Industrial Avenida,5400.00,False
+SAN-0005,2026-07-06,Mayorista Conurbano Sur,5150.00,True
+SAN-0005,2026-07-06,MercadoLibre,5000.00,False
+SAN-0005,2026-07-20,Ferreteria Industrial Avenida,5300.00,True
+SAN-0005,2026-07-20,Mayorista Conurbano Sur,5200.00,True
+SAN-0005,2026-07-20,MercadoLibre,4950.00,True
+SAN-0005,2026-08-03,Ferreteria Industrial Avenida,5300.00,True
+SAN-0005,2026-08-03,Mayorista Conurbano Sur,5050.00,True
+SAN-0005,2026-08-03,MercadoLibre,5000.00,True
+SAN-0005,2026-08-17,Ferreteria Industrial Avenida,5350.00,True
+SAN-0005,2026-08-17,Mayorista Conurbano Sur,5050.00,True
+SAN-0005,2026-08-17,MercadoLibre,4950.00,True
+SAN-0005,2026-08-31,Ferreteria Industrial Avenida,5350.00,True
+SAN-0005,2026-08-31,Mayorista Conurbano Sur,5150.00,True
+SAN-0005,2026-08-31,MercadoLibre,5050.00,True
+SAN-0005,2026-09-14,Ferreteria Industrial Avenida,5350.00,True
+SAN-0005,2026-09-14,Mayorista Conurbano Sur,5100.00,True
+SAN-0005,2026-09-14,MercadoLibre,5200.00,True
+SAN-0005,2026-09-28,Ferreteria Industrial Avenida,5350.00,True
+SAN-0005,2026-09-28,Mayorista Conurbano Sur,5150.00,False
+SAN-0005,2026-09-28,MercadoLibre,5150.00,True
+SAN-0005,2026-10-12,Ferreteria Industrial Avenida,5400.00,True
+SAN-0005,2026-10-12,Mayorista Conurbano Sur,5300.00,True
+SAN-0005,2026-10-12,MercadoLibre,5100.00,True
+SAN-0005,2026-10-26,Ferreteria Industrial Avenida,5850.00,True
+SAN-0005,2026-10-26,Mayorista Conurbano Sur,5650.00,True
+SAN-0005,2026-10-26,MercadoLibre,5700.00,True
+SAN-0005,2026-11-09,Ferreteria Industrial Avenida,6050.00,True
+SAN-0005,2026-11-09,Mayorista Conurbano Sur,5900.00,True
+SAN-0005,2026-11-09,MercadoLibre,5950.00,True
+SAN-0005,2026-11-23,Ferreteria Industrial Avenida,6400.00,True
+SAN-0005,2026-11-23,Mayorista Conurbano Sur,6300.00,True
+SAN-0005,2026-11-23,MercadoLibre,6400.00,True
+SAN-0014,2025-12-08,Ferreteria Industrial Avenida,5050.00,False
+SAN-0014,2025-12-08,Mayorista Conurbano Sur,4800.00,True
+SAN-0014,2025-12-08,MercadoLibre,4900.00,True
+SAN-0014,2025-12-22,Ferreteria Industrial Avenida,5000.00,True
+SAN-0014,2025-12-22,Mayorista Conurbano Sur,4750.00,True
+SAN-0014,2025-12-22,MercadoLibre,5000.00,True
+SAN-0014,2026-01-05,Ferreteria Industrial Avenida,5000.00,True
+SAN-0014,2026-01-05,Mayorista Conurbano Sur,4850.00,True
+SAN-0014,2026-01-05,MercadoLibre,4950.00,True
+SAN-0014,2026-01-19,Ferreteria Industrial Avenida,4950.00,True
+SAN-0014,2026-01-19,Mayorista Conurbano Sur,4850.00,False
+SAN-0014,2026-01-19,MercadoLibre,4950.00,True
+SAN-0014,2026-02-02,Ferreteria Industrial Avenida,4950.00,True
+SAN-0014,2026-02-02,Mayorista Conurbano Sur,4950.00,True
+SAN-0014,2026-02-02,MercadoLibre,4900.00,True
+SAN-0014,2026-02-16,Ferreteria Industrial Avenida,4900.00,True
+SAN-0014,2026-02-16,Mayorista Conurbano Sur,4950.00,True
+SAN-0014,2026-02-16,MercadoLibre,4900.00,True
+SAN-0014,2026-03-02,Ferreteria Industrial Avenida,5950.00,True
+SAN-0014,2026-03-02,Mayorista Conurbano Sur,6000.00,True
+SAN-0014,2026-03-02,MercadoLibre,5850.00,True
+SAN-0014,2026-03-16,Ferreteria Industrial Avenida,5950.00,True
+SAN-0014,2026-03-16,Mayorista Conurbano Sur,6000.00,True
+SAN-0014,2026-03-16,MercadoLibre,5850.00,True
+SAN-0014,2026-03-30,Ferreteria Industrial Avenida,6000.00,True
+SAN-0014,2026-03-30,Mayorista Conurbano Sur,6000.00,True
+SAN-0014,2026-03-30,MercadoLibre,5950.00,True
+SAN-0014,2026-04-13,Ferreteria Industrial Avenida,5950.00,True
+SAN-0014,2026-04-13,Mayorista Conurbano Sur,6000.00,True
+SAN-0014,2026-04-13,MercadoLibre,5900.00,True
+SAN-0014,2026-04-27,Ferreteria Industrial Avenida,6050.00,True
+SAN-0014,2026-04-27,Mayorista Conurbano Sur,6000.00,True
+SAN-0014,2026-04-27,MercadoLibre,5950.00,False
+SAN-0014,2026-05-11,Ferreteria Industrial Avenida,6000.00,True
+SAN-0014,2026-05-11,Mayorista Conurbano Sur,5900.00,True
+SAN-0014,2026-05-11,MercadoLibre,6050.00,True
+SAN-0014,2026-05-25,Ferreteria Industrial Avenida,6150.00,False
+SAN-0014,2026-05-25,Mayorista Conurbano Sur,5900.00,True
+SAN-0014,2026-05-25,MercadoLibre,6050.00,True
+SAN-0014,2026-06-08,Ferreteria Industrial Avenida,6100.00,True
+SAN-0014,2026-06-08,Mayorista Conurbano Sur,5850.00,True
+SAN-0014,2026-06-08,MercadoLibre,5950.00,True
+SAN-0014,2026-06-22,Ferreteria Industrial Avenida,6050.00,True
+SAN-0014,2026-06-22,Mayorista Conurbano Sur,5950.00,True
+SAN-0014,2026-06-22,MercadoLibre,6000.00,True
+SAN-0014,2026-07-06,Ferreteria Industrial Avenida,6000.00,True
+SAN-0014,2026-07-06,Mayorista Conurbano Sur,5900.00,True
+SAN-0014,2026-07-06,MercadoLibre,5900.00,True
+SAN-0014,2026-07-20,Ferreteria Industrial Avenida,6100.00,True
+SAN-0014,2026-07-20,Mayorista Conurbano Sur,5950.00,True
+SAN-0014,2026-07-20,MercadoLibre,5900.00,False
+SAN-0014,2026-08-03,Ferreteria Industrial Avenida,6050.00,True
+SAN-0014,2026-08-03,Mayorista Conurbano Sur,5950.00,True
+SAN-0014,2026-08-03,MercadoLibre,6000.00,True
+SAN-0014,2026-08-17,Ferreteria Industrial Avenida,5950.00,True
+SAN-0014,2026-08-17,Mayorista Conurbano Sur,5900.00,True
+SAN-0014,2026-08-17,MercadoLibre,6000.00,True
+SAN-0014,2026-08-31,Ferreteria Industrial Avenida,6850.00,True
+SAN-0014,2026-08-31,Mayorista Conurbano Sur,6600.00,True
+SAN-0014,2026-08-31,MercadoLibre,6900.00,True
+SAN-0014,2026-09-14,Ferreteria Industrial Avenida,6900.00,True
+SAN-0014,2026-09-14,Mayorista Conurbano Sur,6700.00,True
+SAN-0014,2026-09-14,MercadoLibre,6750.00,True
+SAN-0014,2026-09-28,Ferreteria Industrial Avenida,6900.00,True
+SAN-0014,2026-09-28,Mayorista Conurbano Sur,6600.00,True
+SAN-0014,2026-09-28,MercadoLibre,6850.00,True
+SAN-0014,2026-10-12,Ferreteria Industrial Avenida,6900.00,True
+SAN-0014,2026-10-12,Mayorista Conurbano Sur,6750.00,False
+SAN-0014,2026-10-12,MercadoLibre,6850.00,True
+SAN-0014,2026-10-26,Ferreteria Industrial Avenida,6650.00,True
+SAN-0014,2026-10-26,Mayorista Conurbano Sur,6500.00,True
+SAN-0014,2026-10-26,MercadoLibre,6500.00,False
+SAN-0014,2026-11-09,Ferreteria Industrial Avenida,6250.00,True
+SAN-0014,2026-11-09,Mayorista Conurbano Sur,6300.00,True
+SAN-0014,2026-11-09,MercadoLibre,6200.00,True
+SAN-0014,2026-11-23,Ferreteria Industrial Avenida,5800.00,True
+SAN-0014,2026-11-23,Mayorista Conurbano Sur,5950.00,True
+SAN-0014,2026-11-23,MercadoLibre,5850.00,True
+SAN-0023,2025-12-08,Ferreteria Industrial Avenida,6650.00,True
+SAN-0023,2025-12-08,Mayorista Conurbano Sur,6200.00,False
+SAN-0023,2025-12-08,MercadoLibre,6250.00,False
+SAN-0023,2025-12-22,Ferreteria Industrial Avenida,6600.00,True
+SAN-0023,2025-12-22,Mayorista Conurbano Sur,6150.00,True
+SAN-0023,2025-12-22,MercadoLibre,6150.00,True
+SAN-0023,2026-01-05,Ferreteria Industrial Avenida,6500.00,True
+SAN-0023,2026-01-05,Mayorista Conurbano Sur,6250.00,True
+SAN-0023,2026-01-05,MercadoLibre,6200.00,True
+SAN-0023,2026-01-19,Ferreteria Industrial Avenida,6450.00,True
+SAN-0023,2026-01-19,Mayorista Conurbano Sur,6200.00,True
+SAN-0023,2026-01-19,MercadoLibre,6150.00,True
+SAN-0023,2026-02-02,Ferreteria Industrial Avenida,6650.00,True
+SAN-0023,2026-02-02,Mayorista Conurbano Sur,6250.00,False
+SAN-0023,2026-02-02,MercadoLibre,6100.00,True
+SAN-0023,2026-02-16,Ferreteria Industrial Avenida,6750.00,True
+SAN-0023,2026-02-16,Mayorista Conurbano Sur,6250.00,True
+SAN-0023,2026-02-16,MercadoLibre,6200.00,True
+SAN-0023,2026-03-02,Ferreteria Industrial Avenida,6700.00,True
+SAN-0023,2026-03-02,Mayorista Conurbano Sur,6250.00,True
+SAN-0023,2026-03-02,MercadoLibre,6350.00,True
+SAN-0023,2026-03-16,Ferreteria Industrial Avenida,6700.00,True
+SAN-0023,2026-03-16,Mayorista Conurbano Sur,6350.00,False
+SAN-0023,2026-03-16,MercadoLibre,6450.00,False
+SAN-0023,2026-03-30,Ferreteria Industrial Avenida,6700.00,True
+SAN-0023,2026-03-30,Mayorista Conurbano Sur,6550.00,True
+SAN-0023,2026-03-30,MercadoLibre,6550.00,True
+SAN-0023,2026-04-13,Ferreteria Industrial Avenida,7050.00,True
+SAN-0023,2026-04-13,Mayorista Conurbano Sur,6750.00,True
+SAN-0023,2026-04-13,MercadoLibre,6750.00,True
+SAN-0023,2026-04-27,Ferreteria Industrial Avenida,7000.00,True
+SAN-0023,2026-04-27,Mayorista Conurbano Sur,6850.00,True
+SAN-0023,2026-04-27,MercadoLibre,6750.00,True
+SAN-0023,2026-05-11,Ferreteria Industrial Avenida,7000.00,True
+SAN-0023,2026-05-11,Mayorista Conurbano Sur,6650.00,True
+SAN-0023,2026-05-11,MercadoLibre,6700.00,True
+SAN-0023,2026-05-25,Ferreteria Industrial Avenida,7000.00,True
+SAN-0023,2026-05-25,Mayorista Conurbano Sur,6800.00,True
+SAN-0023,2026-05-25,MercadoLibre,6650.00,True
+SAN-0023,2026-06-08,Ferreteria Industrial Avenida,7300.00,True
+SAN-0023,2026-06-08,Mayorista Conurbano Sur,6900.00,True
+SAN-0023,2026-06-08,MercadoLibre,7000.00,True
+SAN-0023,2026-06-22,Ferreteria Industrial Avenida,7350.00,True
+SAN-0023,2026-06-22,Mayorista Conurbano Sur,7050.00,True
+SAN-0023,2026-06-22,MercadoLibre,6750.00,False
+SAN-0023,2026-07-06,Ferreteria Industrial Avenida,7650.00,True
+SAN-0023,2026-07-06,Mayorista Conurbano Sur,7400.00,True
+SAN-0023,2026-07-06,MercadoLibre,7050.00,True
+SAN-0023,2026-07-20,Ferreteria Industrial Avenida,7650.00,False
+SAN-0023,2026-07-20,Mayorista Conurbano Sur,7250.00,True
+SAN-0023,2026-07-20,MercadoLibre,7050.00,True
+SAN-0023,2026-08-03,Ferreteria Industrial Avenida,7650.00,True
+SAN-0023,2026-08-03,Mayorista Conurbano Sur,7200.00,True
+SAN-0023,2026-08-03,MercadoLibre,7150.00,True
+SAN-0023,2026-08-17,Ferreteria Industrial Avenida,7650.00,False
+SAN-0023,2026-08-17,Mayorista Conurbano Sur,7200.00,True
+SAN-0023,2026-08-17,MercadoLibre,7150.00,True
+SAN-0023,2026-08-31,Ferreteria Industrial Avenida,7850.00,True
+SAN-0023,2026-08-31,Mayorista Conurbano Sur,7400.00,True
+SAN-0023,2026-08-31,MercadoLibre,7350.00,True
+SAN-0023,2026-09-14,Ferreteria Industrial Avenida,8000.00,True
+SAN-0023,2026-09-14,Mayorista Conurbano Sur,7450.00,True
+SAN-0023,2026-09-14,MercadoLibre,7350.00,True
+SAN-0023,2026-09-28,Ferreteria Industrial Avenida,8350.00,True
+SAN-0023,2026-09-28,Mayorista Conurbano Sur,7850.00,True
+SAN-0023,2026-09-28,MercadoLibre,7750.00,True
+SAN-0023,2026-10-12,Ferreteria Industrial Avenida,8400.00,True
+SAN-0023,2026-10-12,Mayorista Conurbano Sur,7950.00,True
+SAN-0023,2026-10-12,MercadoLibre,7900.00,True
+SAN-0023,2026-10-26,Ferreteria Industrial Avenida,7900.00,True
+SAN-0023,2026-10-26,Mayorista Conurbano Sur,7500.00,True
+SAN-0023,2026-10-26,MercadoLibre,7600.00,True
+SAN-0023,2026-11-09,Ferreteria Industrial Avenida,7300.00,True
+SAN-0023,2026-11-09,Mayorista Conurbano Sur,7150.00,True
+SAN-0023,2026-11-09,MercadoLibre,7200.00,True
+SAN-0023,2026-11-23,Ferreteria Industrial Avenida,6650.00,True
+SAN-0023,2026-11-23,Mayorista Conurbano Sur,6800.00,True
+SAN-0023,2026-11-23,MercadoLibre,6800.00,True
+SAN-0024,2025-12-08,Ferreteria Industrial Avenida,9900.00,True
+SAN-0024,2025-12-08,Mayorista Conurbano Sur,9350.00,True
+SAN-0024,2025-12-08,MercadoLibre,9250.00,True
+SAN-0024,2025-12-22,Ferreteria Industrial Avenida,9950.00,True
+SAN-0024,2025-12-22,Mayorista Conurbano Sur,9350.00,True
+SAN-0024,2025-12-22,MercadoLibre,9250.00,True
+SAN-0024,2026-01-05,Ferreteria Industrial Avenida,9900.00,True
+SAN-0024,2026-01-05,Mayorista Conurbano Sur,9350.00,True
+SAN-0024,2026-01-05,MercadoLibre,9550.00,False
+SAN-0024,2026-01-19,Ferreteria Industrial Avenida,9950.00,True
+SAN-0024,2026-01-19,Mayorista Conurbano Sur,9400.00,True
+SAN-0024,2026-01-19,MercadoLibre,9300.00,True
+SAN-0024,2026-02-02,Ferreteria Industrial Avenida,9800.00,True
+SAN-0024,2026-02-02,Mayorista Conurbano Sur,9350.00,True
+SAN-0024,2026-02-02,MercadoLibre,9300.00,True
+SAN-0024,2026-02-16,Ferreteria Industrial Avenida,9850.00,True
+SAN-0024,2026-02-16,Mayorista Conurbano Sur,9500.00,True
+SAN-0024,2026-02-16,MercadoLibre,9550.00,True
+SAN-0024,2026-03-02,Ferreteria Industrial Avenida,10000.00,True
+SAN-0024,2026-03-02,Mayorista Conurbano Sur,9500.00,True
+SAN-0024,2026-03-02,MercadoLibre,9500.00,True
+SAN-0024,2026-03-16,Ferreteria Industrial Avenida,10150.00,True
+SAN-0024,2026-03-16,Mayorista Conurbano Sur,9500.00,True
+SAN-0024,2026-03-16,MercadoLibre,9300.00,True
+SAN-0024,2026-03-30,Ferreteria Industrial Avenida,10100.00,True
+SAN-0024,2026-03-30,Mayorista Conurbano Sur,9500.00,True
+SAN-0024,2026-03-30,MercadoLibre,9400.00,False
+SAN-0024,2026-04-13,Ferreteria Industrial Avenida,10250.00,True
+SAN-0024,2026-04-13,Mayorista Conurbano Sur,9600.00,True
+SAN-0024,2026-04-13,MercadoLibre,9600.00,True
+SAN-0024,2026-04-27,Ferreteria Industrial Avenida,10300.00,True
+SAN-0024,2026-04-27,Mayorista Conurbano Sur,9900.00,True
+SAN-0024,2026-04-27,MercadoLibre,9750.00,True
+SAN-0024,2026-05-11,Ferreteria Industrial Avenida,10650.00,True
+SAN-0024,2026-05-11,Mayorista Conurbano Sur,10300.00,True
+SAN-0024,2026-05-11,MercadoLibre,10000.00,True
+SAN-0024,2026-05-25,Ferreteria Industrial Avenida,10750.00,True
+SAN-0024,2026-05-25,Mayorista Conurbano Sur,10350.00,True
+SAN-0024,2026-05-25,MercadoLibre,9900.00,True
+SAN-0024,2026-06-08,Ferreteria Industrial Avenida,10650.00,True
+SAN-0024,2026-06-08,Mayorista Conurbano Sur,10350.00,True
+SAN-0024,2026-06-08,MercadoLibre,9900.00,True
+SAN-0024,2026-06-22,Ferreteria Industrial Avenida,10650.00,True
+SAN-0024,2026-06-22,Mayorista Conurbano Sur,10100.00,True
+SAN-0024,2026-06-22,MercadoLibre,10000.00,True
+SAN-0024,2026-07-06,Ferreteria Industrial Avenida,11000.00,True
+SAN-0024,2026-07-06,Mayorista Conurbano Sur,10400.00,True
+SAN-0024,2026-07-06,MercadoLibre,10350.00,True
+SAN-0024,2026-07-20,Ferreteria Industrial Avenida,10850.00,True
+SAN-0024,2026-07-20,Mayorista Conurbano Sur,10500.00,True
+SAN-0024,2026-07-20,MercadoLibre,10400.00,True
+SAN-0024,2026-08-03,Ferreteria Industrial Avenida,11450.00,True
+SAN-0024,2026-08-03,Mayorista Conurbano Sur,11250.00,True
+SAN-0024,2026-08-03,MercadoLibre,10750.00,True
+SAN-0024,2026-08-17,Ferreteria Industrial Avenida,11600.00,True
+SAN-0024,2026-08-17,Mayorista Conurbano Sur,10950.00,True
+SAN-0024,2026-08-17,MercadoLibre,11000.00,True
+SAN-0024,2026-08-31,Ferreteria Industrial Avenida,11500.00,True
+SAN-0024,2026-08-31,Mayorista Conurbano Sur,10900.00,True
+SAN-0024,2026-08-31,MercadoLibre,10950.00,True
+SAN-0024,2026-09-14,Ferreteria Industrial Avenida,11600.00,True
+SAN-0024,2026-09-14,Mayorista Conurbano Sur,10900.00,False
+SAN-0024,2026-09-14,MercadoLibre,11000.00,True
+SAN-0024,2026-09-28,Ferreteria Industrial Avenida,12350.00,True
+SAN-0024,2026-09-28,Mayorista Conurbano Sur,11800.00,True
+SAN-0024,2026-09-28,MercadoLibre,11500.00,True
+SAN-0024,2026-10-12,Ferreteria Industrial Avenida,12350.00,True
+SAN-0024,2026-10-12,Mayorista Conurbano Sur,11800.00,True
+SAN-0024,2026-10-12,MercadoLibre,11600.00,False
+SAN-0024,2026-10-26,Ferreteria Industrial Avenida,12650.00,True
+SAN-0024,2026-10-26,Mayorista Conurbano Sur,11900.00,True
+SAN-0024,2026-10-26,MercadoLibre,11900.00,False
+SAN-0024,2026-11-09,Ferreteria Industrial Avenida,12700.00,True
+SAN-0024,2026-11-09,Mayorista Conurbano Sur,12000.00,False
+SAN-0024,2026-11-09,MercadoLibre,12000.00,True
+SAN-0024,2026-11-23,Ferreteria Industrial Avenida,8900.00,False
+SAN-0024,2026-11-23,Mayorista Conurbano Sur,11900.00,True
+SAN-0024,2026-11-23,MercadoLibre,12000.00,True
+TOR-0007,2025-12-08,Ferreteria Industrial Avenida,3100.00,True
+TOR-0007,2025-12-08,Mayorista Conurbano Sur,2900.00,True
+TOR-0007,2025-12-08,MercadoLibre,2850.00,True
+TOR-0007,2025-12-22,Ferreteria Industrial Avenida,3050.00,True
+TOR-0007,2025-12-22,Mayorista Conurbano Sur,2950.00,True
+TOR-0007,2025-12-22,MercadoLibre,2800.00,False
+TOR-0007,2026-01-05,Ferreteria Industrial Avenida,3100.00,True
+TOR-0007,2026-01-05,Mayorista Conurbano Sur,2950.00,True
+TOR-0007,2026-01-05,MercadoLibre,2850.00,True
+TOR-0007,2026-01-19,Ferreteria Industrial Avenida,3250.00,True
+TOR-0007,2026-01-19,Mayorista Conurbano Sur,3150.00,True
+TOR-0007,2026-01-19,MercadoLibre,3000.00,True
+TOR-0007,2026-02-02,Ferreteria Industrial Avenida,3250.00,True
+TOR-0007,2026-02-02,Mayorista Conurbano Sur,3100.00,True
+TOR-0007,2026-02-02,MercadoLibre,2950.00,True
+TOR-0007,2026-02-16,Ferreteria Industrial Avenida,3200.00,True
+TOR-0007,2026-02-16,Mayorista Conurbano Sur,3050.00,True
+TOR-0007,2026-02-16,MercadoLibre,2950.00,True
+TOR-0007,2026-03-02,Ferreteria Industrial Avenida,3350.00,True
+TOR-0007,2026-03-02,Mayorista Conurbano Sur,3150.00,True
+TOR-0007,2026-03-02,MercadoLibre,3100.00,True
+TOR-0007,2026-03-16,Ferreteria Industrial Avenida,3300.00,True
+TOR-0007,2026-03-16,Mayorista Conurbano Sur,3150.00,True
+TOR-0007,2026-03-16,MercadoLibre,3050.00,True
+TOR-0007,2026-03-30,Ferreteria Industrial Avenida,3250.00,True
+TOR-0007,2026-03-30,Mayorista Conurbano Sur,3150.00,True
+TOR-0007,2026-03-30,MercadoLibre,3050.00,True
+TOR-0007,2026-04-13,Ferreteria Industrial Avenida,3300.00,True
+TOR-0007,2026-04-13,Mayorista Conurbano Sur,3250.00,True
+TOR-0007,2026-04-13,MercadoLibre,3100.00,True
+TOR-0007,2026-04-27,Ferreteria Industrial Avenida,3300.00,False
+TOR-0007,2026-04-27,Mayorista Conurbano Sur,3250.00,True
+TOR-0007,2026-04-27,MercadoLibre,3100.00,True
+TOR-0007,2026-05-11,Ferreteria Industrial Avenida,3300.00,True
+TOR-0007,2026-05-11,Mayorista Conurbano Sur,3250.00,True
+TOR-0007,2026-05-11,MercadoLibre,3100.00,True
+TOR-0007,2026-05-25,Ferreteria Industrial Avenida,3450.00,True
+TOR-0007,2026-05-25,Mayorista Conurbano Sur,3350.00,True
+TOR-0007,2026-05-25,MercadoLibre,3350.00,True
+TOR-0007,2026-06-08,Ferreteria Industrial Avenida,3500.00,True
+TOR-0007,2026-06-08,Mayorista Conurbano Sur,3350.00,True
+TOR-0007,2026-06-08,MercadoLibre,3300.00,True
+TOR-0007,2026-06-22,Ferreteria Industrial Avenida,3550.00,True
+TOR-0007,2026-06-22,Mayorista Conurbano Sur,3500.00,False
+TOR-0007,2026-06-22,MercadoLibre,3400.00,True
+TOR-0007,2026-07-06,Ferreteria Industrial Avenida,3700.00,True
+TOR-0007,2026-07-06,Mayorista Conurbano Sur,3650.00,True
+TOR-0007,2026-07-06,MercadoLibre,3500.00,True
+TOR-0007,2026-07-20,Ferreteria Industrial Avenida,3650.00,True
+TOR-0007,2026-07-20,Mayorista Conurbano Sur,3600.00,True
+TOR-0007,2026-07-20,MercadoLibre,3500.00,True
+TOR-0007,2026-08-03,Ferreteria Industrial Avenida,3650.00,True
+TOR-0007,2026-08-03,Mayorista Conurbano Sur,3600.00,True
+TOR-0007,2026-08-03,MercadoLibre,3450.00,True
+TOR-0007,2026-08-17,Ferreteria Industrial Avenida,3850.00,False
+TOR-0007,2026-08-17,Mayorista Conurbano Sur,3750.00,True
+TOR-0007,2026-08-17,MercadoLibre,3650.00,False
+TOR-0007,2026-08-31,Ferreteria Industrial Avenida,3800.00,False
+TOR-0007,2026-08-31,Mayorista Conurbano Sur,3750.00,True
+TOR-0007,2026-08-31,MercadoLibre,3650.00,False
+TOR-0007,2026-09-14,Ferreteria Industrial Avenida,3800.00,True
+TOR-0007,2026-09-14,Mayorista Conurbano Sur,3750.00,True
+TOR-0007,2026-09-14,MercadoLibre,3700.00,True
+TOR-0007,2026-09-28,Ferreteria Industrial Avenida,3900.00,True
+TOR-0007,2026-09-28,Mayorista Conurbano Sur,3900.00,True
+TOR-0007,2026-09-28,MercadoLibre,3850.00,True
+TOR-0007,2026-10-12,Ferreteria Industrial Avenida,3950.00,False
+TOR-0007,2026-10-12,Mayorista Conurbano Sur,3850.00,True
+TOR-0007,2026-10-12,MercadoLibre,3800.00,True
+TOR-0007,2026-10-26,Ferreteria Industrial Avenida,3950.00,True
+TOR-0007,2026-10-26,Mayorista Conurbano Sur,3900.00,True
+TOR-0007,2026-10-26,MercadoLibre,3700.00,True
+TOR-0007,2026-11-09,Ferreteria Industrial Avenida,4050.00,True
+TOR-0007,2026-11-09,Mayorista Conurbano Sur,4050.00,False
+TOR-0007,2026-11-09,MercadoLibre,3900.00,True
+TOR-0007,2026-11-23,Ferreteria Industrial Avenida,4100.00,True
+TOR-0007,2026-11-23,Mayorista Conurbano Sur,4000.00,True
+TOR-0007,2026-11-23,MercadoLibre,3950.00,True
+TOR-0015,2025-12-08,Ferreteria Industrial Avenida,2500.00,True
+TOR-0015,2025-12-08,Mayorista Conurbano Sur,2250.00,True
+TOR-0015,2025-12-08,MercadoLibre,2300.00,True
+TOR-0015,2025-12-22,Ferreteria Industrial Avenida,2500.00,True
+TOR-0015,2025-12-22,Mayorista Conurbano Sur,2300.00,True
+TOR-0015,2025-12-22,MercadoLibre,2250.00,True
+TOR-0015,2026-01-05,Ferreteria Industrial Avenida,2450.00,False
+TOR-0015,2026-01-05,Mayorista Conurbano Sur,2300.00,True
+TOR-0015,2026-01-05,MercadoLibre,2300.00,True
+TOR-0015,2026-01-19,Ferreteria Industrial Avenida,2550.00,True
+TOR-0015,2026-01-19,Mayorista Conurbano Sur,2350.00,True
+TOR-0015,2026-01-19,MercadoLibre,2300.00,False
+TOR-0015,2026-02-02,Ferreteria Industrial Avenida,2500.00,True
+TOR-0015,2026-02-02,Mayorista Conurbano Sur,2350.00,True
+TOR-0015,2026-02-02,MercadoLibre,2300.00,True
+TOR-0015,2026-02-16,Ferreteria Industrial Avenida,2500.00,True
+TOR-0015,2026-02-16,Mayorista Conurbano Sur,2400.00,True
+TOR-0015,2026-02-16,MercadoLibre,2300.00,True
+TOR-0015,2026-03-02,Ferreteria Industrial Avenida,2500.00,True
+TOR-0015,2026-03-02,Mayorista Conurbano Sur,2450.00,True
+TOR-0015,2026-03-02,MercadoLibre,2350.00,True
+TOR-0015,2026-03-16,Ferreteria Industrial Avenida,2550.00,True
+TOR-0015,2026-03-16,Mayorista Conurbano Sur,2450.00,True
+TOR-0015,2026-03-16,MercadoLibre,2350.00,False
+TOR-0015,2026-03-30,Ferreteria Industrial Avenida,2600.00,True
+TOR-0015,2026-03-30,Mayorista Conurbano Sur,2450.00,True
+TOR-0015,2026-03-30,MercadoLibre,2450.00,True
+TOR-0015,2026-04-13,Ferreteria Industrial Avenida,2650.00,True
+TOR-0015,2026-04-13,Mayorista Conurbano Sur,2400.00,True
+TOR-0015,2026-04-13,MercadoLibre,2450.00,True
+TOR-0015,2026-04-27,Ferreteria Industrial Avenida,2650.00,True
+TOR-0015,2026-04-27,Mayorista Conurbano Sur,2400.00,True
+TOR-0015,2026-04-27,MercadoLibre,2500.00,True
+TOR-0015,2026-05-11,Ferreteria Industrial Avenida,2750.00,True
+TOR-0015,2026-05-11,Mayorista Conurbano Sur,2550.00,True
+TOR-0015,2026-05-11,MercadoLibre,2600.00,True
+TOR-0015,2026-05-25,Ferreteria Industrial Avenida,2750.00,True
+TOR-0015,2026-05-25,Mayorista Conurbano Sur,2550.00,True
+TOR-0015,2026-05-25,MercadoLibre,2550.00,True
+TOR-0015,2026-06-08,Ferreteria Industrial Avenida,2750.00,False
+TOR-0015,2026-06-08,Mayorista Conurbano Sur,2550.00,True
+TOR-0015,2026-06-08,MercadoLibre,2550.00,True
+TOR-0015,2026-06-22,Ferreteria Industrial Avenida,2800.00,True
+TOR-0015,2026-06-22,Mayorista Conurbano Sur,2600.00,True
+TOR-0015,2026-06-22,MercadoLibre,2600.00,True
+TOR-0015,2026-07-06,Ferreteria Industrial Avenida,2850.00,False
+TOR-0015,2026-07-06,Mayorista Conurbano Sur,2700.00,True
+TOR-0015,2026-07-06,MercadoLibre,2650.00,True
+TOR-0015,2026-07-20,Ferreteria Industrial Avenida,2850.00,True
+TOR-0015,2026-07-20,Mayorista Conurbano Sur,2650.00,True
+TOR-0015,2026-07-20,MercadoLibre,2700.00,False
+TOR-0015,2026-08-03,Ferreteria Industrial Avenida,2900.00,True
+TOR-0015,2026-08-03,Mayorista Conurbano Sur,2600.00,True
+TOR-0015,2026-08-03,MercadoLibre,2700.00,True
+TOR-0015,2026-08-17,Ferreteria Industrial Avenida,2950.00,True
+TOR-0015,2026-08-17,Mayorista Conurbano Sur,2700.00,True
+TOR-0015,2026-08-17,MercadoLibre,2800.00,True
+TOR-0015,2026-08-31,Ferreteria Industrial Avenida,2900.00,True
+TOR-0015,2026-08-31,Mayorista Conurbano Sur,2750.00,True
+TOR-0015,2026-08-31,MercadoLibre,2800.00,True
+TOR-0015,2026-09-14,Ferreteria Industrial Avenida,3000.00,True
+TOR-0015,2026-09-14,Mayorista Conurbano Sur,2850.00,True
+TOR-0015,2026-09-14,MercadoLibre,2850.00,True
+TOR-0015,2026-09-28,Ferreteria Industrial Avenida,3150.00,True
+TOR-0015,2026-09-28,Mayorista Conurbano Sur,2850.00,True
+TOR-0015,2026-09-28,MercadoLibre,2950.00,True
+TOR-0015,2026-10-12,Ferreteria Industrial Avenida,3150.00,True
+TOR-0015,2026-10-12,Mayorista Conurbano Sur,2900.00,True
+TOR-0015,2026-10-12,MercadoLibre,2950.00,True
+TOR-0015,2026-10-26,Ferreteria Industrial Avenida,3200.00,True
+TOR-0015,2026-10-26,Mayorista Conurbano Sur,2950.00,True
+TOR-0015,2026-10-26,MercadoLibre,2950.00,True
+TOR-0015,2026-11-09,Ferreteria Industrial Avenida,3300.00,True
+TOR-0015,2026-11-09,Mayorista Conurbano Sur,3000.00,True
+TOR-0015,2026-11-09,MercadoLibre,3050.00,True
+TOR-0015,2026-11-23,Ferreteria Industrial Avenida,3350.00,True
+TOR-0015,2026-11-23,Mayorista Conurbano Sur,3100.00,True
+TOR-0015,2026-11-23,MercadoLibre,3050.00,True
+TOR-0023,2025-12-08,Ferreteria Industrial Avenida,3250.00,True
+TOR-0023,2025-12-08,Mayorista Conurbano Sur,3200.00,True
+TOR-0023,2025-12-08,MercadoLibre,2950.00,True
+TOR-0023,2025-12-22,Ferreteria Industrial Avenida,3150.00,True
+TOR-0023,2025-12-22,Mayorista Conurbano Sur,3200.00,True
+TOR-0023,2025-12-22,MercadoLibre,2950.00,True
+TOR-0023,2026-01-05,Ferreteria Industrial Avenida,3250.00,True
+TOR-0023,2026-01-05,Mayorista Conurbano Sur,3150.00,True
+TOR-0023,2026-01-05,MercadoLibre,3000.00,True
+TOR-0023,2026-01-19,Ferreteria Industrial Avenida,3250.00,True
+TOR-0023,2026-01-19,Mayorista Conurbano Sur,3150.00,True
+TOR-0023,2026-01-19,MercadoLibre,3050.00,True
+TOR-0023,2026-02-02,Ferreteria Industrial Avenida,3250.00,True
+TOR-0023,2026-02-02,Mayorista Conurbano Sur,3150.00,True
+TOR-0023,2026-02-02,MercadoLibre,3050.00,True
+TOR-0023,2026-02-16,Ferreteria Industrial Avenida,3200.00,True
+TOR-0023,2026-02-16,Mayorista Conurbano Sur,3100.00,True
+TOR-0023,2026-02-16,MercadoLibre,3000.00,True
+TOR-0023,2026-03-02,Ferreteria Industrial Avenida,3200.00,True
+TOR-0023,2026-03-02,Mayorista Conurbano Sur,3100.00,True
+TOR-0023,2026-03-02,MercadoLibre,3050.00,True
+TOR-0023,2026-03-16,Ferreteria Industrial Avenida,3150.00,False
+TOR-0023,2026-03-16,Mayorista Conurbano Sur,3100.00,True
+TOR-0023,2026-03-16,MercadoLibre,3100.00,True
+TOR-0023,2026-03-30,Ferreteria Industrial Avenida,3150.00,True
+TOR-0023,2026-03-30,Mayorista Conurbano Sur,3100.00,True
+TOR-0023,2026-03-30,MercadoLibre,3050.00,True
+TOR-0023,2026-04-13,Ferreteria Industrial Avenida,3200.00,True
+TOR-0023,2026-04-13,Mayorista Conurbano Sur,3100.00,True
+TOR-0023,2026-04-13,MercadoLibre,3050.00,True
+TOR-0023,2026-04-27,Ferreteria Industrial Avenida,3200.00,True
+TOR-0023,2026-04-27,Mayorista Conurbano Sur,3150.00,True
+TOR-0023,2026-04-27,MercadoLibre,3000.00,True
+TOR-0023,2026-05-11,Ferreteria Industrial Avenida,3200.00,True
+TOR-0023,2026-05-11,Mayorista Conurbano Sur,3150.00,True
+TOR-0023,2026-05-11,MercadoLibre,3000.00,True
+TOR-0023,2026-05-25,Ferreteria Industrial Avenida,3250.00,True
+TOR-0023,2026-05-25,Mayorista Conurbano Sur,3300.00,True
+TOR-0023,2026-05-25,MercadoLibre,3150.00,True
+TOR-0023,2026-06-08,Ferreteria Industrial Avenida,3300.00,True
+TOR-0023,2026-06-08,Mayorista Conurbano Sur,3200.00,True
+TOR-0023,2026-06-08,MercadoLibre,3100.00,True
+TOR-0023,2026-06-22,Ferreteria Industrial Avenida,3500.00,True
+TOR-0023,2026-06-22,Mayorista Conurbano Sur,3400.00,True
+TOR-0023,2026-06-22,MercadoLibre,3250.00,True
+TOR-0023,2026-07-06,Ferreteria Industrial Avenida,3550.00,True
+TOR-0023,2026-07-06,Mayorista Conurbano Sur,3500.00,True
+TOR-0023,2026-07-06,MercadoLibre,3300.00,True
+TOR-0023,2026-07-20,Ferreteria Industrial Avenida,3550.00,True
+TOR-0023,2026-07-20,Mayorista Conurbano Sur,3550.00,True
+TOR-0023,2026-07-20,MercadoLibre,3250.00,True
+TOR-0023,2026-08-03,Ferreteria Industrial Avenida,3700.00,True
+TOR-0023,2026-08-03,Mayorista Conurbano Sur,3650.00,True
+TOR-0023,2026-08-03,MercadoLibre,3400.00,True
+TOR-0023,2026-08-17,Ferreteria Industrial Avenida,3750.00,True
+TOR-0023,2026-08-17,Mayorista Conurbano Sur,3700.00,True
+TOR-0023,2026-08-17,MercadoLibre,3450.00,True
+TOR-0023,2026-08-31,Ferreteria Industrial Avenida,3750.00,True
+TOR-0023,2026-08-31,Mayorista Conurbano Sur,3650.00,True
+TOR-0023,2026-08-31,MercadoLibre,3400.00,True
+TOR-0023,2026-09-14,Ferreteria Industrial Avenida,3800.00,True
+TOR-0023,2026-09-14,Mayorista Conurbano Sur,3800.00,True
+TOR-0023,2026-09-14,MercadoLibre,3550.00,True
+TOR-0023,2026-09-28,Ferreteria Industrial Avenida,3850.00,True
+TOR-0023,2026-09-28,Mayorista Conurbano Sur,3750.00,True
+TOR-0023,2026-09-28,MercadoLibre,3550.00,True
+TOR-0023,2026-10-12,Ferreteria Industrial Avenida,3800.00,True
+TOR-0023,2026-10-12,Mayorista Conurbano Sur,3750.00,True
+TOR-0023,2026-10-12,MercadoLibre,3600.00,True
+TOR-0023,2026-10-26,Ferreteria Industrial Avenida,3950.00,True
+TOR-0023,2026-10-26,Mayorista Conurbano Sur,4000.00,True
+TOR-0023,2026-10-26,MercadoLibre,3750.00,True
+TOR-0023,2026-11-09,Ferreteria Industrial Avenida,3950.00,True
+TOR-0023,2026-11-09,Mayorista Conurbano Sur,4000.00,True
+TOR-0023,2026-11-09,MercadoLibre,3750.00,True
+TOR-0023,2026-11-23,Ferreteria Industrial Avenida,4000.00,True
+TOR-0023,2026-11-23,Mayorista Conurbano Sur,4000.00,True
+TOR-0023,2026-11-23,MercadoLibre,3750.00,True
+TOR-0031,2025-12-08,Ferreteria Industrial Avenida,4550.00,True
+TOR-0031,2025-12-08,Mayorista Conurbano Sur,4450.00,True
+TOR-0031,2025-12-08,MercadoLibre,4500.00,True
+TOR-0031,2025-12-22,Ferreteria Industrial Avenida,4650.00,True
+TOR-0031,2025-12-22,Mayorista Conurbano Sur,4400.00,True
+TOR-0031,2025-12-22,MercadoLibre,4500.00,True
+TOR-0031,2026-01-05,Ferreteria Industrial Avenida,4800.00,True
+TOR-0031,2026-01-05,Mayorista Conurbano Sur,4550.00,True
+TOR-0031,2026-01-05,MercadoLibre,4650.00,True
+TOR-0031,2026-01-19,Ferreteria Industrial Avenida,4850.00,True
+TOR-0031,2026-01-19,Mayorista Conurbano Sur,4500.00,True
+TOR-0031,2026-01-19,MercadoLibre,4700.00,True
+TOR-0031,2026-02-02,Ferreteria Industrial Avenida,4800.00,False
+TOR-0031,2026-02-02,Mayorista Conurbano Sur,4550.00,True
+TOR-0031,2026-02-02,MercadoLibre,4700.00,True
+TOR-0031,2026-02-16,Ferreteria Industrial Avenida,4750.00,True
+TOR-0031,2026-02-16,Mayorista Conurbano Sur,4700.00,True
+TOR-0031,2026-02-16,MercadoLibre,4750.00,True
+TOR-0031,2026-03-02,Ferreteria Industrial Avenida,4800.00,True
+TOR-0031,2026-03-02,Mayorista Conurbano Sur,4600.00,True
+TOR-0031,2026-03-02,MercadoLibre,4750.00,True
+TOR-0031,2026-03-16,Ferreteria Industrial Avenida,4800.00,True
+TOR-0031,2026-03-16,Mayorista Conurbano Sur,4600.00,True
+TOR-0031,2026-03-16,MercadoLibre,4750.00,True
+TOR-0031,2026-03-30,Ferreteria Industrial Avenida,5000.00,True
+TOR-0031,2026-03-30,Mayorista Conurbano Sur,4750.00,True
+TOR-0031,2026-03-30,MercadoLibre,4900.00,True
+TOR-0031,2026-04-13,Ferreteria Industrial Avenida,5150.00,True
+TOR-0031,2026-04-13,Mayorista Conurbano Sur,4950.00,True
+TOR-0031,2026-04-13,MercadoLibre,5100.00,True
+TOR-0031,2026-04-27,Ferreteria Industrial Avenida,5150.00,True
+TOR-0031,2026-04-27,Mayorista Conurbano Sur,4950.00,True
+TOR-0031,2026-04-27,MercadoLibre,5200.00,True
+TOR-0031,2026-05-11,Ferreteria Industrial Avenida,5150.00,True
+TOR-0031,2026-05-11,Mayorista Conurbano Sur,5050.00,True
+TOR-0031,2026-05-11,MercadoLibre,5200.00,True
+TOR-0031,2026-05-25,Ferreteria Industrial Avenida,5400.00,True
+TOR-0031,2026-05-25,Mayorista Conurbano Sur,5200.00,False
+TOR-0031,2026-05-25,MercadoLibre,5350.00,True
+TOR-0031,2026-06-08,Ferreteria Industrial Avenida,5450.00,True
+TOR-0031,2026-06-08,Mayorista Conurbano Sur,5200.00,True
+TOR-0031,2026-06-08,MercadoLibre,5450.00,True
+TOR-0031,2026-06-22,Ferreteria Industrial Avenida,5650.00,True
+TOR-0031,2026-06-22,Mayorista Conurbano Sur,5300.00,True
+TOR-0031,2026-06-22,MercadoLibre,5550.00,True
+TOR-0031,2026-07-06,Ferreteria Industrial Avenida,5650.00,True
+TOR-0031,2026-07-06,Mayorista Conurbano Sur,5300.00,True
+TOR-0031,2026-07-06,MercadoLibre,5650.00,True
+TOR-0031,2026-07-20,Ferreteria Industrial Avenida,5600.00,True
+TOR-0031,2026-07-20,Mayorista Conurbano Sur,5300.00,True
+TOR-0031,2026-07-20,MercadoLibre,5650.00,True
+TOR-0031,2026-08-03,Ferreteria Industrial Avenida,5800.00,True
+TOR-0031,2026-08-03,Mayorista Conurbano Sur,5550.00,True
+TOR-0031,2026-08-03,MercadoLibre,5850.00,True
+TOR-0031,2026-08-17,Ferreteria Industrial Avenida,5800.00,True
+TOR-0031,2026-08-17,Mayorista Conurbano Sur,5650.00,True
+TOR-0031,2026-08-17,MercadoLibre,5850.00,True
+TOR-0031,2026-08-31,Ferreteria Industrial Avenida,5800.00,True
+TOR-0031,2026-08-31,Mayorista Conurbano Sur,5700.00,True
+TOR-0031,2026-08-31,MercadoLibre,5850.00,True
+TOR-0031,2026-09-14,Ferreteria Industrial Avenida,6000.00,False
+TOR-0031,2026-09-14,Mayorista Conurbano Sur,5950.00,True
+TOR-0031,2026-09-14,MercadoLibre,6000.00,True
+TOR-0031,2026-09-28,Ferreteria Industrial Avenida,5950.00,True
+TOR-0031,2026-09-28,Mayorista Conurbano Sur,5900.00,True
+TOR-0031,2026-09-28,MercadoLibre,6100.00,True
+TOR-0031,2026-10-12,Ferreteria Industrial Avenida,6100.00,True
+TOR-0031,2026-10-12,Mayorista Conurbano Sur,5850.00,True
+TOR-0031,2026-10-12,MercadoLibre,6000.00,True
+TOR-0031,2026-10-26,Ferreteria Industrial Avenida,5950.00,True
+TOR-0031,2026-10-26,Mayorista Conurbano Sur,5700.00,False
+TOR-0031,2026-10-26,MercadoLibre,5950.00,True
+TOR-0031,2026-11-09,Ferreteria Industrial Avenida,5650.00,True
+TOR-0031,2026-11-09,Mayorista Conurbano Sur,5450.00,True
+TOR-0031,2026-11-09,MercadoLibre,5600.00,True
+TOR-0031,2026-11-23,Ferreteria Industrial Avenida,5200.00,True
+TOR-0031,2026-11-23,Mayorista Conurbano Sur,5100.00,True
+TOR-0031,2026-11-23,MercadoLibre,5150.00,True
+TOR-0035,2025-12-08,Ferreteria Industrial Avenida,16600.00,True
+TOR-0035,2025-12-08,Mayorista Conurbano Sur,16300.00,True
+TOR-0035,2025-12-08,MercadoLibre,16150.00,True
+TOR-0035,2025-12-22,Ferreteria Industrial Avenida,16250.00,False
+TOR-0035,2025-12-22,Mayorista Conurbano Sur,16050.00,True
+TOR-0035,2025-12-22,MercadoLibre,16250.00,True
+TOR-0035,2026-01-05,Ferreteria Industrial Avenida,16550.00,True
+TOR-0035,2026-01-05,Mayorista Conurbano Sur,16050.00,True
+TOR-0035,2026-01-05,MercadoLibre,16100.00,True
+TOR-0035,2026-01-19,Ferreteria Industrial Avenida,16500.00,True
+TOR-0035,2026-01-19,Mayorista Conurbano Sur,15850.00,True
+TOR-0035,2026-01-19,MercadoLibre,16350.00,True
+TOR-0035,2026-02-02,Ferreteria Industrial Avenida,16300.00,True
+TOR-0035,2026-02-02,Mayorista Conurbano Sur,16350.00,True
+TOR-0035,2026-02-02,MercadoLibre,16400.00,False
+TOR-0035,2026-02-16,Ferreteria Industrial Avenida,21000.00,True
+TOR-0035,2026-02-16,Mayorista Conurbano Sur,21000.00,True
+TOR-0035,2026-02-16,MercadoLibre,20700.00,True
+TOR-0035,2026-03-02,Ferreteria Industrial Avenida,21200.00,True
+TOR-0035,2026-03-02,Mayorista Conurbano Sur,21000.00,True
+TOR-0035,2026-03-02,MercadoLibre,20200.00,True
+TOR-0035,2026-03-16,Ferreteria Industrial Avenida,21200.00,True
+TOR-0035,2026-03-16,Mayorista Conurbano Sur,21000.00,True
+TOR-0035,2026-03-16,MercadoLibre,20200.00,True
+TOR-0035,2026-03-30,Ferreteria Industrial Avenida,21100.00,True
+TOR-0035,2026-03-30,Mayorista Conurbano Sur,21000.00,True
+TOR-0035,2026-03-30,MercadoLibre,20300.00,True
+TOR-0035,2026-04-13,Ferreteria Industrial Avenida,21000.00,True
+TOR-0035,2026-04-13,Mayorista Conurbano Sur,20800.00,True
+TOR-0035,2026-04-13,MercadoLibre,20400.00,True
+TOR-0035,2026-04-27,Ferreteria Industrial Avenida,21000.00,True
+TOR-0035,2026-04-27,Mayorista Conurbano Sur,20500.00,False
+TOR-0035,2026-04-27,MercadoLibre,20100.00,True
+TOR-0035,2026-05-11,Ferreteria Industrial Avenida,20800.00,True
+TOR-0035,2026-05-11,Mayorista Conurbano Sur,21000.00,True
+TOR-0035,2026-05-11,MercadoLibre,20200.00,False
+TOR-0035,2026-05-25,Ferreteria Industrial Avenida,20600.00,False
+TOR-0035,2026-05-25,Mayorista Conurbano Sur,20800.00,True
+TOR-0035,2026-05-25,MercadoLibre,20400.00,True
+TOR-0035,2026-06-08,Ferreteria Industrial Avenida,21200.00,True
+TOR-0035,2026-06-08,Mayorista Conurbano Sur,21000.00,True
+TOR-0035,2026-06-08,MercadoLibre,20400.00,True
+TOR-0035,2026-06-22,Ferreteria Industrial Avenida,21400.00,True
+TOR-0035,2026-06-22,Mayorista Conurbano Sur,20600.00,True
+TOR-0035,2026-06-22,MercadoLibre,20300.00,True
+TOR-0035,2026-07-06,Ferreteria Industrial Avenida,21400.00,True
+TOR-0035,2026-07-06,Mayorista Conurbano Sur,20900.00,True
+TOR-0035,2026-07-06,MercadoLibre,20500.00,True
+TOR-0035,2026-07-20,Ferreteria Industrial Avenida,20700.00,True
+TOR-0035,2026-07-20,Mayorista Conurbano Sur,20500.00,False
+TOR-0035,2026-07-20,MercadoLibre,20500.00,True
+TOR-0035,2026-08-03,Ferreteria Industrial Avenida,21000.00,False
+TOR-0035,2026-08-03,Mayorista Conurbano Sur,20300.00,True
+TOR-0035,2026-08-03,MercadoLibre,20800.00,True
+TOR-0035,2026-08-17,Ferreteria Industrial Avenida,24800.00,True
+TOR-0035,2026-08-17,Mayorista Conurbano Sur,24100.00,True
+TOR-0035,2026-08-17,MercadoLibre,24100.00,True
+TOR-0035,2026-08-31,Ferreteria Industrial Avenida,24800.00,True
+TOR-0035,2026-08-31,Mayorista Conurbano Sur,24500.00,True
+TOR-0035,2026-08-31,MercadoLibre,23800.00,True
+TOR-0035,2026-09-14,Ferreteria Industrial Avenida,24900.00,True
+TOR-0035,2026-09-14,Mayorista Conurbano Sur,23800.00,True
+TOR-0035,2026-09-14,MercadoLibre,23600.00,True
+TOR-0035,2026-09-28,Ferreteria Industrial Avenida,25000.00,True
+TOR-0035,2026-09-28,Mayorista Conurbano Sur,24000.00,True
+TOR-0035,2026-09-28,MercadoLibre,24400.00,True
+TOR-0035,2026-10-12,Ferreteria Industrial Avenida,24800.00,True
+TOR-0035,2026-10-12,Mayorista Conurbano Sur,24100.00,True
+TOR-0035,2026-10-12,MercadoLibre,24300.00,True
+TOR-0035,2026-10-26,Ferreteria Industrial Avenida,26500.00,True
+TOR-0035,2026-10-26,Mayorista Conurbano Sur,26100.00,True
+TOR-0035,2026-10-26,MercadoLibre,26000.00,True
+TOR-0035,2026-11-09,Ferreteria Industrial Avenida,27800.00,True
+TOR-0035,2026-11-09,Mayorista Conurbano Sur,27700.00,True
+TOR-0035,2026-11-09,MercadoLibre,27800.00,True
+TOR-0035,2026-11-23,Ferreteria Industrial Avenida,29500.00,True
+TOR-0035,2026-11-23,Mayorista Conurbano Sur,30100.00,True
+TOR-0035,2026-11-23,MercadoLibre,30100.00,True
+TOR-0039,2025-12-08,Ferreteria Industrial Avenida,4200.00,True
+TOR-0039,2025-12-08,Mayorista Conurbano Sur,3950.00,True
+TOR-0039,2025-12-08,MercadoLibre,4000.00,True
+TOR-0039,2025-12-22,Ferreteria Industrial Avenida,4150.00,False
+TOR-0039,2025-12-22,Mayorista Conurbano Sur,3950.00,True
+TOR-0039,2025-12-22,MercadoLibre,4000.00,True
+TOR-0039,2026-01-05,Ferreteria Industrial Avenida,4200.00,True
+TOR-0039,2026-01-05,Mayorista Conurbano Sur,3900.00,True
+TOR-0039,2026-01-05,MercadoLibre,4050.00,True
+TOR-0039,2026-01-19,Ferreteria Industrial Avenida,4150.00,True
+TOR-0039,2026-01-19,Mayorista Conurbano Sur,3850.00,True
+TOR-0039,2026-01-19,MercadoLibre,4050.00,True
+TOR-0039,2026-02-02,Ferreteria Industrial Avenida,4250.00,True
+TOR-0039,2026-02-02,Mayorista Conurbano Sur,4000.00,True
+TOR-0039,2026-02-02,MercadoLibre,4050.00,True
+TOR-0039,2026-02-16,Ferreteria Industrial Avenida,4250.00,True
+TOR-0039,2026-02-16,Mayorista Conurbano Sur,4000.00,True
+TOR-0039,2026-02-16,MercadoLibre,4100.00,True
+TOR-0039,2026-03-02,Ferreteria Industrial Avenida,4300.00,True
+TOR-0039,2026-03-02,Mayorista Conurbano Sur,4000.00,True
+TOR-0039,2026-03-02,MercadoLibre,4200.00,True
+TOR-0039,2026-03-16,Ferreteria Industrial Avenida,4300.00,False
+TOR-0039,2026-03-16,Mayorista Conurbano Sur,4000.00,True
+TOR-0039,2026-03-16,MercadoLibre,4200.00,True
+TOR-0039,2026-03-30,Ferreteria Industrial Avenida,4400.00,True
+TOR-0039,2026-03-30,Mayorista Conurbano Sur,4250.00,True
+TOR-0039,2026-03-30,MercadoLibre,4350.00,True
+TOR-0039,2026-04-13,Ferreteria Industrial Avenida,4400.00,True
+TOR-0039,2026-04-13,Mayorista Conurbano Sur,4250.00,True
+TOR-0039,2026-04-13,MercadoLibre,4200.00,True
+TOR-0039,2026-04-27,Ferreteria Industrial Avenida,4400.00,True
+TOR-0039,2026-04-27,Mayorista Conurbano Sur,4250.00,True
+TOR-0039,2026-04-27,MercadoLibre,4200.00,True
+TOR-0039,2026-05-11,Ferreteria Industrial Avenida,4500.00,True
+TOR-0039,2026-05-11,Mayorista Conurbano Sur,4350.00,False
+TOR-0039,2026-05-11,MercadoLibre,4350.00,False
+TOR-0039,2026-05-25,Ferreteria Industrial Avenida,4650.00,True
+TOR-0039,2026-05-25,Mayorista Conurbano Sur,4400.00,True
+TOR-0039,2026-05-25,MercadoLibre,4450.00,True
+TOR-0039,2026-06-08,Ferreteria Industrial Avenida,4700.00,True
+TOR-0039,2026-06-08,Mayorista Conurbano Sur,4300.00,True
+TOR-0039,2026-06-08,MercadoLibre,4400.00,True
+TOR-0039,2026-06-22,Ferreteria Industrial Avenida,4650.00,True
+TOR-0039,2026-06-22,Mayorista Conurbano Sur,4450.00,True
+TOR-0039,2026-06-22,MercadoLibre,4450.00,True
+TOR-0039,2026-07-06,Ferreteria Industrial Avenida,4700.00,True
+TOR-0039,2026-07-06,Mayorista Conurbano Sur,4600.00,True
+TOR-0039,2026-07-06,MercadoLibre,4650.00,True
+TOR-0039,2026-07-20,Ferreteria Industrial Avenida,4750.00,True
+TOR-0039,2026-07-20,Mayorista Conurbano Sur,4500.00,True
+TOR-0039,2026-07-20,MercadoLibre,4600.00,True
+TOR-0039,2026-08-03,Ferreteria Industrial Avenida,4750.00,True
+TOR-0039,2026-08-03,Mayorista Conurbano Sur,4650.00,True
+TOR-0039,2026-08-03,MercadoLibre,4700.00,True
+TOR-0039,2026-08-17,Ferreteria Industrial Avenida,5100.00,True
+TOR-0039,2026-08-17,Mayorista Conurbano Sur,4750.00,True
+TOR-0039,2026-08-17,MercadoLibre,4850.00,True
+TOR-0039,2026-08-31,Ferreteria Industrial Avenida,5100.00,True
+TOR-0039,2026-08-31,Mayorista Conurbano Sur,4750.00,True
+TOR-0039,2026-08-31,MercadoLibre,4800.00,True
+TOR-0039,2026-09-14,Ferreteria Industrial Avenida,5150.00,True
+TOR-0039,2026-09-14,Mayorista Conurbano Sur,4750.00,True
+TOR-0039,2026-09-14,MercadoLibre,4800.00,False
+TOR-0039,2026-09-28,Ferreteria Industrial Avenida,5050.00,True
+TOR-0039,2026-09-28,Mayorista Conurbano Sur,4700.00,True
+TOR-0039,2026-09-28,MercadoLibre,4850.00,True
+TOR-0039,2026-10-12,Ferreteria Industrial Avenida,4950.00,True
+TOR-0039,2026-10-12,Mayorista Conurbano Sur,4700.00,True
+TOR-0039,2026-10-12,MercadoLibre,4750.00,True
+TOR-0039,2026-10-26,Ferreteria Industrial Avenida,5100.00,True
+TOR-0039,2026-10-26,Mayorista Conurbano Sur,5000.00,True
+TOR-0039,2026-10-26,MercadoLibre,5000.00,True
+TOR-0039,2026-11-09,Ferreteria Industrial Avenida,5200.00,True
+TOR-0039,2026-11-09,Mayorista Conurbano Sur,5050.00,True
+TOR-0039,2026-11-09,MercadoLibre,5100.00,True
+TOR-0039,2026-11-23,Ferreteria Industrial Avenida,5150.00,True
+TOR-0039,2026-11-23,Mayorista Conurbano Sur,4900.00,True
+TOR-0039,2026-11-23,MercadoLibre,5050.00,True
+TOR-0042,2025-12-08,Ferreteria Industrial Avenida,13750.00,True
+TOR-0042,2025-12-08,Mayorista Conurbano Sur,12550.00,True
+TOR-0042,2025-12-08,MercadoLibre,12250.00,True
+TOR-0042,2025-12-22,Ferreteria Industrial Avenida,13350.00,True
+TOR-0042,2025-12-22,Mayorista Conurbano Sur,12450.00,True
+TOR-0042,2025-12-22,MercadoLibre,12050.00,True
+TOR-0042,2026-01-05,Ferreteria Industrial Avenida,13650.00,True
+TOR-0042,2026-01-05,Mayorista Conurbano Sur,12450.00,True
+TOR-0042,2026-01-05,MercadoLibre,12000.00,True
+TOR-0042,2026-01-19,Ferreteria Industrial Avenida,13600.00,True
+TOR-0042,2026-01-19,Mayorista Conurbano Sur,12500.00,True
+TOR-0042,2026-01-19,MercadoLibre,12100.00,True
+TOR-0042,2026-02-02,Ferreteria Industrial Avenida,13600.00,True
+TOR-0042,2026-02-02,Mayorista Conurbano Sur,12300.00,True
+TOR-0042,2026-02-02,MercadoLibre,12050.00,True
+TOR-0042,2026-02-16,Ferreteria Industrial Avenida,17250.00,True
+TOR-0042,2026-02-16,Mayorista Conurbano Sur,15750.00,True
+TOR-0042,2026-02-16,MercadoLibre,15300.00,True
+TOR-0042,2026-03-02,Ferreteria Industrial Avenida,17450.00,True
+TOR-0042,2026-03-02,Mayorista Conurbano Sur,15600.00,True
+TOR-0042,2026-03-02,MercadoLibre,15650.00,True
+TOR-0042,2026-03-16,Ferreteria Industrial Avenida,17150.00,True
+TOR-0042,2026-03-16,Mayorista Conurbano Sur,15600.00,True
+TOR-0042,2026-03-16,MercadoLibre,15800.00,True
+TOR-0042,2026-03-30,Ferreteria Industrial Avenida,17400.00,True
+TOR-0042,2026-03-30,Mayorista Conurbano Sur,15600.00,True
+TOR-0042,2026-03-30,MercadoLibre,15650.00,True
+TOR-0042,2026-04-13,Ferreteria Industrial Avenida,16950.00,True
+TOR-0042,2026-04-13,Mayorista Conurbano Sur,15600.00,True
+TOR-0042,2026-04-13,MercadoLibre,15800.00,True
+TOR-0042,2026-04-27,Ferreteria Industrial Avenida,16900.00,True
+TOR-0042,2026-04-27,Mayorista Conurbano Sur,15750.00,True
+TOR-0042,2026-04-27,MercadoLibre,15850.00,True
+TOR-0042,2026-05-11,Ferreteria Industrial Avenida,16950.00,True
+TOR-0042,2026-05-11,Mayorista Conurbano Sur,15600.00,True
+TOR-0042,2026-05-11,MercadoLibre,15600.00,True
+TOR-0042,2026-05-25,Ferreteria Industrial Avenida,16900.00,True
+TOR-0042,2026-05-25,Mayorista Conurbano Sur,15800.00,True
+TOR-0042,2026-05-25,MercadoLibre,15600.00,True
+TOR-0042,2026-06-08,Ferreteria Industrial Avenida,16900.00,True
+TOR-0042,2026-06-08,Mayorista Conurbano Sur,16050.00,True
+TOR-0042,2026-06-08,MercadoLibre,15650.00,True
+TOR-0042,2026-06-22,Ferreteria Industrial Avenida,17050.00,True
+TOR-0042,2026-06-22,Mayorista Conurbano Sur,16000.00,True
+TOR-0042,2026-06-22,MercadoLibre,15800.00,True
+TOR-0042,2026-07-06,Ferreteria Industrial Avenida,17250.00,True
+TOR-0042,2026-07-06,Mayorista Conurbano Sur,15800.00,True
+TOR-0042,2026-07-06,MercadoLibre,15800.00,True
+TOR-0042,2026-07-20,Ferreteria Industrial Avenida,17450.00,True
+TOR-0042,2026-07-20,Mayorista Conurbano Sur,15600.00,True
+TOR-0042,2026-07-20,MercadoLibre,15750.00,True
+TOR-0042,2026-08-03,Ferreteria Industrial Avenida,17100.00,True
+TOR-0042,2026-08-03,Mayorista Conurbano Sur,15600.00,True
+TOR-0042,2026-08-03,MercadoLibre,15600.00,True
+TOR-0042,2026-08-17,Ferreteria Industrial Avenida,18900.00,False
+TOR-0042,2026-08-17,Mayorista Conurbano Sur,17550.00,True
+TOR-0042,2026-08-17,MercadoLibre,17500.00,True
+TOR-0042,2026-08-31,Ferreteria Industrial Avenida,19000.00,True
+TOR-0042,2026-08-31,Mayorista Conurbano Sur,17450.00,False
+TOR-0042,2026-08-31,MercadoLibre,17600.00,True
+TOR-0042,2026-09-14,Ferreteria Industrial Avenida,19150.00,True
+TOR-0042,2026-09-14,Mayorista Conurbano Sur,17550.00,True
+TOR-0042,2026-09-14,MercadoLibre,17450.00,True
+TOR-0042,2026-09-28,Ferreteria Industrial Avenida,19400.00,True
+TOR-0042,2026-09-28,Mayorista Conurbano Sur,17950.00,True
+TOR-0042,2026-09-28,MercadoLibre,17650.00,True
+TOR-0042,2026-10-12,Ferreteria Industrial Avenida,19500.00,True
+TOR-0042,2026-10-12,Mayorista Conurbano Sur,17800.00,True
+TOR-0042,2026-10-12,MercadoLibre,17300.00,False
+TOR-0042,2026-10-26,Ferreteria Industrial Avenida,19250.00,True
+TOR-0042,2026-10-26,Mayorista Conurbano Sur,17550.00,True
+TOR-0042,2026-10-26,MercadoLibre,17450.00,True
+TOR-0042,2026-11-09,Ferreteria Industrial Avenida,19250.00,True
+TOR-0042,2026-11-09,Mayorista Conurbano Sur,17800.00,True
+TOR-0042,2026-11-09,MercadoLibre,17550.00,True
+TOR-0042,2026-11-23,Ferreteria Industrial Avenida,19450.00,True
+TOR-0042,2026-11-23,Mayorista Conurbano Sur,18000.00,True
+TOR-0042,2026-11-23,MercadoLibre,17850.00,True
+TOR-0047,2025-12-08,Ferreteria Industrial Avenida,2500.00,True
+TOR-0047,2025-12-08,Mayorista Conurbano Sur,2450.00,True
+TOR-0047,2025-12-08,MercadoLibre,2350.00,True
+TOR-0047,2025-12-22,Ferreteria Industrial Avenida,2500.00,True
+TOR-0047,2025-12-22,Mayorista Conurbano Sur,2500.00,True
+TOR-0047,2025-12-22,MercadoLibre,2400.00,True
+TOR-0047,2026-01-05,Ferreteria Industrial Avenida,2500.00,True
+TOR-0047,2026-01-05,Mayorista Conurbano Sur,2450.00,True
+TOR-0047,2026-01-05,MercadoLibre,2350.00,True
+TOR-0047,2026-01-19,Ferreteria Industrial Avenida,2650.00,True
+TOR-0047,2026-01-19,Mayorista Conurbano Sur,2550.00,True
+TOR-0047,2026-01-19,MercadoLibre,2500.00,True
+TOR-0047,2026-02-02,Ferreteria Industrial Avenida,2650.00,True
+TOR-0047,2026-02-02,Mayorista Conurbano Sur,2550.00,True
+TOR-0047,2026-02-02,MercadoLibre,2500.00,True
+TOR-0047,2026-02-16,Ferreteria Industrial Avenida,2650.00,True
+TOR-0047,2026-02-16,Mayorista Conurbano Sur,2500.00,True
+TOR-0047,2026-02-16,MercadoLibre,2500.00,True
+TOR-0047,2026-03-02,Ferreteria Industrial Avenida,2700.00,True
+TOR-0047,2026-03-02,Mayorista Conurbano Sur,2650.00,True
+TOR-0047,2026-03-02,MercadoLibre,2600.00,True
+TOR-0047,2026-03-16,Ferreteria Industrial Avenida,2650.00,True
+TOR-0047,2026-03-16,Mayorista Conurbano Sur,2600.00,True
+TOR-0047,2026-03-16,MercadoLibre,2600.00,True
+TOR-0047,2026-03-30,Ferreteria Industrial Avenida,2750.00,True
+TOR-0047,2026-03-30,Mayorista Conurbano Sur,2600.00,True
+TOR-0047,2026-03-30,MercadoLibre,2600.00,True
+TOR-0047,2026-04-13,Ferreteria Industrial Avenida,2800.00,True
+TOR-0047,2026-04-13,Mayorista Conurbano Sur,2700.00,True
+TOR-0047,2026-04-13,MercadoLibre,2700.00,True
+TOR-0047,2026-04-27,Ferreteria Industrial Avenida,2850.00,True
+TOR-0047,2026-04-27,Mayorista Conurbano Sur,2700.00,False
+TOR-0047,2026-04-27,MercadoLibre,2700.00,False
+TOR-0047,2026-05-11,Ferreteria Industrial Avenida,2750.00,True
+TOR-0047,2026-05-11,Mayorista Conurbano Sur,2700.00,True
+TOR-0047,2026-05-11,MercadoLibre,2650.00,True
+TOR-0047,2026-05-25,Ferreteria Industrial Avenida,2750.00,False
+TOR-0047,2026-05-25,Mayorista Conurbano Sur,2700.00,True
+TOR-0047,2026-05-25,MercadoLibre,2650.00,True
+TOR-0047,2026-06-08,Ferreteria Industrial Avenida,2850.00,True
+TOR-0047,2026-06-08,Mayorista Conurbano Sur,2700.00,True
+TOR-0047,2026-06-08,MercadoLibre,2650.00,True
+TOR-0047,2026-06-22,Ferreteria Industrial Avenida,2800.00,True
+TOR-0047,2026-06-22,Mayorista Conurbano Sur,2750.00,False
+TOR-0047,2026-06-22,MercadoLibre,2700.00,True
+TOR-0047,2026-07-06,Ferreteria Industrial Avenida,2850.00,True
+TOR-0047,2026-07-06,Mayorista Conurbano Sur,2750.00,True
+TOR-0047,2026-07-06,MercadoLibre,2700.00,True
+TOR-0047,2026-07-20,Ferreteria Industrial Avenida,2900.00,True
+TOR-0047,2026-07-20,Mayorista Conurbano Sur,2750.00,True
+TOR-0047,2026-07-20,MercadoLibre,2700.00,False
+TOR-0047,2026-08-03,Ferreteria Industrial Avenida,3000.00,True
+TOR-0047,2026-08-03,Mayorista Conurbano Sur,2850.00,True
+TOR-0047,2026-08-03,MercadoLibre,2800.00,True
+TOR-0047,2026-08-17,Ferreteria Industrial Avenida,3000.00,True
+TOR-0047,2026-08-17,Mayorista Conurbano Sur,2950.00,True
+TOR-0047,2026-08-17,MercadoLibre,2850.00,True
+TOR-0047,2026-08-31,Ferreteria Industrial Avenida,3000.00,True
+TOR-0047,2026-08-31,Mayorista Conurbano Sur,2950.00,True
+TOR-0047,2026-08-31,MercadoLibre,2900.00,True
+TOR-0047,2026-09-14,Ferreteria Industrial Avenida,3000.00,True
+TOR-0047,2026-09-14,Mayorista Conurbano Sur,2950.00,True
+TOR-0047,2026-09-14,MercadoLibre,2900.00,True
+TOR-0047,2026-09-28,Ferreteria Industrial Avenida,3000.00,True
+TOR-0047,2026-09-28,Mayorista Conurbano Sur,3050.00,True
+TOR-0047,2026-09-28,MercadoLibre,2900.00,False
+TOR-0047,2026-10-12,Ferreteria Industrial Avenida,3100.00,True
+TOR-0047,2026-10-12,Mayorista Conurbano Sur,2950.00,True
+TOR-0047,2026-10-12,MercadoLibre,2900.00,True
+TOR-0047,2026-10-26,Ferreteria Industrial Avenida,3100.00,True
+TOR-0047,2026-10-26,Mayorista Conurbano Sur,2950.00,True
+TOR-0047,2026-10-26,MercadoLibre,2900.00,True
+TOR-0047,2026-11-09,Ferreteria Industrial Avenida,3150.00,True
+TOR-0047,2026-11-09,Mayorista Conurbano Sur,3100.00,True
+TOR-0047,2026-11-09,MercadoLibre,3000.00,True
+TOR-0047,2026-11-23,Ferreteria Industrial Avenida,3200.00,True
+TOR-0047,2026-11-23,Mayorista Conurbano Sur,3100.00,True
+TOR-0047,2026-11-23,MercadoLibre,2950.00,True
